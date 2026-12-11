@@ -64,7 +64,7 @@ When the links don't fit in one row, the bar first shows the chapter numerals wi
 - **Chapter preview in the menu.** {{ site.base_style }} style only. On, pointing at a chapter link shows its preview. Default: on.
 - **Transparent header over the photo.** Estampa style only. Help text in the editor: "Home page only." Default: on.
 - **Drop collection.** Estampa style only (help text in the editor: "Used in the Estampa style only."). The collection the drop clock counts down to. With one chosen, the newsletter form in the footer also tags each sign-up with `drop-` followed by the collection's ID, so you can find who signed up for that drop. Default: none.
-- **Drop clock.** Estampa style only. On, from 1201 px wide and on every page except the home page, the bar shows "*Name* opens in" and a countdown to the drop collection's `custom.drop_opens_at`. It shows only while that date is in the future. Default: on.
+- **Drop clock.** Estampa style only. On, from 1201 px wide and on every page except the home page, when the menu links leave room for it on the same row (a longer menu needs a wider screen: about 1450 px with six links), the bar shows "*Name* opens in" and a countdown to the drop collection's `custom.drop_opens_at`. It shows only while that date is in the future. Default: on.
 
 ## What it needs
 
