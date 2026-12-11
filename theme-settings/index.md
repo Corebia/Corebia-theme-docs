@@ -8,29 +8,19 @@ permalink: /theme-settings/
 
 # Theme settings
 
-Theme settings apply globally, across every page of your storefront. To open them, go to **Online Store > Themes > Customize** on Pave, then click **Theme settings** at the bottom of the left sidebar.
-
-They are the settings worth getting right first: colors, type, buttons and the product card shape it in every section at once, so setting them before you build pages saves revisiting each one.
+Theme settings apply across every page of your storefront. To open them, go to **Online Store > Themes**, click **Customize** on {{ site.theme_name }}, then open **Theme settings** in the editor's sidebar.
 
 The groups below are listed in the order the editor shows them.
 
-- [Colors](colors/): Color schemes, used by every section, and dark mode.
-- [Typography](typography/): The four fonts, the text scale, and each heading level's font, size, spacing and case.
-- [Layout](layout/): The maximum width of page content.
-- [Buttons](buttons/): Border, corner radius, font and case of primary and secondary buttons, and the pill radius.
-- [Input fields](input-fields/): Border thickness and corner radius of form fields.
-- [Popovers and drawers](popovers/): Color scheme, corners, border and shadow of the cart drawer, menus and dialogs.
-- [Icons](icons/): The stroke weight of the theme's icons.
-- [Social media](social-media/): Profile URLs behind the footer and announcement bar icons.
-- [Logo](logo/): Logo image, desktop and mobile width, and the inverse logo.
-- [Favicon](favicon/): Browser icon and the fallback social share image.
-- [Cart settings](cart-settings/): Drawer or page, free shipping bar, suggestions, gift wrap, the discount code field and installments.
-- [Discount display](discount-display/): How sale badges are written and colored, and promotion labels.
-- [Badges](badges/): Badge position, font, case and corners, and badges driven by product tags.
-- [Product cards](product-cards/): Image ratio, quick add and quick view, swatches, ratings, the new badge and card style.
-- [Variant picker](variant-picker/): Swatch style, controls per option, out-of-stock variants and size memory.
-- [Search](search/): What the search drawer shows before a shopper types.
-- [Currency code](currency-code/): Where prices show their three-letter currency code.
-- [Animations](animations/): Page transitions, card hover and reveal on scroll.
+- [Colors](colors/): The color schemes that sections use.
+- [Style](style/): {{ site.base_style }}, Pliego or Estampa.
+- [Favicon](favicon/): The icon in the browser tab.
+- [Typography](typography/): The display, body and voice fonts, and the size of headings.
+- [Motion](motion/): How much the store moves, how photos appear, and the home page carousel.
+- [Chapters](chapters/): The menu that is your navigation and your list of chapters.
+- [Badges](badges/): How long a product counts as new.
+- [Product cards](product-cards/): Quick add, the second photo, and sold-out cards.
+- [Bag](bag/): Free shipping, note, gift wrap, kit weight, the suggestion and a line under checkout.
+- [Social media](social-media/): The profile links in the footer.
 
-Settings that belong to one section are documented under [Sections](../sections/); settings that belong to one template are under [Templates](../templates/).
+Your logo is set in the [Header](../sections/header/) section, not here. Settings that belong to one section are documented under [Sections](../sections/), and the pages each template ships with under [Templates](../templates/).

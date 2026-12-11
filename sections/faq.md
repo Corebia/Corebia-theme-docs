@@ -2,43 +2,36 @@
 title: FAQ
 layout: default
 parent: Sections
-nav_order: 44
+nav_order: 83
 permalink: /sections/faq/
 ---
 
 # FAQ
 
-**FAQ** is an accordion of questions and answers. It takes up to fifteen items, and each one can be set to open by default. With two or more items, an **Expand all** button above the list opens or closes every answer at once.
+**FAQ** lists questions with answers that open and close, beside a heading.
 
-It can't be placed in the header or footer groups.
+| | |
+|---|---|
+| **Where you can add it** | Any page |
+| **Made for** | Every style |
+| **Ships in** | None. Add it from the theme editor. |
+
+## What it shows
+
+The heading beside the questions. Each question opens and closes its answer with a click, **Enter** or **Space**. All answers start closed.
+
+A question with no text is left out. With no heading and no questions, the section shows nothing.
 
 ## Settings
 
-- **Heading.** Default: `Frequently asked questions`.
-- **Subheading.** Optional. A line under the heading.
-- **Heading alignment.** **Left**, **Center** (default) or **Right**.
-- **Show heading.** Default: on. Turn it off when the section sits under a heading of its own. The three settings above only appear while it is on.
-- **Color scheme.** Default: scheme-1.
-
-### Spacing
-
-- **Top padding** / **Bottom padding.** Range: 0 to 300 px in 5 px steps. Default: 80 px each.
+- **Heading.** Default: `Questions`.
+- **Color scheme.** Default: **Scheme 1**.
 
 ## Blocks
 
-Up to **fifteen** FAQ item blocks.
+### Question
 
-- **Question.** Default: `Question`.
-- **Answer.** Rich text. Shown to customers on the storefront, so replace the sample answer with your own.
-- **Open by default.** Whether this item starts expanded. Default: off.
+New sections start with three sample questions, about sizes, sold-out pieces and returns, each with the answer `The answer, in a sentence or two.` They are shown to customers, so replace them with your own.
 
-## Tips
-
-- **Answer the questions support actually gets.** Sizing, delivery times, returns and materials cover most of them. Questions nobody asks make the section longer without making it more useful.
-- **Order by how often it's asked**, not by category. Shoppers read the first two or three and stop.
-- **Open at most one item by default.** It shows the accordion is interactive. Opening several defeats the point of having one.
-- **On a product page, keep it product-specific.** Store-wide policies belong on a dedicated page linked from the footer, not repeated under every product.
-
-## A note on rich results
-
-Earlier versions of this section published `FAQPage` structured data for Google rich results. Google retired that feature in May 2026: the documentation was removed, and the Rich Results Test and Search Console no longer report it. The theme no longer emits the markup. The section is unchanged for shoppers; there is simply no longer a search feature for it to feed.
+- **Question.** Default: `A question people ask`.
+- **Answer.** Rich text. Default: `The answer, in a sentence or two.`

@@ -8,7 +8,7 @@ permalink: /support/support-policy/
 
 # Support policy
 
-This page outlines the support Corebia provides for the Pave theme. Please read it before opening a ticket so you know what to expect.
+This page outlines the support Corebia provides for {{ site.theme_name }}. Please read it before opening a ticket so you know what to expect.
 
 ## What support covers
 
@@ -16,22 +16,21 @@ Our team can help with:
 
 - **Bug fixes.** Issues caused by the theme in its original (unmodified) state. If a feature documented in this guide is broken, we'll fix it.
 - **How-to questions.** Guidance on using built-in theme features, configuring sections and blocks, and getting the most out of the theme editor.
-- **Latest version, no customizations.** Issues you can reproduce on a fresh, unmodified install of the latest published version of Pave.
+- **Latest version, no customizations.** Issues you can reproduce on a fresh, unmodified install of the latest published version of {{ site.theme_name }}.
 
 ## What support does not cover
 
 We cannot help with:
 
-- **Custom code.** Modifications you (or a developer or AI tool) made to theme files, including custom Liquid added through the Custom Liquid section or block. See [Custom code](../../customization/custom-code/).
-- **AI-generated theme blocks.** Code added through AI-generated theme blocks or any third-party AI tooling.
+- **Custom code.** Modifications you (or a developer or an AI tool) made to theme files, including Liquid added through the Custom Liquid section or a Custom Liquid block. See [Custom code](../../customization/custom-code/).
 - **Third-party apps.** Installation, configuration, or conflicts caused by Shopify apps. Contact the app's developer.
-- **Design customizations.** Requests to change the visual design beyond the available theme settings, or to add features not built into Pave.
-- **New features.** Feature requests that go beyond Pave's current capabilities. We log these for future consideration but cannot promise implementation.
+- **Design customizations.** Requests to change the visual design beyond the available theme settings, or to add features not built into {{ site.theme_name }}.
+- **New features.** Feature requests that go beyond {{ site.theme_name }}'s current capabilities. We log these for future consideration but cannot promise implementation.
 - **SEO and conversion optimization.** Advice on ranking, ad spend, or conversion strategies.
 - **Business advice.** Pricing, fulfillment, customer service, or any operational matter.
 - **Shopify admin and platform.** Issues with checkout, payments, taxes, shipping, customer accounts, or anything inside the Shopify admin. Contact [Shopify Support](https://help.shopify.com/support).
 - **Rich text editor content edits.** Help with editing the content of pages, products, and articles in the Shopify admin.
-- **Custom translations.** Edits to the locale file (translations). Use a translation app instead. See [Multi-currency and language](../../features/multi-currency-language/).
+- **Custom translations.** Edits to the locale file (translations). Use **Edit default theme content** or a translation app instead. See [Custom code](../../customization/custom-code/#custom-translations).
 
 ## Response times
 
@@ -63,6 +62,6 @@ Themes purchased from the Shopify Theme Store are final sale. Refunds are handle
 
 ## Updates and new versions
 
-When a new version of Pave is released, you can update at any time from your Shopify admin. We recommend testing the new version on a duplicate before publishing. See [Duplicate your theme](../../customization/duplicating-your-theme/) and the [changelog](../../changelog/).
+When a new version of {{ site.theme_name }} is released, you can update at any time from your Shopify admin. We recommend testing the new version on a duplicate before publishing. See [Duplicate your theme](../../customization/duplicating-your-theme/) and the [changelog](../../changelog/).
 
 Updates do not carry over your customizations. If you've modified theme code, you'll need to re-apply those changes on the new version.

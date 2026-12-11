@@ -1,5 +1,12 @@
-title: Pave theme documentation
-description: Official documentation for the Pave Shopify theme by Corebia.
+title: Theme documentation
+description: Official documentation for the Corebia Shopify theme.
+
+# The theme's name and the name of its first style (both Corondel, as in the
+# theme's settings_schema.json and its first preset). Page bodies write
+# {{ site.theme_name }} and {{ site.base_style }}, never the names.
+theme_name: "Corondel"
+base_style: "Corondel"
+theme_version: "1.0.0"
 url: https://docs.corebia.com
 baseurl: ""
 
@@ -33,7 +40,7 @@ aux_links:
 
 aux_links_new_tab: false
 
-footer_content: 'Pave theme &copy; Corebia. Documentation last updated <span class="d-inline-block">{{ site.time | date: "%B %Y" }}</span>.'
+footer_content: 'Theme &copy; Corebia. Documentation last updated <span class="d-inline-block">{{ site.time | date: "%B %Y" }}</span>.'
 
 last_edit_timestamp: true
 last_edit_time_format: "%b %e %Y at %I:%M %p"
@@ -74,7 +81,6 @@ defaults:
 
 exclude:
   - README.md
-  - DOCUMENTATION_BUILD_REPORT.md
   - AUDIT_NOTES.md
   - .gitignore
   - Gemfile

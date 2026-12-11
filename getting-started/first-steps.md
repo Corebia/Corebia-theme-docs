@@ -8,105 +8,82 @@ permalink: /getting-started/first-steps/
 
 # First steps
 
-Once Pave is installed, work through these steps to get your storefront ready to launch.
+Once {{ site.theme_name }} is in your theme library, work through these steps to get your store ready to publish. Open the theme editor from **Online Store > Themes > Customize**.
 
-## 1. Upload your logo and favicon
+## 1. Choose your style
 
-Open the theme editor (**Online Store > Themes > Customize** on Pave), then click **Theme settings** in the left sidebar.
+Go to **Theme settings > Style** and check that the style is the one you want: **{{ site.base_style }}**, **Pliego** or **Estampa**. Each style has its own header, footer, product cards and bag. Decide this first, because the rest of the setup follows from it. See [The three styles](../styles/).
 
-- **Logo.** In the **Logo** category, upload your logo image and adjust **Logo width** and **Mobile logo width** to suit. The header shows it in the desktop bar and at the top of every page. On the home page the hero banner carries your brand name, so the logo stays out of its way on phones unless you also upload an **Inverse logo**, a light version made to sit over the hero.
-- **Favicon.** In the **Favicon** category, upload a `32 by 32 px .png` image. This is the small icon that appears in browser tabs and bookmarks.
-- **Social share image.** Also in the **Favicon** category, upload a `1200 by 628 px` image. This is the Open Graph and Twitter image used when your store is shared on social media and a page does not have its own image.
+## 2. Add your logo and favicon
 
-See [Logo](../../theme-settings/logo/) and [Favicon](../../theme-settings/favicon/) for the full reference.
+- **Logo.** Select the **Header** section and upload your logo in **Logo**. Adjust **Logo width** (60 to 240 px, default 120 px). Without a logo, the header shows your store name. See [Header](../../sections/header/).
+- **Favicon.** In **Theme settings > Favicon**, upload a square image. See [Favicon](../../theme-settings/favicon/).
 
-## 2. Configure colors and typography
+## 3. Set your colors and fonts
 
-- **Colors.** Open the **Colors** category in **Theme settings**. Pave ships with three color schemes, a light one, a dark one and a dark mode one; edit them, rename them or add more, and each section then picks the one it uses. See [Colors](../../theme-settings/colors/).
-- **Typography.** Open the **Typography** category. Choose heading, subheading, accent and body fonts from Shopify's font library, set the size of each heading level, and adjust **Text size** as needed. See [Typography](../../theme-settings/typography/).
-- **Buttons, fields and cards.** The **Buttons**, **Input fields**, **Badges** and **Product cards** categories set corner radius, borders and case across the store. A few minutes here changes the whole storefront's character. See [Theme settings](../../theme-settings/).
-
-## 3. Create your menus
-
-Pave reads menus from your Shopify navigation, not from the theme. To create or edit menus:
-
-1. In your Shopify admin, go to **Online Store > Navigation**.
-2. Edit the **Main menu** to add the links you want in the header. Its top-level links appear in the desktop bar, and links with children open a mega menu.
-3. Optionally create or edit the **Footer menu** to control the links in the footer columns.
-
-The navigation panel supports up to three levels of nesting. See [Navigation](../../features/navigation/).
+- **Colors.** In **Theme settings > Colors**, edit the color schemes. The first scheme colors every page; sections pick theirs with their **Color scheme** setting. See [Colors](../../theme-settings/colors/).
+- **Typography.** In **Theme settings > Typography**, choose the display, body and voice fonts and the **Type scale**. See [Typography](../../theme-settings/typography/).
 
 ## 4. Add your products and collections
 
 In your Shopify admin:
 
-1. Go to **Products** and add your products. For each product, upload high-quality images, set variant options (size, color), and configure pricing.
-2. Go to **Products > Collections** to group products into collections.
-3. Assign at least one image to each collection so the collection list section can display it.
+1. Go to **Products** and add your products, with photos, options (size, color) and prices. Give each photo alt text.
+2. Go to **Products > Collections** and group your products. Give each collection an image.
+3. For color options, set up Shopify's option swatches so cards and product pages show colors. See [Metafields](../metafields/#color-swatches).
 
-For the home page, set up at least:
+## 5. Make your chapters
 
-- A handful of products to feature in the **New arrivals** section.
-- Two or more collections for the **Collection list** section.
+Chapters are collections with their own colors, and they are what the header, the home page and many sections are built on. Create the two chapter metafields, give your chapter collections a ground and an ink, and add them to your main menu. See [Chapters](../chapters/).
 
-## 5. Connect the home page sections to your content
+## 6. Set up your menus
 
-Open the theme editor and select sections one at a time on the home page:
+The theme reads its menus from **Online Store > Navigation**:
 
-- **Hero banner.** Upload a desktop and (optional) mobile background image. Set the brand name overlay text.
-- **New arrivals.** Pick a product on each block. Until you do, the blocks show the first products of your catalog, so the section never looks empty.
-- **Brand message.** Replace the default heading and body copy with your brand voice. Add an image and link to a key collection.
-- **Collection list.** Pick two or three collections to feature.
-- **Brand image.** Upload a wide editorial image and pick a focal point.
-- **Journal.** Pick the blog whose latest posts it shows. The template points at a blog called `news`, which every new store has.
+- **Main menu.** This is the header's navigation and your list of chapters. Its top-level links show in the header, in order; links nested under them open as a submenu. To use another menu, choose it in **Theme settings > Chapters > Chapters menu**. See [Chapters](../../theme-settings/chapters/).
+- **Footer menu.** The **Link list** blocks of the footer show the menu you choose, **footer** by default. See [Footer](../../sections/footer/).
+- **Customer account menu.** The **Header** section's **Account menu** setting. Default: **customer-account-main-menu**, the menu Shopify creates for customer accounts.
 
-The **Newsletter** section sits above the footer, in the footer group, so it appears on every page. Select it from any page in the editor to confirm its heading and subtext. Signups become customers marked as accepting marketing. The newsletter popup is off by default; see [Newsletter](../../features/newsletter/) before turning it on.
+## 7. Fill in the home page
 
-See [Home page](../../templates/home-page/) for the full reference.
+Open the home page in the editor and go through its sections one at a time. Each style ships a different home page; see [The three styles](../styles/#what-each-style-ships-on-its-pages). Replace every sample heading and line with your own text, and choose the collections and products each section asks for. Sections that show chapters fill themselves from your Chapters menu.
 
-## 6. Set up checkout, taxes, and shipping
+## 8. Set up the bag
 
-Pave handles the storefront. Checkout, taxes, shipping, and payments are configured in your Shopify admin and are the same regardless of theme.
+In **Theme settings > Bag**, set the amount for free shipping, choose a gift wrap product if you offer one, and add a line under the checkout button. See [Bag](../../theme-settings/bag/).
 
-- **Payments.** `Shopify admin > Settings > Payments`. See the [Shopify Help Center: Payments](https://help.shopify.com/en/manual/payments).
-- **Shipping.** `Shopify admin > Settings > Shipping and delivery`. See the [Shopify Help Center: Shipping](https://help.shopify.com/en/manual/shipping).
-- **Taxes.** `Shopify admin > Settings > Taxes and duties`. See the [Shopify Help Center: Taxes](https://help.shopify.com/en/manual/taxes).
-- **Markets and multi-currency.** `Shopify admin > Settings > Markets`. See [Multi-currency and language](../../features/multi-currency-language/).
+## 9. Set up checkout, taxes and shipping
 
-## 7. Configure your store policies
+These are set in your Shopify admin, not in the theme:
 
-Pave automatically lists your Privacy policy, Terms of service, Refund policy and Shipping policy in the navigation panel when those policies exist, and a **Store policies** block can list them in the footer too.
+- **Payments.** **Settings > Payments**. See [Shopify Help: Payments](https://help.shopify.com/en/manual/payments).
+- **Shipping.** **Settings > Shipping and delivery**. A free shipping amount in the theme is only a message: create the free rate here. See [Shopify Help: Shipping](https://help.shopify.com/en/manual/shipping).
+- **Taxes.** **Settings > Taxes and duties**. See [Shopify Help: Taxes](https://help.shopify.com/en/manual/taxes).
+- **Markets.** **Settings > Markets**, for other countries, currencies and languages.
 
-- In your Shopify admin, go to **Settings > Policies**.
-- Use the prefilled templates as a starting point and edit them to match your business.
-- Save. The links appear automatically in Pave.
+## 10. Write your policies
 
-## 8. Set up store metadata
+In your Shopify admin, go to **Settings > Policies** and fill in your privacy policy and terms of service. The footer links to both next to the copyright line.
 
-- **Shop name.** `Shopify admin > Settings > General`. This is the fallback brand text shown anywhere a custom value is not set.
-- **Address and contact information.** `Shopify admin > Settings > General`. Used in invoices, packing slips, and the contact page.
-- **Currency.** `Shopify admin > Settings > General > Store currency`.
+## 11. Add your social links
 
-## 9. Preview every page
+In **Theme settings > Social media**, paste the addresses of your profiles. They show as icons in the footer. See [Social media](../../theme-settings/social-media/).
 
-Before publishing, walk through every key page in the preview to confirm everything looks right:
+## 12. Preview every page
+
+Before publishing, open each page in the preview, on a computer and on a phone:
 
 - Home page
-- Collection list page
-- Catalog page
-- Product page
-- Cart page
-- Search page
-- Blog page
-- Article page
-- Contact page
-- A page from a regular page template
-- Any alternate template you plan to use, such as the FAQ or size guide page
-- The cart drawer, by adding a product to the cart
-- 404 page (visit any non-existent URL)
+- A chapter's collection page, and a collection that is not a chapter
+- A product page, with and without a chapter
+- The bag panel (add a product) and the bag page
+- Search, with a word that finds products and one that finds nothing
+- Blog and an article
+- The contact page, the about page and any other page
+- The 404 page (visit an address that does not exist)
 
-## 10. Publish
+## 13. Publish
 
-When you are happy with the result, publish Pave from **Online Store > Themes** and announce your launch.
+From **Online Store > Themes**, click **Publish** on {{ site.theme_name }}.
 
-Need help? See [Contact support](../../support/contact/).
+Need help? See [Contact](../../support/contact/).

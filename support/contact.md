@@ -8,7 +8,7 @@ permalink: /support/contact/
 
 # Contact
 
-Pave is supported directly by Corebia. Send us the details below and we'll reply within **2 business days**, as set out in the [support policy](../support-policy/). Most requests are answered the next working day, and anything that takes a storefront offline or blocks checkout is handled immediately.
+{{ site.theme_name }} is supported directly by Corebia. Send us the details below and we'll reply within **2 business days**, as set out in the [support policy](../support-policy/). Most requests are answered the next working day, and anything that takes a storefront offline or blocks checkout is handled immediately.
 
 {% include contact-form.html %}
 
@@ -22,7 +22,7 @@ A complete request gets a faster, better answer.
 - **The steps that lead to it.** Click by click, so we can reproduce it here.
 - **A screenshot or a screen recording.** The single most useful thing you can attach.
 - **Browser and device.** "Chrome on macOS 15", "Safari on iPhone 15".
-- **Theme version.** In `Shopify admin > Online Store > Themes`, click Pave. The current version is at the top of the [changelog](../../changelog/).
+- **Theme version, and your style.** Give the version if you know it; the current one is at the top of the [changelog](../../changelog/). Tell us which style you use: **{{ site.base_style }}**, **Pliego** or **Estampa**, as set in **Theme settings > Style**.
 
 ## Before you write
 
@@ -33,7 +33,7 @@ Two things answer most questions faster than we can:
 
 ## Need a customization?
 
-Support covers the theme as it ships. For design changes, new features or integrations, hire a [Shopify Partner](https://www.shopify.com/partners/directory), who can extend Pave to your requirements. [Custom code](../../customization/custom-code/) explains where the line falls.
+Support covers the theme as it ships. For design changes, new features or integrations, hire a [Shopify Partner](https://www.shopify.com/partners/directory), who can extend {{ site.theme_name }} to your requirements. [Custom code](../../customization/custom-code/) explains where the line falls.
 
 ## Related
 

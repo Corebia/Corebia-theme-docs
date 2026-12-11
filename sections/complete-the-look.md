@@ -2,37 +2,47 @@
 title: Complete the look
 layout: default
 parent: Sections
-nav_order: 28
+nav_order: 32
 permalink: /sections/complete-the-look/
 ---
 
 # Complete the look
 
-**Complete the look** sells an outfit or a set in one click. It lists two to six products you choose, each with a checkbox and, where the product has variants, a menu to pick one. A running total and a single button add every ticked product to the cart together. An optional look image sits beside the list.
+**Complete the look** suggests up to three pieces that go with the product on the page, with their total and one **Add the look** button that adds them all to the bag.
 
-It can't be placed in the header or footer groups.
+| | |
+|---|---|
+| **Where you can add it** | Product pages only |
+| **Made for** | Every style |
+| **Ships in** | The product page of every style |
+
+## What it shows
+
+- Up to three complementary products that are in stock, as numbered rows with photo, name, price and **Add**. Each is added at its variant's minimum quantity. A product sold only with a subscription is left out.
+- **The look:** the total of the pieces, and **Add the look**, which adds every piece at once and opens the bag.
+- Beside the list, the chapter's image, else the first piece's photo.
+- **Weight bar of the set.** With it on, each row shows its variant's weight in grams, and a bar shows the total weight of the set.
+
+By style:
+
+- **{{ site.base_style }}.** A piece with sizes opens its row of sizes from **Add**. The product on the page is listed too, marked **This piece**. The chapter colors are only on the photo; the list uses the section's color scheme.
+- **Pliego and Estampa.** A product in a chapter paints the whole section in the chapter's colors.
+- **Estampa.** A piece from a drop that has not opened yet shows how many were made and when the drop opens instead of **Add**. It is left out of the total and of **Add the look**.
+
+With no complementary product in stock, the section shows nothing on your store. In the theme editor it shows its heading and a line that names the Search & Discovery app.
 
 ## Settings
 
-- **Look image.** Optional. A photograph of the whole look, shown beside the list.
-- **Heading.** Default: `Complete the look`.
-- **Products.** Two to six products. The look shows once two of them are available.
-- **Color scheme.** Default: scheme-1.
+The settings open with a note: "Pieces come from the complementary products set for each product in the Search & Discovery app. A product without any in stock shows nothing here."
 
-### Spacing
+- **Heading.** Empty: `Complete the look`.
+- **Color scheme.** Used when the product is in no chapter, and for the list in the {{ site.base_style }} style. Default: **Scheme 1**.
+- **Weight bar of the set.** Default: off.
 
-- **Top padding** / **Bottom padding.** Range: 0 to 300 px in 5 px steps. Default: 60 px each.
+## What it needs
 
-## How it behaves
+**Complementary products** come from Shopify's free **Search & Discovery** app. In the app, open **Product recommendations**, choose a product and add its complementary products. A product with none set shows nothing here.
 
-- Every available product starts ticked. The shopper unticks what they already own, and the total and the button label (`Add 3 items to cart`) follow along.
-- A product with more than one variant gets a menu of its variants. Choosing one updates that row's price and the total. Sold-out variants are listed but can't be chosen.
-- A sold-out product still shows, marked **Sold out**, but it can't be ticked.
-- With fewer than two available products the section shows nothing on your storefront. In the theme editor it shows a note asking for at least two.
+For the weights, fill in each variant's **Weight** in your Shopify admin.
 
-## Tips
-
-- **Photograph the look as a whole.** The image is what sells the set; the list is how it gets bought. A flat lay or a single styled shot works better than a product photo of one of the pieces.
-- **Three or four products is the sweet spot.** Two barely reads as a look, and six makes a long list with a long total.
-- **Lead with the anchor piece.** Products are listed in the order you pick them, so put the one the look is built around first.
-- **Watch availability.** When a piece sells out the look quietly shrinks, and below two available products it disappears. Swap sold-out pieces for something in stock.
+The chapter colors and image come from the product's chapter: its `custom.chapter` metafield, else the first of its collections that has `custom.chapter_ground` and `custom.chapter_ink`.

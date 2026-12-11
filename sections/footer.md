@@ -2,90 +2,94 @@
 title: Footer
 layout: default
 parent: Sections
-nav_order: 2
+nav_order: 103
 permalink: /sections/footer/
 ---
 
 # Footer
 
-The **Footer** closes every page. It carries a wordmark, the columns you build from blocks, a copyright line and, when you switch them on, your social and payment icons.
+The **Footer** closes every page: your menus, a newsletter form, the country and language selectors, Follow on Shop, social links, payment icons and the legal line.
 
-The Footer lives in the `footer` section group, so it can't be removed or placed on an individual template. The group ships with a [Newsletter](../newsletter/) section above the footer, which you can remove or replace.
+| | |
+|---|---|
+| **Where it is** | The **Footer** group, on every page. You can't remove it or add a second one. |
+| **Made for** | Every style. **Tagline** applies in {{ site.base_style }} and Pliego; **Large phrase** and **Accent color** apply in Estampa only. |
+| **Ships in** | The footer group of every style (see [What each style ships](#what-each-style-ships)) |
+
+## What it shows
+
+From top to bottom:
+
+1. **Estampa only:** the **Large phrase**, set very large across the page.
+2. **{{ site.base_style }} and Pliego:** a first column with your logo (or your shop name) and the **Tagline**.
+3. **The blocks**, in the order you set: newsletter, link lists and text.
+4. **A utility row:** the country and language selectors, your social links as icons, and the Follow on Shop button.
+5. **{{ site.base_style }} only:** an **Account** link, when customer accounts are on.
+6. **Payment icons**, from the payment methods active in your store.
+7. **The chapter colors strip:** one pair of color cells per chapter in **Theme settings > Chapters > Chapters menu**.
+8. **The legal line:** "© *year* *shop name*", the **Text after the copyright**, and links to your privacy policy and terms of service. Other policies are not listed here.
+9. **{{ site.base_style }} only:** your logo, or your shop name, very large and cropped at the foot of the page.
+
+Each part is left out when it has nothing to show.
+
+### Social links
+
+The social icons come from **Theme settings > Social media**: Instagram, TikTok, Facebook, X, Pinterest and YouTube. Only the networks with a link show. See [Social media](../../theme-settings/social-media/).
 
 ## Settings
 
-- **Wordmark.** Shown as a small wordmark at the top of the footer. Falls back to your shop name if empty.
-- **Show social media icons.** Default: on. The icons come from the links you fill in under [Social media](../../theme-settings/social-media/); an empty link shows no icon.
-- **Show payment icons.** Default: on. The icons are the payment methods actually enabled on your store, so this list is managed by Shopify, not by the theme.
-- **Color scheme.** Default: scheme-1.
-
-### Spacing
-
-- **Top padding** / **Bottom padding.** Range: 0 to 300 px in 5 px steps. Default: 65 px top and 30 px bottom. These are the largest values, used on screens 1920 px and wider, and they scale down on smaller screens.
+- **Color scheme.** The footer's colors. Default: **Scheme 1**.
+- **Logo.** An image for the first column ({{ site.base_style }} and Pliego) and the large name at the foot ({{ site.base_style }}). Empty: your shop name as text.
+- **Tagline.** A line under the shop name in the first column. {{ site.base_style }} and Pliego styles. Default: empty.
+- **Text after the copyright.** A short text after "© *year* *shop name*". Default: empty.
+- **Large phrase.** Estampa style only. A phrase set very large at the top of the footer. Default: `a phrase, set large.`
+- **Accent color.** Estampa style only. The accent of the footer's blocks. Default: `#FF5B1F`.
+- **Show country and language.** Shows the country and language selectors. Each selector shows only when your store has more than one country or language. Default: on.
+- **Show Follow on Shop.** Shows Shop's **Follow** button. See [Follow on Shop](../../features/follow-on-shop/). Default: on.
+- **Show payment icons.** Default: on. The footer group of every style ships with it off.
+- **Show chapter colors strip.** Default: on. The Estampa footer ships with it off.
 
 ## Blocks
 
-Each block becomes a column. The footer ships with two **Footer navigation** blocks: one headed `Shop` showing `main-menu`, and one showing your `footer` menu.
+The footer holds up to 6 blocks.
 
-### Footer navigation
+### Newsletter
 
-- **Heading.** Default: `Quick links`.
-- **Footer menu.** The Shopify menu to render. Default: `footer`. Only the top level is shown; sub-menus are ignored.
-- **Collapse into an accordion on mobile.** Folds the column under its heading on screens narrower than 750 px. Default: off, so the column stays open at every width.
+Limit: 1. An email field and a button (**Subscribe**; in Estampa, **Remind me**). Sign-ups become customers tagged `newsletter`, with email marketing consent, in **Customers** in your Shopify admin. After a sign-up the form shows "Thanks, you are subscribed." In Estampa, with a **Drop collection** chosen in the [header](../header/), sign-ups also get the tag `drop-` followed by that collection's ID.
 
-A menu with no links renders no column at all.
+- **Heading.** Shown above the field. In Pliego the heading is not shown above the field: it becomes the field's placeholder. Default: empty.
+- **Supporting line.** One line under the heading. Default: empty.
+
+### Link list
+
+Limit: 3. A list of links from one menu.
+
+- **Heading.** Shown above the links. In Pliego, with a heading, the block is one column of the menu's top-level links. Leave it empty to show a nested menu as one column per top-level item, with its sublinks. Default: empty.
+- **Menu.** The menu to list. Default: **Footer**. Outside that Pliego case, only the menu's top-level links are listed.
 
 ### Text
 
-- **Heading.** Default: `About us`.
-- **Text.** Rich text. Replace the sample copy before you go live.
+No limit. A heading and a short text.
 
-### Contact
+- **Heading.** Default: empty.
+- **Text.** Rich text. Default: empty.
 
-- **Heading.** Default: `Contact`.
-- **Email.** Rendered as a `mailto:` link.
-- **Phone.** Rendered as a `tel:` link.
-- **Address.** Rich text.
+## What each style ships
 
-### Email signup
+| Style | Blocks | Settings changed |
+|---|---|---|
+| Default footer group | Newsletter ("Stay in the loop"), Link list "Help" (**Footer** menu) | Payment icons off |
+| {{ site.base_style }} | Link list "Shop" (**Main menu**), Link list "Help" (**Footer** menu) | Tagline, payment icons off |
+| Pliego | Newsletter ("Email for the changelog"), Link list "Systems" (**Main menu**), Link list "Support" (**Footer** menu) | Payment icons off |
+| Estampa | Newsletter ("Join the list for the next drop"), two Link lists (**Main menu**, **Footer** menu) | Payment icons off, chapter colors strip off |
 
-A compact newsletter form. Addresses land in `Shopify admin > Customers`, tagged `newsletter` and marked as accepting marketing.
+The {{ site.base_style }} footer has no newsletter block. Its home page collects emails in the **Forecast** section instead. You can add a Newsletter block to the footer at any time.
 
-- **Heading.** Default: `Newsletter`.
+## What it needs
 
-### Follow on Shop
-
-Shopify's Follow on Shop button, which lets shoppers follow your store in the Shop app. Its colors are Shopify's and can't be changed. If Shopify doesn't render the button for your store, the column is left out.
-
-- **Heading.** Default: `Follow us`.
-
-### Image
-
-An image column, such as a certification mark or a second logo.
-
-- **Heading.** Optional.
-- **Image.** The block renders nothing until an image is set. Alt text is read from the image itself, falling back to your shop name.
-- **Image width.** Range: 40 to 400 px in 10 px steps. Default: 160 px.
-- **Link.** Optional. Makes the image a link.
-
-### Store policies
-
-Links to every policy you have filled in under `Shopify admin > Settings > Policies`. A store with no policies gets no column.
-
-- **Heading.** Default: `Policies`.
-
-## Country and language selectors
-
-These appear automatically at the top of the footer, and have no settings of their own:
-
-- The **country and currency selector** appears once your store sells in more than one country. Set them up in `Shopify admin > Settings > Markets`.
-- The **language selector** appears once your store publishes more than one language. Add languages in `Shopify admin > Settings > Languages`.
-
-If you only sell in one country and one language, neither selector renders. That's expected. See [Multi-currency and language](../../features/multi-currency-language/).
-
-## Tips
-
-- **Three or four columns is the sweet spot.** A footer that runs past that starts to read as a sitemap rather than a close.
-- **Use the Contact block for a real address.** Some markets require a business address on the storefront, and a footer block is the conventional place for it.
-- **Don't collect emails twice in a row.** The footer group already opens with a Newsletter section. If you add an **Email signup** block too, remove one of them.
-- **Accordions help long menus on phones.** Turn on **Collapse into an accordion on mobile** for a menu with many links, and leave short ones open so shoppers don't have to tap to see three links.
+| Content | Where you set it | Without it |
+|---|---|---|
+| Social icons | **Theme settings > Social media** | No icons |
+| Policy links | **Settings > Policies** in your Shopify admin | No policy links |
+| Chapter colors strip | Chapters in **Theme settings > Chapters > Chapters menu** | No strip |
+| Follow on Shop | Shop Pay active, and the Shop channel installed | No button |

@@ -8,89 +8,60 @@ permalink: /theme-settings/colors/
 
 # Colors
 
-Pave uses Shopify's **color schemes**. A scheme is a complete named palette; every section then chooses which scheme it uses, through its own **Color scheme** setting. Change a color once here and it updates everywhere that scheme is in use.
+{{ site.theme_name }} uses Shopify's **color schemes**. A scheme is a set of four colors. Sections that have a **Color scheme** setting choose one of them, so you change a color once here and every section that uses that scheme follows.
 
-The theme ships with three schemes:
+To open them, go to **Theme settings > Colors**.
 
-| Scheme | What it is |
+## The colors in a scheme
+
+| Setting | What it colors |
 |---|---|
-| scheme-1 | The light scheme the whole storefront uses by default. |
-| scheme-2 | A dark scheme, for sections you want to set apart. |
-| scheme-3 | A second dark scheme, tuned for dark mode. It is the default **Dark mode color scheme**. |
+| **Background** | The fill of the page or section. |
+| **Text** | Text, links and icons. Secondary buttons use it for their label and border. |
+| **Button** | The fill and border of solid buttons. |
+| **Button label** | The text on solid buttons. |
 
-You can add more, rename them and delete them from the theme editor.
+The theme works out two more colors from each scheme, so you don't set them:
 
-## Settings in a scheme
+- **Muted text**, for secondary lines such as dates and counts: the text color mixed into the background, pulled back toward the text color until it reads at a contrast of at least 4.5:1.
+- **Rules**, the thin lines between rows: a light mix of the text color into the background.
 
-### Backgrounds
+## The first scheme
 
-- **Background.** The page and section fill. Default: `#FAFAF7`.
-- **Background gradient.** An optional gradient that replaces the flat background.
-- **Surface.** Sits behind card surfaces such as the product card media and the collection list cards. Default: `#F4F2EE`.
-- **Surface elevated.** Third surface tier, for hover states and large dividers. Default: `#EDEAE3`.
+The first scheme in the list colors the whole page: the body of every page, and the header when **Chapter ink in the header** is off in the [Header](../../sections/header/) section. If you reorder schemes, the one you move to the top takes over.
 
-### Text
+## Schemes in each style
 
-- **Text dark.** The primary text color. Default: `#1A1815`.
-- **Text soft.** Secondary text, for captions and supporting copy. Default: `#6B655E`.
-- **Text muted.** Metadata, microcopy, low-emphasis labels. Default: `#9C968D`.
-- **Text light.** Text placed on dark surfaces and over images. Default: `#FAFAF7`.
+Each style's preset ships six schemes:
 
-### Interactive
+| Scheme | {{ site.base_style }} | Pliego | Estampa |
+|---|---|---|---|
+| 1 | `#F2F0EB` background, `#141312` text | `#FFFFFF` background, `#111111` text | `#0C0C0B` background, `#F1F0EA` text |
+| 2 | `#141312` background, `#F2F0EB` text | `#111111` background, `#FFFFFF` text | `#FF5B1F` background, `#0C0C0B` text |
+| 3 | `#1E4FA8` background, `#F6C21C` text | `#F4F4F4` background, `#111111` text | `#C6F21A` background, `#0C0C0B` text |
+| 4 | `#F2D3BC` background, `#A3123F` text | `#FFFFFF` background, `#555555` text | `#FF5FA8` background, `#0C0C0B` text |
+| 5 | `#86C6D3` background, `#0E1A1E` text | `#FFFFFF` background, `#111111` text | `#3CE6DC` background, `#0C0C0B` text |
+| 6 | `#BBC3B5` background, `#4A2C17` text | `#555555` background, `#FFFFFF` text | `#F1F0EA` background, `#0C0C0B` text |
 
-- **Accent.** The theme's accent color, used for highlights and active states. Default: `#7A8F75`.
-- **Button fill.** Primary button background. Default: `#1A1815`.
-- **Button text.** Primary button label. Default: `#FAFAF7`.
-- **Outline button text.** The label on secondary, outlined buttons. Default: `#1A1815`.
+In every scheme the button is the text color and the button label is the background color, except Pliego's scheme 4, where the button is `#111111` and its label `#FFFFFF`.
 
-### Feedback states
+You can add, rename and delete schemes in the editor.
 
-- **Success.** Confirmation text and fills, such as the cart savings amount and the added-to-cart button. Default: `#5A7855`.
-- **Warning.** The low-stock notice on the product page. Default: `#A66016`.
-- **Danger.** Errors and destructive actions. Default: `#8A2F2F`.
+## Chapter colors come first
 
-### Form fields
+A page that belongs to a [chapter](../../getting-started/chapters/) takes its colors from the chapter:
 
-- **Field background.** Sits behind the value typed into a field. Default: `#FAFAF7`.
-- **Field text.** The value typed into a field. Default: `#1A1815`.
-- **Field border.** The outline of text fields, selects and text areas. Default: `#6B655E`.
+- In {{ site.base_style }}, a chapter's collection page and the pages of its products are painted in the chapter's ground and ink.
+- In Estampa, those pages keep the first scheme and use the chapter's ground as their accent color.
+- In Pliego, those pages keep their scheme.
 
-The thickness and corner radius of fields are set under [Input fields](../input-fields/).
+When a chapter's ink does not reach a contrast of 4.5:1 on its ground, the theme uses the first scheme's text or background color instead, whichever reads better, and black or white if neither does.
 
-## Dark mode
+## Colors in photos
 
-Below the schemes, two settings let the storefront follow a visitor's device.
+With **Image reveal** set to **Two inks to color** in [Motion](../motion/), a photo first appears printed in two colors. In a chapter, those are the chapter's ground and ink. Elsewhere they are the first scheme's background and text.
 
-- **Follow the visitor's dark mode.** Default: off. When the visitor's device is in dark mode, the page and every section on the first color scheme use the dark mode scheme instead.
-- **Dark mode color scheme.** Shown when the setting above is on. Default: scheme-3.
+## Related
 
-Only the first scheme in your list switches. A section you have deliberately set to another scheme, such as a dark band on scheme-2, keeps its colors in both modes, so the contrast you designed between sections survives. If you pick the first scheme itself as the dark mode scheme, nothing changes.
-
-## Contrast is your responsibility
-
-The defaults are chosen to clear the WCAG AA contrast ratio of 4.5:1 for body text. Once you change them, that is no longer guaranteed. The help text under each color in the editor names the ratio it needs.
-
-The pairs that matter most:
-
-| Foreground | Background | Needs |
-|---|---|---|
-| Text dark | Background | 4.5:1 |
-| Text dark | Surface | 4.5:1 |
-| Text soft | Background | 4.5:1 |
-| Text muted | Background | 4.5:1 |
-| Text light | Any image overlay or dark surface | 4.5:1 |
-| Button text | Button fill | 4.5:1 |
-| Field text | Field background | 4.5:1 |
-| Field border | Background | 3:1 |
-
-Text larger than 18 pt, borders and icons need 3:1 rather than 4.5:1. Any contrast checker will tell you the ratio between two hex values. It is worth a minute per pair: low-contrast text is the most common accessibility failure on a storefront, and it costs sales before it costs anything else.
-
-If you turn on dark mode, check the dark mode scheme's pairs too. It is a whole second set of colors that visitors will read.
-
-## Tips
-
-- **Two or three schemes are usually enough.** One light, one dark, alternated down the page, gives rhythm without turning the storefront into a swatch book.
-- **Set the schemes before you build pages.** Section colors reference schemes by name, so adding a scheme later means revisiting every section that should use it.
-- **Text muted is easy to overdo.** It is designed for metadata such as a date or a SKU. Body copy set in it strains the eye even when it passes.
-- **Change Surface, not Background, when a section needs separating.** That is what the surface tiers are for, and it keeps the page background consistent.
-- **Preview dark mode before you turn it on.** Switch your own device to dark mode and walk the home page, a product and the cart. Images with white backgrounds stand out much more against a dark page.
+- [Style](../style/)
+- [Chapters](../../getting-started/chapters/)

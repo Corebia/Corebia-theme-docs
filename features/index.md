@@ -8,30 +8,44 @@ permalink: /features/
 
 # Features
 
-Pave implements every feature the Shopify Theme Store requires, plus a few extras. Each page below says what the feature is, where it appears, how to set it up, and what to check when it isn't showing.
+These pages cover the features every Shopify Theme Store theme must support: how each one works in {{ site.theme_name }}, and where you set it up. Each page names the theme editor setting or the Shopify admin page to use.
 
-## Storefront experience
+## Pages and sections
 
-- [Navigation](navigation/): The desktop bar, mega menus, the side panel and nesting.
-- [Search](search/): Predictive search and faceted filtering.
-- [Product recommendations](product-recommendations/): Related and complementary products.
-- [Product media](product-media/): Images, video, 3D models, variant images and focal points.
-- [Swatches](swatches/): Color and image swatches, and where their colors come from.
-- [Customer accounts](customer-accounts/): The account entry point in the header.
+- [Sections everywhere](sections-everywhere/)
+- [Multi-level menus](multi-level-menus/)
+- [Search](search/)
+- [Newsletter forms](newsletter/)
+- [Image focal points](image-focal-points/)
+- [Images for social sharing](social-sharing/)
 
-## Selling
+## Products
 
-- [Selling plans](selling-plans/): Subscriptions in the cart.
-- [Gift cards](gift-cards/): The gift card page, its QR code and Apple Wallet.
-- [Pickup availability](pickup-availability/): In-store pickup on the product page.
-- [Shop Pay Installments](shop-pay-installments/): The pay-in-installments banner.
-- [Follow on Shop](follow-on-shop/): The Shop app follow button.
-- [Accelerated checkout](accelerated-checkout/): Dynamic checkout buttons.
-- [Unit pricing](unit-pricing/): Price per unit, where markets require it.
-- [Discount codes](discounts/): The cart field, automatic discounts and how savings are shown.
-- [Newsletter](newsletter/): Every place a store can collect an address.
-- [Multi-currency and language](multi-currency-language/): Country and language selectors, the ten languages the theme ships, and right-to-left layout.
-- [Social sharing](social-sharing/): The share control and link previews.
-- [B2B](b2b/): Company locations, quantity rules, volume pricing and the quick order list.
+- [Rich product media](rich-product-media/)
+- [Variant images](variant-images/)
+- [Pickup availability](pickup-availability/)
+- [Related product recommendations](related-products/)
+- [Complementary product recommendations](complementary-products/)
+- [Unit pricing](unit-pricing/)
+- [Shop Pay Installments](shop-pay-installments/)
+- [Selling plans](selling-plans/)
+- [Gift cards](gift-cards/)
 
-Settings that shape these features live under [Theme settings](../theme-settings/); the sections that render them are under [Sections](../sections/) and [Templates](../templates/).
+## Collections and search
+
+- [Faceted search filtering](faceted-filtering/)
+
+## Bag and checkout
+
+- [Discounts](discounts/)
+- [Accelerated checkout buttons](accelerated-checkout/)
+
+## International
+
+- [Country selection](country-selection/)
+- [Language selection](language-selection/)
+
+## Customers
+
+- [Account component](account-component/)
+- [Follow on Shop](follow-on-shop/)

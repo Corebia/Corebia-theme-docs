@@ -8,7 +8,7 @@ permalink: /support/
 
 # Support
 
-Pave is supported directly by Corebia. This page is where the theme's **Support** link in your Shopify admin brings you.
+{{ site.theme_name }} is supported directly by Corebia. This page is where the theme's **Support** link in your Shopify admin brings you.
 
 ## Get help
 
@@ -21,7 +21,7 @@ We reply within **2 business days**. Anything that takes a storefront offline or
 Two things answer most questions faster than we can:
 
 - **[FAQ](faq/).** The questions we get most often, with answers.
-- **The documentation.** Every setting in the theme is documented, under [Theme settings](../theme-settings/), [Sections](../sections/) and [Templates](../templates/). If a setting isn't doing what you expect, its page will usually say why.
+- **The documentation.** Every setting in the theme is documented, under [Theme settings](../theme-settings/), [Sections](../sections/) and [Templates](../templates/), and chapters and metafields under [Getting started](../getting-started/). If a setting isn't doing what you expect, its page will usually say why.
 
 ## What support covers
 

@@ -2,35 +2,35 @@
 
 Internal notes on the state of this documentation and of the theme it documents. Excluded from the built site by `_config.yml`.
 
-Last reconciled against the theme: **2026-09-28**, theme at `Pave 1.0.0`, branch `feature/f19-submission` (commit `cf15c1ed`).
+Last reconciled against the theme: **2026-12-11**, theme commit `53986a8f` (worktree `plantilla-r6-10`, branch `feature/r6-10-demo-content`). The pass of 2026-12-10 (`2f58beec`) rewrote or deleted every page of the previous theme; the pass of 2026-12-11 compared every section, block and theme setting (label, type, options, range, default, help text, editor visibility) with the schemas at `53986a8f`, labels resolved through `locales/en.default.schema.json`, and brought the pages in line with the names Corondel, Pliego and Estampa.
 
 ## How this documentation is kept true
 
-Every reference page under [Sections](sections/), [Templates](templates/) and [Theme settings](theme-settings/) documents settings that exist in `plantilla/`, with the labels, options, ranges and defaults the merchant actually sees.
+Every reference page documents settings that exist in the theme, with the labels, options, ranges and defaults the merchant sees in the editor. Those labels come from `locales/en.default.schema.json`, resolved from the `t:` keys in `config/settings_schema.json` and each section's `{% schema %}` block. When the theme changes a label, an option or a default, the page is wrong until it is updated. Nothing breaks: the page simply lies.
 
-Those labels come from `plantilla/locales/en.default.schema.json`, resolved from the `t:` keys in each section's `{% schema %}`. When the theme changes a label, an option or a default, the corresponding page here is wrong until it is updated. The failure mode is silent: nothing breaks, the page simply lies.
+**Before any Theme Store submission, re-check the reference pages against the theme's schemas.** Requirement 21 asks that the documentation be consistent with the copy in the theme settings.
 
-**Before any Theme Store submission, re-check the reference pages against the theme's schemas.** The drift found on 2026-09-08 had accumulated over four months and touched every reference page in the site. One page alone was missing 47 settings.
+The pages that describe styles and chapters (`getting-started/styles.md`, `getting-started/chapters.md`, `getting-started/metafields.md`) are read from the theme's Liquid, not from a schema. Re-check them whenever a `metafields.` read, a `settings.style` branch or a listing under `listings/` changes.
 
-The 2026-09-28 pass came after F1 to F19 (theme blocks, languages and RTL, B2B, accessibility, motion, editorial sections): three weeks of feature work that again touched every reference page, and added 17 merchant-facing sections (21 new section files in all), 9 theme settings groups, 12 theme blocks and 12 templates the site did not document.
+## The theme's names are variables
 
-A second pass the same day took in the 25 non-merge theme commits from `505f32db` to `fe6c0e3b` (F19 review rounds): four new settings (Content width on Section and Store locations, Columns on mobile on New arrivals, Show back link and breadcrumb on Main article), renamed labels (the mobile gallery options, the policy page's back link, Shop by color, Personalization), 56 new help texts and 4 reworded ones, changed template defaults and a round of storefront behavior changes, touching 42 published pages.
-
-A third pass took in the 15 non-merge commits from `fe6c0e3b` to `cf15c1ed` (the Theme Store text fixes and the settings-matrix fixes): the Details block's custom rows now open with **First row** to **Fourth row** headers and read **Label** and **Value** (setting ids unchanged), the 404 button defaults to `Continue shopping`, the recommendations help text names the "Shopify Search and Discovery" app, and storefront fixes for long names in the hero and header, the placeholder slide, a 0 px input border, the hidden unavailable style, the drop template's fresh install and `?variant=` links, touching 10 published pages.
+The theme is **Corondel**, and its three presets (styles) are **Corondel**, **Pliego** and **Estampa**. Their internal style keys, `base`, `archivo` and `ruido` (the values of `settings.style`), are never shown to a merchant and are not written on any page. Page bodies write the theme's name and the first style's name through `{{ site.theme_name }}` and `{{ site.base_style }}`, defined in `_config.yml` together with `theme_version`; Pliego and Estampa are written out. Front matter is not processed by Liquid, so titles and descriptions say "the theme". These two, and `{{ site.theme_version }}` on the home page, are the only Liquid outputs page bodies use.
 
 ## Theme metadata this site depends on
 
-From `plantilla/config/settings_schema.json`:
+From `config/settings_schema.json` at `53986a8f`:
 
 ```json
 {
-  "theme_name": "Pave",
+  "theme_name": "Corondel",
   "theme_version": "1.0.0",
   "theme_author": "Corebia",
   "theme_documentation_url": "https://docs.corebia.com",
   "theme_support_url": "https://docs.corebia.com/support/"
 }
 ```
+
+The changelog and `_config.yml` say **1.0.0**, as the schema does.
 
 `theme_support_url` points at the support index, so `support/index.md` is the page a merchant lands on from their Shopify admin. It has to work as a landing page, not just as a section index.
 
@@ -59,9 +59,11 @@ written inside a comment must not contain Liquid tags.
 
 ## Known gaps
 
-1. **The contact form is not live yet.** The page is built for it; the form itself has to be created. See below.
-2. **No screenshots.** Every reference page is text. Screenshots of the sections in place would help, and can only be taken once a demo store exists.
-3. **English only.** The theme now ships storefront and editor translations in ten languages (en, es, fr, it, de, pt-BR, pt-PT, nl, sv, pl), but this site documents the English editor labels only. A merchant working in another admin language sees translated labels.
+1. **The contact form.** The page is built for the Tally form set in `tally_form_id`; check that the form still has the fields below before each submission.
+2. **No screenshots.** Every page is text.
+3. **English only.** The theme ships storefront and editor translations in ten languages (en, es, fr, it, de, pt-BR, pt-PT, nl, sv, pl), but this site documents the English editor labels only.
+4. **Shopify admin paths are not re-verified per release.** Pages name admin paths such as **Settings > Metafields and metaobjects**; Shopify renames these from time to time.
+5. **Feature pages.** `features/` is written from requirement 4 of the Theme Store requirements; the part A pages link only to its index, not to individual feature pages.
 
 ## Building the contact form
 
@@ -86,7 +88,7 @@ If Tally ever changes that contract, their **Share > Embed > Standard embed > Ge
 | Theme name | *"if you offer multiple themes"*. Corebia ships one, so this is **not required** |
 | Subject | Conditional: if included, it must populate the email subject line |
 
-So six required fields, and two that don't apply while Pave is the only theme.
+So six required fields, and two that don't apply while Corebia sells one theme.
 
 Do **not** ask for budget, phone number or project type. §21 names those as the fields to avoid. That is an agency enquiry form, not a support form.
 
@@ -107,13 +109,11 @@ Do **not** ask for budget, phone number or project type. §21 names those as the
 
 ## Things the theme does that are worth knowing when writing docs
 
-- **Complementary products is not a section.** It is a mode of the Product recommendations section, chosen with its **Recommendation type** setting. A page exists at `sections/complementary-products.md` because merchants search for the term; the Sections index lists it as a mode, not a section.
-- **Collection list is `sections/collections-list.liquid`.** The docs page is `sections/collection-list.md` because the editor calls the section "Collection list". Keep the docs name and URL; the theme file name is not something a merchant sees.
-- **The theme ships fourteen alternate templates**: three product (`editorial`, `gift-card`, `quick-order`), two collection (`all`, `lookbook`) and nine page (`contact` plus `about`, `accessibility`, `contact-stores`, `drop`, `editorial`, `faq`, `lookbook`, `size-guide`). Catalog, contact and lookbook collection have their own pages; the rest are grouped in `templates/product-templates.md` and `templates/page-templates.md`.
-- **Customer pages are Shopify's**, not the theme's. The theme ships no `templates/customers/*` and the account entry point in the header is Shopify's own component.
-- **Sections with no editor presence.** Product card fragment, Product quick view, Search empty state, Cart drawer and Cart suggestions have no settings and no presets; they are rendered by the layout or fetched over the network. Cart drawer and suggestions are configured under Theme settings > Cart. **Predictive search** does have six settings in its schema, but the section sits in no template or group, so a merchant can never reach them and they always run at their defaults. The docs page describes the results panel instead of the settings.
-- **Newsletter popup** is rendered from `layout/theme.liquid` and is **off by default** since F19.
-- **Theme labels are American English** since F19 (`2c1d8484`): "Shop by color", "Personalization" and "center". The docs quote labels verbatim and write prose in American English.
-- **Template defaults can differ from section defaults.** `templates/product.json` ships the gallery as **2 columns** with **Large** media, and `templates/collection.json` ships the **Horizontal bar above the grid** filter layout with **4 columns**, while the schemas keep **Thumbnails**, **Medium**, **Sidebar** and **3 columns** so existing stores don't move on upgrade. The reference pages give the schema default and name the template's value beside it.
-- **Quick add and quick view share one popup.** With quick add on, a card's `+` on a product with options to choose opens the quick view popup, even when **Show a quick view button on cards** is off. Products with one variant, or with color as their only option, are added directly.
-- **Some theme help texts contain em dashes** (`badge_tag_pairs`, `card_swatch_radius`). Rephrase them, never copy them.
+- **Listings.** `listings/<preset>/templates/*.json` and `listings/<preset>/sections/*.json` (folders `corondel`, `pliego`, `estampa`) replace the root files when a merchant adds that style's preset. Changing **Theme settings > Style** later changes no template: pages keep their sections, and fonts and colors stay (the select is one setting; the preset's fonts and colors are other settings).
+- **The Chapters menu is the header's navigation.** `settings.chapter_menu` (default `main-menu`) is the only menu the header reads; a top-level link to a collection with `custom.chapter_ground` and `custom.chapter_ink` is a chapter, numbered in menu order.
+- **Many settings work in one or two styles only.** The editor hides them in the other styles (`visible_if` on `settings.style`; 7 theme settings and 29 section settings at `53986a8f`), and resource pickers that cannot take a condition say so in their help text. The pages say which style each one is for. Theme settings: Struck-through sold-out pieces (Estampa), Show free-shipping bar (Corondel), Kit weight bar (Pliego), Automatic carousel on mobile (Corondel), Card to product transition (not Estampa), Quick add (Corondel and Pliego; in Estampa only while struck-through cards are on).
+- **Bag note** is on the bag page only, not in the panel.
+- **The logo is a Header section setting**, not a theme setting.
+- **No theme blocks.** The theme has no `blocks/` folder; app blocks are accepted by the Product and Featured product sections only.
+- **No reviews display.** The theme reads no reviews metafield.
+- **Help texts use English quotes** (“ ”) in the schema; quote them as the editor shows them.

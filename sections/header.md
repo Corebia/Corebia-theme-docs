@@ -2,100 +2,81 @@
 title: Header
 layout: default
 parent: Sections
-nav_order: 1
+nav_order: 101
 permalink: /sections/header/
 ---
 
 # Header
 
-The **Header** appears on every page of the storefront. It has two parts that work together:
+The **Header** is the bar at the top of every page: your logo or shop name, the main navigation, search, the customer account and the bag. It also holds the menu panel that opens from the menu button.
 
-- **A desktop bar.** With the default **Inline bar** style, screens 990 px and wider get a header bar with your logo, the top-level links of your menu, search, the country and language selectors and the cart.
-- **A navigation panel.** The menu button at the top right opens a panel carrying the full menu, search, the cart, Follow on Shop, the country and language selectors and your policy links. On phones and tablets it is the only navigation. On desktop with the inline bar, the menu button only appears when the panel holds something the bar doesn't: a [Custom link](#custom-link) block, a second [Navigation](#navigation) block, the Follow on Shop button, or a B2B buyer's locations. Otherwise the bar already shows everything, and the customer account button, when accounts are on, takes the menu button's place.
+| | |
+|---|---|
+| **Where it is** | The **Header** group, on every page. You can't remove it or add a second one. |
+| **Made for** | Every style. Several settings apply to one style only (see [Settings](#settings)). |
+| **Ships in** | The header group of every style |
 
-Wherever the bar isn't shown, a search icon, a cart icon with the item count and the customer account button sit beside the menu button. Once the page scrolls content under them, they get a solid background in the page's colors, with a thin border, so they never sit on top of text or images.
+## What it shows
 
-The Header lives in the `header` section group, so it can't be removed or placed on an individual template.
+The links of the bar and of the menu panel come from the menu chosen in **Theme settings > Chapters > Chapters menu** (by default, **Main menu**). The header has no menu setting of its own. A top-level link that points to a chapter (a collection with the `custom.chapter_ground` and `custom.chapter_ink` metafields) is shown as a chapter, numbered I, II, III in menu order. Other links are plain links. Menus can nest up to three levels.
+
+When the links don't fit in one row, the bar first shows the chapter numerals without the names, and then the menu button only. On phones and tablets the menu button is always shown.
+
+### In the {{ site.base_style }} style
+
+- The bar is fixed at the top of the page. From 900 px it shows the logo on the left, the navigation in the center, and the data line, search, account and bag on the right.
+- **Chapter colors.** The bar takes the colors of the chapter under it as the page scrolls, and goes back to the page's own colors where there is none. On a page without a chapter, the data line shows the **Header line where the page has no chapter** setting.
+- **Data line.** On a chapter page, the line shows the chapter's `custom.chapter_line` and, when the chapter has a `custom.chapter_timezone`, the local time there.
+- **Chapter preview.** From 900 px, pointing at or focusing a chapter link shows a preview under it: the collection image, the data line, the number of pieces and the local time.
+- **Menu panel.** A full-screen panel. Each chapter is a band in its colors, with its numeral, name, data line, local time and collection image. Your other links and the **Account** link sit under the bands. With no chapter in the menu, the panel lists all links as one column.
+
+### In the Pliego style
+
+- The bar is sticky and always shown. It shows the logo (without one, a small drawn mark and your shop name), the top-level links as plain text (a link with sublinks has an arrow that opens them in a dropdown), the search button with its `Ctrl K` hint, the account and the bag. Chapter colors and the data line are not used.
+- **Mega menu.** From 900 px, pointing at or focusing a chapter link opens a panel under the bar with the chapter's name, data line, `custom.chapter_version` (when set), a **View all** link and the chapter's first four products with photo and price.
+- **Command bar.** The search button opens the command bar (see [Command bar results](../command-search/)). `Ctrl K`, `⌘K` and `/` open it too.
+- **Menu panel.** A sheet with your logo as its title, a search entry, every link of the menu with its sublinks, the account and the country and language selectors. Chapters show their collection image and version.
+
+### In the Estampa style
+
+- The bar is sticky and always shown on one row: the logo, the top-level links as plain text with each chapter's numeral raised after its name, the **Drops** menu button (only when the links don't fit), **Search** as a word, **Account** and the bag with its count. The bag is outlined when it is empty and filled when it isn't.
+- Each chapter's numeral is its `custom.chapter_numeral` metafield, or the roman numeral when it is empty.
+- **Transparent header.** On the home page, the bar sits over the top of the page, clear over the photo, and turns solid after 100 px of scroll.
+- **Drop clock.** With a drop collection chosen, the bar counts down to the drop's opening (see [Drop collection](#settings)).
+- **Menu panel.** It covers the screen: a search row that opens the [search panel](../search-panel/), every link of the menu with each drop's state, then the account.
+
+### In every style
+
+- **Search** opens the [search panel](../search-panel/) (in Pliego, the command bar when it is on). Without JavaScript it is a link to the search page.
+- **Bag** shows the number of items and opens the [bag drawer](../cart-drawer/). Without JavaScript it is a link to the bag page.
+- **Account.** When customer accounts are on in your Shopify admin (**Settings > Customer accounts**), the header shows Shopify's account button, on phones and on desktop. Signed out, it opens sign-in; signed in, it opens the menu chosen in **Account menu**.
+- **Country and language.** The menu panel holds the country and language selectors. Each one shows only when your store has more than one country or language.
 
 ## Settings
 
-### Branding
+- **Logo.** An image shown instead of your shop name, in the bar and as the title of the menu panel. Empty: your shop name as text.
+- **Logo width.** From 60 px to 240 px, in steps of 10 px. Default: 120 px. Help text in the editor: "The logo is never taller than 48 px, so a square or tall logo stays narrower than this."
+- **Account menu.** The menu Shopify's account button opens for a signed-in customer. Default: **Customer account main menu**.
+- **Chapter ink in the header.** {{ site.base_style }} style only. On, the bar follows the colors of the chapter under it and swaps the data line as you scroll. Off, the bar keeps the first color scheme of **Theme settings > Colors**. Default: on.
+- **Header line where the page has no chapter.** {{ site.base_style }} style only. The data line on pages without a chapter, and over the grid of a chapter's collection page. Empty: no line. Default: empty.
+- **Command bar.** Pliego style only. On, the search button opens the command bar. Off, it opens the search panel. Default: on.
+- **Photos in the mobile menu.** Pliego style only. On, chapters in the menu panel show their collection image. Default: on.
+- **Chapter preview in the menu.** {{ site.base_style }} style only. On, pointing at a chapter link shows its preview. Default: on.
+- **Transparent header over the photo.** Estampa style only. Help text in the editor: "Home page only." Default: on.
+- **Drop collection.** Estampa style only (help text in the editor: "Used in the Estampa style only."). The collection the drop clock counts down to. With one chosen, the newsletter form in the footer also tags each sign-up with `drop-` followed by the collection's ID, so you can find who signed up for that drop. Default: none.
+- **Drop clock.** Estampa style only. On, from 1201 px wide and on every page except the home page, the bar shows "*Name* opens in" and a countdown to the drop collection's `custom.drop_opens_at`. It shows only while that date is in the future. Default: on.
 
-- **Show shop branding.** Displays the shop logo or name in the top left of every page. Default: on. On the home page, without an **Inverse logo** set in [Logo](../../theme-settings/logo/), the brand stays hidden while the header sits over the hero, because the hero already carries your name there, and appears once the page scrolls and the header takes its solid background. With an inverse logo, that version shows over the hero. From 990 px up, the inline bar shows your logo or brand text in its own place, so this setting governs smaller screens and the **Menu panel** style.
-- **Brand text.** Defaults to the shop name if left empty. Only visible when no logo is set. A long name stays on one line and is cut short with an ellipsis before the search, cart, account and menu icons.
-- **Brand text size.** Range: 10 to 32 px in 1 px steps. Default: 16 px.
-- **Brand link.** Where the brand links to. Defaults to the home page if left empty. The logo in the desktop bar uses the same link.
+## What it needs
 
-**Brand text**, **Brand text size** and **Brand link** are shown when **Show shop branding** is on.
+| Content | Where you set it | Without it |
+|---|---|---|
+| The navigation | **Theme settings > Chapters > Chapters menu**, and the menu itself in **Content > Menus** | No links in the bar |
+| Chapter colors, numerals, previews | Collection metafields `custom.chapter_ground` and `custom.chapter_ink` (type **Color**) | Links show as plain links |
+| Data line | Collection metafield `custom.chapter_line` (single line text) | No line |
+| Local time | Collection metafield `custom.chapter_timezone` (single line text, an IANA time zone such as `Europe/Lisbon`) | No time |
+| Estampa numerals | Collection metafield `custom.chapter_numeral` (single line text) | The roman numeral |
+| Pliego version | Collection metafields `custom.chapter_version` (single line text) and `custom.chapter_released` (date) | No version line |
+| Estampa drop clock | Collection metafield `custom.drop_opens_at` (date and time) on the **Drop collection** | No clock |
+| Account button | **Settings > Customer accounts** in your Shopify admin | No account button |
 
-### Navigation panel
-
-- **Shop name link.** Where the large shop name at the top of the panel links to. Defaults to the home page if left empty.
-- **Navigation heading text.** The large heading at the top of the panel. Defaults to the shop name if left empty.
-- **Navigation heading size.** Range: 16 to 48 px in 2 px steps. Default: 28 px.
-- **Panel width.** Width of the panel as a percentage of the screen, on screens 750 px and wider. On phones the panel fills the screen. Range: 25% to 50% in 5% steps. Default: 35%.
-- **Customer account menu.** The menu shown inside the customer account panel. Leave empty to use the default account links.
-- **Show Follow on Shop.** Lets shoppers follow your store on the Shop app from the navigation panel. Default: on.
-- **Show country/region selector.** Lets shoppers pick the country they are shopping from, and the currency they see. Only shown when your store sells to more than one country. Default: off.
-- **Show language selector.** Lets shoppers pick the storefront language. Only shown when your store has more than one language published. Default: off.
-- **Hover trigger size.** Size of the invisible square at the top right of the home page that opens the panel when a mouse points into it. Touch screens ignore it, and it is off wherever the menu button is hidden. Range: 80 to 300 px in 10 px steps. Default: 150 px.
-
-The panel's colors come from theme settings rather than from this section. See [Popovers and drawers](../../theme-settings/popovers/).
-
-### Desktop layout
-
-- **Desktop menu style.** Applies from 990 px up.
-  - **Inline bar (links, search and cart in the header)** (default) adds the header bar with the menu's top-level links, search and the cart, with search and the cart as icons. Links with children open a mega menu, and a long menu wraps onto a second line rather than hiding links.
-  - **Menu panel (hamburger only)** keeps the menu button as the only navigation on every screen size.
-- **Logo position.** Where the logo sits in the inline bar. **Left** (default) or **Center**. Shown when **Desktop menu style** is set to the inline bar.
-- **Sticky header.** Whether the header stays on screen while the page scrolls. **Always visible** (default), **Show on scroll up** or **Scrolls away with the page**.
-- **Show back-to-top button.** Appears after about one screen of scrolling. Returns to the top of the page and moves keyboard focus there. Default: off.
-- **Show mobile bottom navigation.** A fixed bar below 990 px with links to the home page, search, the cart and the account. The account link appears only when customer accounts are turned on. Default: off.
-- **Color scheme.** Applied to the header bar and the menu button. Default: scheme-1.
-
-## Blocks
-
-The header takes three block types, in any order. It ships with one **Navigation** block pointing at `main-menu`.
-
-### Navigation
-
-Renders a Shopify menu. In the panel it becomes a vertical list with up to three levels: parent, sub-menu and sub-sub-menu. In the inline desktop bar its top-level links become the bar's links, and a link with children opens a mega menu.
-
-- **Main menu.** The Shopify menu to render. Default: `main-menu`.
-- **Menu style.** How the desktop mega menu lays out a top-level link's children. **Text columns** (default), **Collection images** or **Product images**. Images come from the collection or product a menu item points at, so an item that links anywhere else shows as text.
-
-Only the first **Navigation** block feeds the desktop bar. Any further menus appear in the panel.
-
-### Custom link
-
-A single link in the navigation panel. It doesn't appear in the desktop bar.
-
-- **Link label.** The text to display.
-- **Link URL.** Where it points.
-
-### Menu promotion
-
-A tile shown at the end of every mega menu in the inline desktop bar. With the **Menu panel** style it renders nothing, and it stays hidden until at least one of its fields is filled. The link shows only when both **Link label** and **Link URL** are set.
-
-- **Image.**
-- **Heading.**
-- **Text.**
-- **Link label.**
-- **Link URL.**
-
-## Always present, and not configurable
-
-- **Cart.** Reads `Cart (n)` with the live item count in the panel. In the desktop bar and beside the menu button it is a bag icon with the count. It opens the cart drawer or the cart page, depending on **Cart type** in [Cart settings](../../theme-settings/cart-settings/).
-- **Search.** An expandable field with predictive search, in the panel and behind the search icon in the desktop bar. Wherever the bar isn't shown, the search icon beside the cart opens the search page, which has its own predictive field. What it shows before a shopper types is set in [Search](../../theme-settings/search/) in theme settings.
-- **Customer account.** Shopify's own account component, shown at the top right, next to the menu button when there is one, when customer accounts are turned on in your Shopify admin. It shows a signed-out or signed-in avatar by itself. Its contents are rendered by Shopify, so the only thing the theme controls is which menu appears inside it. See **Customer account menu** above.
-- **Follow on Shop button.** Rendered by Shopify when **Show Follow on Shop** is on. Its colors can't be changed, by Theme Store rule.
-- **B2B location.** For a signed-in B2B buyer, the company and location they are buying for, with a way to switch location in the panel. Nobody else sees it. See [B2B](../../features/b2b/).
-- **Policy links.** Privacy policy, Terms of service, Refund policy and Shipping policy. Each appears only if that policy is filled in under `Shopify admin > Settings > Policies`.
-
-## Tips
-
-- **Build the menu in Shopify, not here.** For a large catalog, set up `main-menu` in your admin with parent items and sub-menus. The panel renders all three levels and the desktop bar turns parents into mega menus without further setup.
-- **Point mega menu items at collections for image menus.** **Collection images** only has pictures to show when the child links go to collections, and **Product images** when they go to products.
-- **Give the home page an inverse logo.** On phones, and with the **Menu panel** style, the brand is left off the top of the home page so it doesn't sit on top of the hero, and appears once the shopper scrolls. A light version of your logo, set as **Inverse logo** in [Logo](../../theme-settings/logo/), shows it over the hero too, in a version that reads over photography.
-- **Switch the selectors on when you sell internationally.** The country and language selectors hide themselves while there is only one choice, so turning them on early does no harm, but there is nothing to show until you add markets or languages.
-- **Leave the customer account menu empty unless you have a reason.** The default account links cover the usual flows. Set a menu when you want to add something of your own, such as a loyalty page.
+See [Getting started](../../getting-started/) for how to set up chapters and their metafields.

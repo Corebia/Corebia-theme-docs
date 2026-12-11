@@ -7,50 +7,29 @@ permalink: /changelog/
 
 # Changelog
 
-Pave version history, newest first.
+{{ site.theme_name }} version history, newest first.
 
 ## 1.0.0
 
 The first release of the theme.
 
-Pave is built for stores that lead with photography: a spacious, editorial storefront where the images carry the page and the interface stays out of the way. Color, type, buttons and product card styling are set once in theme settings and apply across every template, so a store can be rebranded without opening a section.
+{{ site.theme_name }} tells a fashion store in chapters: collections with their own colors, name, line and photo, which the header, the home page, the product pages and the bag all follow. It comes in three styles, each with its own header, footer, product cards, bag and home page.
 
-### Added
+### Included
 
-- **A design system in theme settings.** Page width, per-level heading fonts and sizes, button, field, popover and badge shapes, icon stroke weight and product card style, all set once for the whole store.
-- **A color scheme system** covering backgrounds, text, borders, buttons, form fields and feedback states, applied per section, with three schemes set up out of the box and an optional dark mode that follows the visitor's device.
-- **A header with two desktop styles**: an inline bar with the logo, top-level links, search and the cart, or the menu button alone. Mega menus with text columns, collection images or product images and a promotion tile; a side panel with three levels of nesting; a sticky header, a back-to-top button and an optional mobile bottom bar.
-- **Four variant picker styles.** Three swatch sizes and a dropdown, chosen once in theme settings, with color options as swatches, size options as buttons and every other option as a menu, or one style for every option.
-- **Home page sections**: Hero banner, New arrivals, Brand message, Collection list, Brand image and Journal, with a Newsletter section above the footer on every page and an optional Newsletter popup, off by default.
-- **Content sections**: Slideshow, Media with content, Rich text with image, Marquee, Collage, Scrollytelling with hotspots, a flexible Section built from theme blocks that can take a page's reading column, Customer reviews, FAQ, Contact form and Store locations.
-- **Theme blocks** for building your own layouts: heading, text, button, image, video, icon, jumbo text, countdown, comparison slider, spacer, group, divider and custom Liquid.
-- **Merchandising sections**: Featured product with full app-block support, Product recommendations in related or complementary mode, Recently viewed, Collection links, Collection tabs, Shop by color, Shoppable image, Shoppable videos, Complete the look and Drop, a launch page with a countdown and a waitlist.
-- **Custom Liquid** as both a section and a block across the main sections.
-- **Product page** with a configurable gallery (Stacked, 2 columns, Thumbnails, Thumbnail slideshow) that can run to the screen edge, open images full screen for zoom and show only the selected variant's media. Sticky product information, and blocks for vendor, heading, price, text, SKU, inventory status with a low-stock bar and a pre-order message, variant picker, buy buttons, personalization, delivery estimate, description, collapsible tabs, details, pop-up, ask a question, share, product rating, icon with text, previous and next product, and custom Liquid.
-- **Quantity rules, volume pricing and combined listings** on the product page, and a size the shopper picked remembered across products, with their consent.
-- **Size guide** from a page, per product via metafield, and optionally on every option.
-- **Rich product media** including video, external video and 3D models, with image focal points for desktop and mobile.
-- **Product cards** with quick add, a quick view popup, an image carousel, video on hover, a size selector, color swatches, star ratings, tag badges and a new badge with a configurable window.
-- **Discount display settings** governing badge wording, minimum threshold, colors, and promotion labels driven by product metafields.
-- **Collection and catalog pages** with faceted filtering in a sidebar or a horizontal bar, sorting, numbered pages, a load more button or infinite scroll, a grid view switcher, promotional tiles in the grid and a collection hero.
-- **Search** with predictive results, a featured collection, popular searches and recent searches before the shopper types, and a results page that switches between products, articles and pages.
-- **Cart drawer or cart page**, opening on add to cart, with a free shipping bar, product suggestions, gift wrap, suggestions for an empty cart, order notes, a discount code field, selling plans, unit pricing, Shop Pay Installments and accelerated checkout buttons.
-- **Currency codes** after prices, set separately for product pages, cards, cart lines and the cart total.
-- **Blog and article templates** with three listing layouts, a tag filter, reading time, related articles, comments, pull quotes and date formats.
-- **Alternate templates**: editorial, gift card and quick order product templates, a lookbook collection template, and about, accessibility, contact with stores, drop, editorial, FAQ, lookbook and size guide page templates.
-- **Contact page template** with a configurable form, subject options and a contact details panel.
-- **Gift card page** with a QR code, copy-to-clipboard, Apple Wallet and print support.
-- **Password page** with a countdown, timezone selection, email signup and a background image.
-- **404 page** with a featured collection.
-- **Policy page** template for every Shopify policy.
-- **A back link and breadcrumb** at the top of most pages, shortened with an ellipsis when a name is long.
-- **Footer** with a wordmark, navigation, text, contact, email signup, Follow on Shop, image and store policy blocks, social icons, payment icons, country and language selectors, and columns that can collapse into an accordion on mobile.
-- **Announcement bar** with rotate or marquee motion, a per-message countdown and a copyable discount code.
-- **Ten languages.** The storefront and the theme editor ship in English, Spanish, French, Italian, German, Portuguese (Brazil), Portuguese (Portugal), Dutch, Swedish and Polish, with dates and plural forms in the shopper's language.
-- **Right-to-left layout** for right-to-left languages, with drawers, carousels and arrows following the reading direction.
-- **B2B** support: the company and location a buyer is ordering for in the header, volume pricing on prices and cards, tax-exclusive price notes and a quick order list section.
-- **Accessibility work across the theme**: stop, previous and next controls on the rotating announcement bar, dialogs and drawers that move focus to their title and return it on close, respect for reduced motion throughout, and a keyboard and automated audit of every template and popup.
-- **Motion settings**: page transitions, a card image that morphs into the product page image, a card hover effect and reveal on scroll, all skipped for shoppers who ask for reduced motion.
-- **Structured data** for Product, Collection, Blog, Article, Organization and Breadcrumb, plus Open Graph and Twitter Card metadata on every page.
-- **Multi-currency and multi-language** through Shopify Markets.
-- **Pickup availability**, **Shop Pay Installments** and **app block support** across the main sections.
+- **Three styles**: {{ site.base_style }}, Pliego and Estampa, chosen in **Theme settings > Style**, each shipped as a preset with its own colors, fonts and pages.
+- **Chapters**: a collection becomes a chapter with two color metafields and a place in the main menu. Chapters are numbered in menu order and give their colors to their pages, cards, bag lines and photos. Optional metafields add a name, a data line with the local time of a place, an opening scene, a version and a release date.
+- **Drops** in the Estampa style: chapters that open on a date, with countdowns, an upcoming state that shows the opening and a **Notify me** form in place of the buy buttons, numbered editions with real stock counts, and an archive of past drops.
+- **Home page sections** for each style: Cover, Manifesto, Chapter, Index and Forecast for {{ site.base_style }}; Launch, Measured, Systems, Fabric, Conditions, Release and Changelog for Pliego; Drops for Estampa.
+- **More sections** to build pages with, including Wide image, Image with text, Text, Video, Multicolumn, Collection list, Featured collection, Featured product, FAQ, Photo strip, Closed edition, Making steps, Places, Studio, Workroom, Weather chart, Visit and newsletter, and Custom Liquid.
+- **A header for each style**: numbered chapter links that take the colors of the chapter on screen ({{ site.base_style }}), a mega menu per chapter and a command bar for search (Pliego), and a drop clock (Estampa).
+- **Product page** with a variant picker and size guide, quantity rules and volume pricing, selling plans, pickup availability, a fit diagram, points on the photo, and the sections Chapter strip, Spec sheet, Product changelog, More of the drop, Complete the look, Related products and Next chapter.
+- **Product cards** with quick add, a second photo on hover, color swatches, and Sold out, Sale, Last few and New badges.
+- **The bag**, as a panel and a page: a free shipping bar, an order note, gift wrap, a suggested product, a line under checkout, the total weight of the bag in Pliego, and the accelerated checkout buttons.
+- **Collection pages** with filters, a grid or index view, notes and images placed in the grid, and a chapter opening.
+- **Search** with results as you type, popular searches and, when nothing is found, suggestions.
+- **Blog and article pages** in a layout for each style, with the products of a story at its end.
+- **Contact page** with email, address, opening hours and stockists; a **gift card page** with a QR code, a copy button and Apple Wallet; a **password page** with an opening date and a waitlist signup; and a **404 page**.
+- **Motion settings**: full, soft or no motion, page transitions, a card photo that grows into the product page, and four ways for photos to appear.
+- **Ten languages** for the storefront and the editor: English, Spanish, French, Italian, German, Portuguese (Brazil), Portuguese (Portugal), Dutch, Swedish and Polish, and right-to-left layout for right-to-left languages.
+- **App blocks** in the Product and Featured product sections.

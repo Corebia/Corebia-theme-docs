@@ -2,41 +2,34 @@
 title: Collection list
 layout: default
 parent: Sections
-nav_order: 21
+nav_order: 80
 permalink: /sections/collection-list/
 ---
 
 # Collection list
 
-**Collection list** shows up to five collections as image tiles, either as an editorial mosaic or as a uniform grid. Each tile uses the collection's own image and title.
+**Collection list** shows the collections you choose as a list of bands, each with the collection's name and image, linking to the collection.
 
-Every tile shows its collection's name, description and a button over a gradient at the foot of the image, at rest and on every device. On a mouse, hovering a tile zooms its image and dims the others. A tile narrower than 320 px, such as a half-width tile on a phone, shows the name alone, since the whole tile is the link.
+| | |
+|---|---|
+| **Where you can add it** | Any page |
+| **Made for** | Every style |
+| **Ships in** | None. Add it from the theme editor. |
 
-It can't be placed in the header or footer groups. It is added with five Collection blocks, ready to fill.
+This is not the page that lists all your collections (`/collections`). That page uses the **Collections list page** section of its own template, described in [Collections list page](../main-list-collections/).
+
+## What it shows
+
+The heading, then one band per collection, in the order you chose. A chapter's band is painted in the chapter's colors and shows its roman numeral from the Chapters menu. Any other collection's band uses the section's color scheme.
+
+With no collections chosen, three placeholder bands show.
 
 ## Settings
 
-- **Heading.** Default: `Collections`.
-- **Layout.** **Editorial mosaic** (default) arranges the collections in tiles of different sizes for a magazine feel; tiles side by side share their rows, so no empty space opens beside a tile. **Uniform grid** gives every collection the same size, with its own column and image ratio settings.
-- **Image ratio.** **Portrait (4:5)** (default), **Square (1:1)** or **Landscape (3:2)**. Shown when **Layout** is set to Uniform grid; the mosaic sizes its own tiles.
-- **Number of columns on desktop.** Range: 2 to 4. Default: 3. Shown when **Layout** is set to Uniform grid.
-- **Color scheme.** Default: scheme-1.
-- **Image overlay intensity.** **Soft**, **Medium** (default) or **Strong**. Sets the strength of the gradient behind each tile's name and description, so they stay readable on bright or busy imagery.
+- **Heading.** Text with bold, italic and links. Default: `Every collection`, with *collection* in italics.
+- **Collections.** Up to 8.
+- **Color scheme.** For collections that are not chapters. Default: **Scheme 1**.
 
-### Spacing
+## What it needs
 
-- **Top padding** / **Bottom padding.** Range: 0 to 300 px in 5 px steps. Default: 80 px each.
-
-## Blocks
-
-Up to **five** Collection blocks.
-
-- **Collections.** The collection this tile points to.
-- **Image crop focal point.** Where to anchor the image when it's cropped for this tile. **Auto** (default) uses the image's own focal point from Shopify admin; **Top left**, **Top**, **Top right**, **Left**, **Center**, **Right**, **Bottom left**, **Bottom** and **Bottom right** pin it to that point instead.
-
-## Tips
-
-- **Set the collection image in Shopify.** The tile takes its picture from the collection itself, under `Shopify admin > Products > Collections`. A collection with no image falls back to its first product, which is rarely the crop you want.
-- **Use Auto focal point first.** Setting the focal point on the image in your Files area fixes the crop everywhere at once. Only override it here when one tile needs a different crop from the same image.
-- **Raise the overlay for bright photography.** Soft looks better on dark images; light or high-key imagery usually needs Medium or Strong for the title to hold.
-- **Three or four tiles is the comfortable range.** Five is the maximum and it does fill a wide screen, but the row stops looking like a selection and starts looking like a menu.
+The band image is the collection's image. Chapter colors come from the collection metafields `custom.chapter_ground` and `custom.chapter_ink` (type **Color**); the numeral from the collection's place in **Theme settings > Chapters > Chapters menu**.

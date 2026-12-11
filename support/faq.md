@@ -8,94 +8,116 @@ permalink: /support/faq/
 
 # Frequently asked questions
 
-## Setup and customization
+## Setting up
 
-### How do I change the logo?
+### Where do I change the logo?
 
-Open the theme editor (**Online Store > Themes > Customize** on Pave), click **Theme settings**, then open the **Logo** category. Upload your logo image and adjust the width, with a separate width for mobile. The logo appears in the header. See [Logo](../../theme-settings/logo/).
+In the theme editor, select the **Header** section and upload your logo in **Logo**. **Logo width** sets its size. Without a logo, the header shows your store name. See [Header](../../sections/header/).
+
+### Where do I set the main menu?
+
+The header shows the menu chosen in **Theme settings > Chapters > Chapters menu**, which is your main menu by default. Edit its links in **Online Store > Navigation**. See [Chapters](../../theme-settings/chapters/).
+
+### Why doesn't my header show chapter numbers or colors?
+
+Because none of your menu's links is a chapter yet. A chapter is a collection with the metafields `custom.chapter_ground` and `custom.chapter_ink`, linked at the top level of the Chapters menu. See [Chapters](../../getting-started/chapters/). In the Pliego style, the header never shows numbers or chapter colors.
+
+### My home page shows only a heading. What's missing?
+
+Chapters. The home page sections of the {{ site.base_style }} style, such as Cover, list the chapters of your Chapters menu. With no chapter, they show their heading and line only. See [Chapters](../../getting-started/chapters/).
+
+### Can I change the style after installing?
+
+Yes, in **Theme settings > Style**. The whole store switches at once, but your pages keep their sections and your fonts and colors stay as they are. Try it on a duplicate first. See [The three styles](../../getting-started/styles/#changing-the-style-later).
 
 ### How do I change colors and fonts?
 
-In **Theme settings**, the **Colors** category controls every color via reusable color schemes; the **Typography** category controls the fonts, the size of each heading level and the text size. See [Colors](../../theme-settings/colors/) and [Typography](../../theme-settings/typography/).
+In **Theme settings > Colors** and **Theme settings > Typography**. A chapter's pages use the chapter's own colors, set with its metafields. See [Colors](../../theme-settings/colors/) and [Typography](../../theme-settings/typography/).
 
-### How do I add products to the menu?
+### Why do photos appear in two colors before showing in color?
 
-In your Shopify admin, go to **Online Store > Navigation**. Edit the **Main menu** (or any menu), and add menu items linking to your products, collections, or pages. The header's Navigation block and the footer's navigation blocks each point at one of these menus, which you choose in the theme editor. See [Navigation](../../features/navigation/).
+That is the **Image reveal** setting in **Theme settings > Motion**. Choose **None** to show photos as they are. See [Motion](../../theme-settings/motion/).
 
-### How do I add a new section to a page?
+### How do I turn off animations?
 
-In the theme editor, click **Add section** at the position you want. Pick from the available sections. See [Sections](../../sections/) for what each one does.
+Set **Theme settings > Motion > Motion** to **Off**. Visitors whose device asks for reduced motion always get the store without animations. See [Motion](../../theme-settings/motion/).
 
-### How do I create an alternate template for a specific product or page?
+### Do I need to create metafields?
 
-Pave already ships several: product templates for editorial products, gift cards and quick order, a lookbook collection template, and page templates for an about page, accessibility statement, contact with store locations, a drop, an editorial page, FAQ, lookbook and size guide. Assign one to a product, collection or page under **Theme template** in the Shopify admin. See [Templates](../../templates/).
+Only for the features that use them: chapters, drops, editions, specs, versions and the products of a story. The store works without any. [Metafields](../../getting-started/metafields/) lists each one, with its type and what it shows.
 
-To make your own, click the page selector dropdown at the top of the theme editor, then **Create template**. Name the template (for example, `landing-page`) and customize the sections. Then in the Shopify admin, assign the template to the product, page or article that should use it. See [Shopify Help: Alternate templates](https://help.shopify.com/en/manual/online-store/themes/templates).
+## Products and the bag
 
-## Features
+### Why don't my product cards have a quick add button?
 
-### Why don't I see Shop Pay Installments?
+It depends on the style. Pliego shows it on every card when **Theme settings > Product cards > Quick add** is on. {{ site.base_style }} shows it only in three places: the products at the end of an article, a chapter's opening scene and the bag page's suggestions. Estampa never shows it; its cards list sizes instead. See [Product cards](../../theme-settings/product-cards/).
 
-Shop Pay Installments requires Shopify Payments, Shop Pay enabled, a supported country, and a product price within the eligible range. If any of these aren't met, the banner is hidden automatically. See [Shop Pay Installments](../../features/shop-pay-installments/).
+### Why doesn't the free shipping bar show?
 
-### How do I configure multi-currency or multi-language?
+Check these, in order:
 
-Both are configured in your Shopify admin under `Settings > Markets` and `Settings > Languages`. Once you have at least two markets or two languages, the country and language selectors appear automatically in Pave's footer, and you can add them to the header and the announcement bar too. The theme's own text ships in ten languages. See [Multi-currency and language](../../features/multi-currency-language/).
+1. **Theme settings > Bag > Free shipping from** is above 0.
+2. The visitor's bag is in your store's currency. The bar hides in other currencies, because the amount is not converted.
+3. In the {{ site.base_style }} style, **Free-shipping bar per piece** is on. Off, {{ site.base_style }} shows no bar.
 
-### Does the theme support a wishlist app, reviews app, or any other Shopify app?
+See [Bag](../../theme-settings/bag/).
 
-Pave supports **Shopify app blocks** in many sections, which lets compatible apps drop their UI directly into the theme without code edits. The full list of compatible apps depends on the app developer and which Shopify APIs they target. For reviews, we recommend installing a Shopify reviews app and using the **Customer reviews** section. See [Customer reviews](../../sections/customer-reviews/).
+### How do I offer gift wrap?
 
-### Does Pave support subscriptions?
+Create a product for the gift wrap, with its price, and choose it in **Theme settings > Bag > Gift wrap product**. The bag then shows a **Gift wrap** checkbox. See [Bag](../../theme-settings/bag/#gift-wrap-product).
 
-Yes. Pave displays selling plans on the product page and in the cart. You'll need a separate subscription app (like the free **Shopify Subscriptions** app) to create the plans. See [Selling plans](../../features/selling-plans/).
+### Why doesn't "N of E left" show on my products?
 
-### How do I set up complementary products?
+The edition count, in the Estampa style, needs two things: the product's `custom.edition_size` metafield, and real stock, meaning every variant is tracked by Shopify and does not continue selling when out of stock. See [Metafields](../../getting-started/metafields/#drops-estampa).
 
-Install the Shopify **Search & Discovery** app (free), then under `Recommendations`, pick the complementary products for each source product. In the theme, the default product template already has a **Product recommendations** section with its **Recommendation type** set to **Complementary products**; on other templates, add the section and choose that type. A product with no pairings shows nothing at all, so the section is safe to add before you have finished pairing your catalog. See [Complementary products](../../sections/complementary-products/).
+### My drop's countdown ended, but the buy buttons don't show. Why?
+
+A drop does not open by itself. Change the collection's `custom.drop_state` metafield from `upcoming` to `open` when the drop opens. See [Metafields](../../getting-started/metafields/#drops-estampa).
+
+### How do I show color swatches?
+
+Use Shopify's option swatches: connect the product's color option to the **Color** category metafield and give each color a swatch. See [Metafields](../../getting-started/metafields/#color-swatches).
+
+### Does the theme support subscriptions?
+
+Yes. When a product has selling plans, the product page shows its purchase options and the bag shows the chosen plan. Create the plans with a subscription app, such as Shopify Subscriptions.
+
+### Does the theme show product reviews?
+
+The theme has no reviews display of its own. A reviews app that offers an app block can add it to the **Product** and **Featured product** sections, the two sections that accept app blocks.
+
+### Which languages does the theme ship?
+
+English, Spanish, French, Italian, German, Portuguese (Brazil), Portuguese (Portugal), Dutch, Swedish and Polish, for both the storefront and the editor. Add languages and currencies in **Settings > Languages** and **Settings > Markets**; the selectors show in the footer and the mobile menu when there is more than one to choose from.
 
 ## Updates and customizations
 
-### How do I update Pave when a new version is released?
+### How do I update the theme when a new version is released?
 
-From `Shopify admin > Online Store > Themes`, click **Update** on Pave (the option appears when a new version is available). The new version is added to your library as a fresh copy. Test it, port any customizations, then publish when ready. See [Duplicate your theme](../../customization/duplicating-your-theme/).
+From **Online Store > Themes**, update the theme when Shopify shows that a new version is available. The new version is added to your library as a copy. Test it, re-apply any code changes, then publish it. See [Duplicate your theme](../../customization/duplicating-your-theme/#updating-to-a-new-version).
 
 ### Do I lose my customizations when I update?
 
-If you've only changed theme settings (colors, fonts, section settings), Shopify's update flow can carry these over to the new version. If you've edited theme code, those edits do not carry over and you'll need to re-apply them manually. See [Custom code](../../customization/custom-code/).
+Theme settings and section settings carry over in Shopify's update. Code edits do not: you re-apply them on the new version. See [Custom code](../../customization/custom-code/).
 
-### Can I transfer the theme to another store?
+### Can I use the theme on another store?
 
-A theme installed via the Shopify Theme Store is licensed to a single store. To use it on another store, purchase a separate license for that store. Shopify handles the licensing. See the [Shopify Help Center: Themes](https://help.shopify.com/manual/online-store/themes).
+A theme bought on the Shopify Theme Store is licensed to one store. For another store, buy another license. See [Shopify Help: Themes](https://help.shopify.com/manual/online-store/themes).
 
-### How do I customize the theme beyond what the editor allows?
+### How do I change the theme beyond what the editor allows?
 
-Hire a Shopify Partner. The [Shopify Partner Directory](https://www.shopify.com/partners/directory) lists verified developers who can extend Pave to your specific needs. See [Custom code](../../customization/custom-code/).
+Hire a Shopify Partner. The [Shopify Partner Directory](https://www.shopify.com/partners/directory) lists developers who can extend {{ site.theme_name }}. See [Custom code](../../customization/custom-code/).
 
 ## Support
 
-### How long does support take to respond?
+### How long does support take to reply?
 
-Within 2 business days. Most tickets are answered the next business day. Critical bugs (issues affecting checkout or storefront availability) are addressed immediately. See [Support policy](../support-policy/).
+Within 2 business days. Most requests are answered the next business day, and issues that block checkout or take the store offline are handled immediately. See [Support policy](../support-policy/).
 
 ### How do I report a bug?
 
-Open the [contact form](../contact/) and include your store URL, theme version, browser and device, a description of the bug, steps to reproduce, and screenshots. The more detail, the faster we can fix it.
+Use the [contact form](../contact/) and include your store URL, your style, the page, what you expected and what happened, the steps to get there, and a screenshot. The more detail, the faster we can fix it.
 
-### How do I request a refund?
+### How do I get a refund?
 
-Themes purchased from the Shopify Theme Store are final sale. Refund requests are handled by Shopify Support, not by Corebia. Contact [Shopify Support](https://help.shopify.com/support) directly for refund inquiries.
-
-### Is the theme compatible with [Shopify feature X]?
-
-Pave supports every standard feature of Shopify Online Store 2.0, including section groups, app blocks, dynamic checkout, accelerated payment buttons, multi-currency, multi-language, gift cards, selling plans, pickup availability, and more. For a specific feature, search this documentation or reach out via the [contact form](../contact/).
-
-### How do customer accounts work in Pave?
-
-The account entry point is an avatar icon at the top right of the header, on every page. It is Shopify's own component, so it shows a signed-out or signed-in state by itself and needs no setup beyond enabling accounts in `Shopify admin > Settings > Customer accounts`.
-
-The account pages themselves are rendered by Shopify, not by the theme. The one thing you control from the theme is which menu appears inside the account sheet, through the header's **Customer account menu** setting. See [Customer accounts](../../features/customer-accounts/).
-
-### What plan do I need?
-
-Pave works on every Shopify plan. Some features (Shop Pay Installments, multi-currency via Shopify Payments, etc.) require Shopify Payments, which is available on every plan in supported countries.
+Themes bought on the Shopify Theme Store are refunded by Shopify, not by Corebia. Contact [Shopify Support](https://help.shopify.com/support).
