@@ -45,7 +45,7 @@ An article belongs to a chapter through its tags: its chapter is the one whose c
 - The head on the first color scheme with the drop's accent: back to the journal, the drop's number, the title, the excerpt, the meta line and the featured image.
 - The content in one column, then the **Figure** and **Condition** blocks.
 - The photos of up to three products of `custom.products`.
-- With **Drop at the end of the note** on, the article's drop: what is left and **Shop the drop**, or **Notify me** while the drop is upcoming.
+- With **Drop at the end of the note** on, the article's drop: what is left and **Shop the drop**, or **Join the list** while the drop is upcoming.
 - The next note (the older article; after the oldest, the newest).
 
 ### In every style
@@ -56,7 +56,7 @@ An article belongs to a chapter through its tags: its chapter is the one whose c
 
 - *{{ site.base_style }} style: a photo alone in its paragraph bleeds the full width; two photos in one paragraph sit side by side, the second lower; a photo aligned right takes the right half.* (A note in the editor; it has no setting.)
 - **Reading progress line.** {{ site.base_style }} and Pliego styles. Not shown with reduced motion. Default: on.
-- **Drop at the end of the note.** Estampa style: the article's drop (its tag's collection) closes the page, with what is left or Notify me. Default: on.
+- **Drop at the end of the note.** Estampa style: the article's drop (its tag's collection) closes the page, with what is left or Join the list. Default: on.
 
 ## Blocks
 

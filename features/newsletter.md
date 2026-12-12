@@ -15,10 +15,10 @@ Customers can sign up for your emails. Each sign-up becomes a customer in your S
 Sign-up forms are in:
 
 - the [footer](../../sections/footer/#newsletter), with a **Newsletter** block (shipped in the default, Pliego and Estampa footers);
-- the [Forecast](../../sections/forecast/) section (on the {{ site.base_style }} home page);
+- the [Next drop signup](../../sections/forecast/) section (on the {{ site.base_style }} home page);
 - the [Visit and newsletter](../../sections/visit/) section (on the default, {{ site.base_style }} and Pliego about pages, and on the Pliego blog);
 - the [password page](../../sections/main-password/), as a waitlist;
-- Estampa's upcoming drops, as **Notify me** forms, which also tag the customer with the drop.
+- Estampa's upcoming drops, as **Join the list** forms, which also tag the customer with the drop.
 
 After a sign-up, the form confirms it. An invalid email shows an error under the field.
 

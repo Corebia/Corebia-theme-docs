@@ -47,6 +47,6 @@ Waterproofing: 20,000 mm
 Fabric: 3-layer nylon
 ```
 
-A line may end with `|` and a number from 0 to 100 (for example `Breathability: high | 80`). Other sections, such as [Launch](../launch/), draw that number as a bar; the spec sheet ignores it.
+A line may end with `|` and a number from 0 to 100 (for example `Breathability: high | 80`). Other sections, such as [Launch banner](../launch/), draw that number as a bar; the spec sheet ignores it.
 
 Rows are compared by label, so write the labels the same way on both products. Variant weights come from each variant's **Weight** field in your Shopify admin.

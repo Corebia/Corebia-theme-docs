@@ -20,10 +20,10 @@ permalink: /sections/main-collection/
 
 ### The opening
 
-- **{{ site.base_style }}:** a chapter opens as a sheet in its colors: its place and data line (`custom.chapter_line`) with the local time (`custom.chapter_timezone`), its numeral and large name, the collection's description as one line, and a photo with the number of pieces on it. The photo is the collection image, else the image of the product in `custom.chapter_product`, else the first product's. The sheet wipes in as the page opens. Any other collection opens with its title and one photo tile per chapter of your Chapters menu.
-- **Pliego:** the collection's description, under a bar with one tab per collection linked in your Chapters menu, each with its number of pieces.
+- **{{ site.base_style }}:** a chapter opens as a sheet in its colors: its place and data line (`custom.chapter_line`) with the local time (`custom.chapter_timezone`), its numeral and large name, the collection's description, and a photo with the number of pieces on it. The photo is the collection image, else the image of the product in `custom.chapter_product`, else the first product's. The sheet wipes in as the page opens. Any other collection opens with its title, its description and its image, then one photo tile per chapter of your Chapters menu.
+- **Pliego:** the collection's title (when the system photo isn't showing, as it carries the name) and its description, over a bar with one tab per collection linked in your Chapters menu, each with its number of pieces.
 - **Estampa:** the drop's head: its number (`custom.chapter_numeral`, or its numeral in the menu) over its name, its state, its edition line and its data line. The state depends on `custom.drop_state`:
-  - `upcoming`: "Opening soon", the opening date from `custom.drop_opens_at` with a countdown, and a **Notify me** email form. Sign-ups become customers tagged `drop-` followed by the collection's ID.
+  - `upcoming`: "Opening soon", the opening date from `custom.drop_opens_at` with a countdown, and a **Join the list** email form. Sign-ups become customers tagged `drop-` followed by the collection's ID.
   - `open`: how many pieces are left in the edition, or "On now".
   - `closed`: "Closed".
   - A collection that isn't a chapter shows how many pieces are still open across drops.
@@ -31,7 +31,7 @@ permalink: /sections/main-collection/
 ### The bar
 
 - **{{ site.base_style }} and Estampa:** **Filter** with the number of active filters, the piece count, **Sort** and, in {{ site.base_style }}, a **Grid** / **Index** switch. In {{ site.base_style }} the active filters sit inside the bar.
-- **Pliego:** the chapter tabs, then your size and color filters as lists, the piece count and the sort order. Under 900 px they give way to one **Filter and sort** button.
+- **Pliego:** the chapter tabs, then your size and color filters as lists, **Filter** with the number of active filters, the piece count and the sort order. Under 900 px the lists and the sort order give way to one **Filter and sort** button.
 - **Estampa:** rows of chips for the size and product type filters, under the head.
 
 Active filters show as chips, each removable, with a link to clear them all. Filters and sorting apply in place without reloading the page. Without filters set up, there is no **Filter** button.
@@ -82,7 +82,7 @@ Every collection template ships with one empty Note after piece 6. An empty Note
 
 The filters are Shopify's storefront filters, set up in the **Search & Discovery** app: availability, price, product type, vendor, tags, variant options and metafields. Each value shows its count; values with no pieces are disabled. Price is a **From** and **To** range in your store's currency. A color or image filter shows swatches. Shopify offers no filters on collections with more than 5,000 products.
 
-In Pliego, the lists in the bar are the list filters whose names contain "size" and "color" (or "colour"); the other filters are in the **Filter and sort** panel. In Estampa, the chip rows are the "size" filter and the product type filter.
+In Pliego, the lists in the bar are the list filters whose names contain "size" and "color" (or "colour"); every filter, these included, is in the panel that **Filter** opens. In Estampa, the chip rows are the "size" filter and the product type filter.
 
 ## What it needs
 

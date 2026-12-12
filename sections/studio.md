@@ -1,14 +1,14 @@
 ---
-title: Studio
+title: Address and hours
 layout: default
 parent: Sections
 nav_order: 57
 permalink: /sections/studio/
 ---
 
-# Studio
+# Address and hours
 
-**Studio** presents your studio or shop: a heading, a line and the address beside a tall photo, with a live line that says whether it is open now.
+**Address and hours** presents your studio or shop: a heading, a line and the address beside a tall photo, with a live line that says whether it is open now.
 
 | | |
 |---|---|

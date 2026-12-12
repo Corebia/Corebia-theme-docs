@@ -1,14 +1,14 @@
 ---
-title: Popular right now
+title: Empty bag products
 layout: default
 parent: Sections
 nav_order: 107
 permalink: /sections/cart-popular/
 ---
 
-# Popular right now
+# Empty bag products
 
-**Popular right now** gives an empty bag somewhere to start: three product cards from a collection you choose, under the bag page.
+**Empty bag products** gives an empty bag somewhere to start: three product cards from a collection you choose, under the bag page.
 
 | | |
 |---|---|
@@ -18,7 +18,7 @@ permalink: /sections/cart-popular/
 
 ## What it shows
 
-When the bag is empty: a "Popular right now" heading and the first three available products of the chosen collection, in that collection's own order, as product cards. On a phone it shows two of them.
+When the bag is empty: a "Start here" heading and the first three available products of the chosen collection, in that collection's own order, as product cards. On a phone it shows two of them.
 
 When the bag has items, the section shows nothing and takes no room. If the customer empties the bag on the page, the cards appear without a reload.
 

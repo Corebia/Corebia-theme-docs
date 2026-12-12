@@ -61,7 +61,7 @@ With **Theme settings > Bag > Bag suggestion** on, one product is suggested unde
 ### The empty bag
 
 - **{{ site.base_style }}:** "Nothing here yet." and the chapters of your Chapters menu as bands, or a **Keep looking** link to all products when the menu has no chapter.
-- **Pliego:** the free shipping bar at 0, "Your bag is empty.", **Shop all gear**, the totals at 0, a disabled **Checkout** and **View bag**.
+- **Pliego:** the free shipping bar at 0, "Your bag is empty.", **Shop all**, the totals at 0, a disabled **Checkout** and **View bag**.
 - **Estampa:** "nothing yet.", a button to the first open drop of your Chapters menu ("Drop 07 is on now"; with none, all products), and **The last pieces**, a button to the first closed drop that still has a piece for sale.
 
 ## Settings

@@ -22,7 +22,7 @@ Up to four product cards. The products come from the chapters of the bag's lines
 
 When a suggested piece is added, the suggestions update without a reload.
 
-The section shows nothing and takes no room when:
+On your store, the section shows nothing and takes no room when (in the theme editor it shows a line saying what it needs):
 
 - the bag is empty;
 - no product in the bag belongs to a chapter;

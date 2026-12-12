@@ -1,14 +1,14 @@
 ---
-title: Measured
+title: Figures
 layout: default
 parent: Sections
 nav_order: 54
 permalink: /sections/measured/
 ---
 
-# Measured
+# Figures
 
-**Measured** is a band of three or four figures, each a value, a unit and a label. When the band comes on screen, the digits roll up to their value.
+**Figures** is a band of three or four figures, each a value, a unit and a label. When the band comes on screen, the digits roll up to their value.
 
 | | |
 |---|---|

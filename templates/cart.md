@@ -22,11 +22,11 @@ The **cart** template is the bag page: the bag's lines, the summary and checkout
 |---|---|
 | Default and Estampa | [Bag](../../sections/main-cart/) |
 | {{ site.base_style }} | [Bag](../../sections/main-cart/) (with **Fixed checkout bar on phones** off) |
-| Pliego | [Bag](../../sections/main-cart/), [Popular right now](../../sections/cart-popular/) |
+| Pliego | [Bag](../../sections/main-cart/), [Empty bag products](../../sections/cart-popular/) |
 
 ## Sections made for this template
 
-[Popular right now](../../sections/cart-popular/) and [Bag suggestions](../../sections/cart-suggestions/) can only be added to the bag page, once each.
+[Empty bag products](../../sections/cart-popular/) and [Bag suggestions](../../sections/cart-suggestions/) can only be added to the bag page, once each.
 
 ## Related
 

@@ -44,7 +44,7 @@ permalink: /sections/main-cart/
 ### The empty bag
 
 - **{{ site.base_style }}:** "Nothing here yet." and one photo tile per chapter of your Chapters menu, with its numeral, name and data line, or a **See all pieces** link when the menu has no chapter.
-- **Pliego:** "Nothing packed yet.", a line, **Shop all gear** (all products) and **Build a kit for today**, a link to the **Conditions** section of your home page. The Pliego bag page also ships the [Popular right now](../cart-popular/) section under it.
+- **Pliego:** "Nothing packed yet.", a line and **Shop all** (all products). The Pliego bag page also ships the [Empty bag products](../cart-popular/) section under it.
 - **Estampa:** "nothing yet.", a button to the open drop and one to its last pieces (as in the [drawer](../cart-drawer-body/#the-empty-bag)), and, beside them, the first available piece of the open drop with its edition count, edition grid and **Choose a size**.
 
 Without JavaScript, the quantities post with an **Update** button, and checkout and remove still work.
@@ -59,9 +59,9 @@ The rest is set in **Theme settings > Bag**: see [Bag](../../theme-settings/bag/
 
 The cart template takes any section. Two are made for it and can only be added to this template:
 
-- [Popular right now](../cart-popular/): products to start with, shown only when the bag is empty.
+- [Empty bag products](../cart-popular/): products to start with, shown only when the bag is empty.
 - [Bag suggestions](../cart-suggestions/): more pieces from the chapters in the bag.
 
 ## What it needs
 
-See [Bag drawer lines](../cart-drawer-body/#what-it-needs). The **Build a kit for today** link (Pliego) needs the **Conditions** section on your home page; without it, the link opens the top of the home page.
+See [Bag drawer lines](../cart-drawer-body/#what-it-needs).

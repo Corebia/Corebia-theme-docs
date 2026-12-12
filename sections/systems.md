@@ -1,14 +1,14 @@
 ---
-title: Systems
+title: Collection tabs
 layout: default
 parent: Sections
 nav_order: 52
 permalink: /sections/systems/
 ---
 
-# Systems
+# Collection tabs
 
-**Systems** presents several collections as tabs. Each tab opens a panel with the collection's photo, its version and release date, a short line, a fabric list, its first four products and a link to the collection.
+**Collection tabs** presents several collections as tabs. Each tab opens a panel with the collection's photo, its version and release date, a short line, a fabric list, its first four products and a link to the collection.
 
 | | |
 |---|---|

@@ -1,14 +1,14 @@
 ---
-title: Drops
+title: Drop screens
 layout: default
 parent: Sections
 nav_order: 70
 permalink: /sections/drops/
 ---
 
-# Drops
+# Drop screens
 
-**Drops** turns the home page into a stack of full-screen drops. Each screen is one collection: its number, its name, its photo, its first three pieces, its state (on now, opening soon) and what visitors can do about it (shop it, or ask to be told when it opens). Closed drops move to an archive list at the end.
+**Drop screens** turns the home page into a stack of full-screen drops. Each screen is one collection: its number, its name, its photo, its first three pieces, its state (on now, opening soon) and what visitors can do about it (shop it, or ask to be told when it opens). Closed drops move to an archive list at the end.
 
 | | |
 |---|---|
@@ -20,12 +20,12 @@ permalink: /sections/drops/
 
 ### Each drop screen
 
-- The drop's number in outline and its name. When Drops is the first section of the page, the first name is the page's main heading.
+- The drop's number in outline and its name. When Drop screens is the first section of the page, the first name is the page's main heading.
 - The photo: the block's **Photo**, else the collection's image, under a dark veil so text stays readable.
 - The drop's first three products as tiles with photo, name, price, and how many are left (`N left`) or, for an upcoming drop, how many were made (`E made`).
 - The state, from the collection's `custom.drop_state` metafield:
   - **`open`**: **On now** and **Shop the drop**, a link to the collection. When the drop's lead piece (its first product with an edition size) has real stock, `N of E left` replaces the state, with that piece's edition grid under it when **Edition grid** is on. When the drop has an opening date that has passed, a quiet `out since` and the date shows.
-  - **`upcoming`**: **Opening soon** and a **Notify me** email form. With an opening date, a countdown ticks in place of **Opening soon** until the moment comes. A **Pause live updates** button stops the countdown; in the Estampa style it sits in the footer.
+  - **`upcoming`**: **Opening soon** and a **Join the list** email form. With an opening date, a countdown ticks in place of **Opening soon** until the moment comes. A **Pause live updates** button stops the countdown; in the Estampa style it sits in the footer.
   - **`closed`**: no screen. The drop appears in **Every drop so far**, below the stack.
   - **No state** (or any other value): one supporting line instead, the chapter's line, else the number of products, with no button.
 - The drop's color is its chapter ground, used for the number, the buttons and the countdown.
@@ -50,11 +50,11 @@ On a fresh install, when no **Drop** block has a collection, every screen is a p
 
 ## Who signs up
 
-**Notify me** creates or updates a customer in your Shopify admin (**Customers**) tagged `drop-` followed by the collection's ID. The ID never changes, so the tag stays the same when you rename the collection. Filter customers by this tag to email them when the drop opens.
+**Join the list** creates or updates a customer in your Shopify admin (**Customers**) tagged `drop-` followed by the collection's ID. The ID never changes, so the tag stays the same when you rename the collection. Filter customers by this tag to email them when the drop opens.
 
 ## Settings
 
-- **Pause between drops.** How long each screen holds before the next rises, in screen heights. 0 to 100 svh, in steps of 5. Default: 40 svh.
+- **Pause between drops.** How far the page scrolls, as a share of the screen's height, while each screen stays in place before the next one covers it. Only with Motion set to Full. 0 to 100 %, in steps of 5. Default: 40 %.
 - **Edition grid.** Shows the lead piece's edition grid on open drops: one square per unit made, the ones left filled. Default: on.
 - **Light color scheme.** The colors of the **What's left** content half. Default: **Scheme 6**.
 - **What's left accent.** The **What's left** screen's color when its collection is not a chapter. Default: `#FF5B1F`.

@@ -24,7 +24,7 @@ Because none of your menu's links is a chapter yet. A chapter is a collection wi
 
 ### My home page shows only a heading. What's missing?
 
-Chapters. The home page sections of the {{ site.base_style }} style, such as Cover, list the chapters of your Chapters menu. With no chapter, they show their heading and line only. See [Chapters](../../getting-started/chapters/).
+Chapters. The home page sections of the {{ site.base_style }} style, such as Chapter cover, list the chapters of your Chapters menu. With no chapter, they show their heading and line only. See [Chapters](../../getting-started/chapters/).
 
 ### Can I change the style after installing?
 

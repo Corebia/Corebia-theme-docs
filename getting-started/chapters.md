@@ -59,16 +59,16 @@ A blog post belongs to a chapter when one of its tags matches the chapter collec
 |---|---|---|---|
 | Header | Numbered links; the header takes the colors of the chapter on screen and shows its data line and local time | Plain links; a mega menu per chapter with its first four products | Links with the drop's number |
 | Chapter pages | Painted in the chapter's ground and ink | Keep their color scheme | Keep the first scheme, with the ground as accent |
-| Home page (as shipped) | Cover, one Chapter section per chapter, Index | Launch, Systems | Drops |
+| Home page (as shipped) | Chapter cover, one Chapter section per chapter, Product index | Launch banner, Collection tabs | Drop screens |
 
 ## Without chapters
 
 The store works without chapters. Without them:
 
 - The header shows the menu's links without numbers or chapter colors.
-- The {{ site.base_style }} Cover section shows its heading and line only, and the Chapter section shows a placeholder until you choose a collection.
-- The Drops section shows placeholder screens on a fresh install, until it has a drop.
-- The Next chapter section, the footer's chapter colors strip and the bag's suggestion show nothing.
+- The {{ site.base_style }} Chapter cover section shows its heading and line only, and the Chapter section shows a placeholder until you choose a collection.
+- The Drop screens section shows placeholder screens on a fresh install, until it has a drop.
+- The Next chapter section, the footer's chapter colors strip and the bag's suggestion show nothing. In the theme editor, the Next chapter section shows a line saying what it needs.
 - An empty bag links to all your products instead of to the chapters.
 - Product cards and collection pages show no chapter label.
 

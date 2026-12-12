@@ -22,7 +22,7 @@ To open them, go to **Theme settings > Motion**.
 Options: **Full**, **Soft**, **Off**. Default: **Full**.
 
 - **Full.** Every animation runs at its full length.
-- **Soft.** Animations are shorter. A chapter's opening scene, which plays as the visitor scrolls, shows its final frame instead, and the screens of the Drops section follow one another instead of stacking.
+- **Soft.** Animations are shorter. A chapter's opening scene, which plays as the visitor scrolls, shows its final frame instead, and the screens of the Drop screens section follow one another instead of stacking.
 - **Off.** No animations, no page transitions, and photos show as they are, without the reveal below.
 
 ### Card to product transition
@@ -46,13 +46,13 @@ The first large photo of a page always shows at once, so the page loads fast. Sm
 
 ### Automatic carousel on mobile
 
-A checkbox. Default: on. Help text in the editor: "The cover's chapters advance by themselves below 900 px. Off, or with reduced motion, the visitor moves through them." The editor shows it only while **Theme settings > Style** is {{ site.base_style }}.
+A checkbox. Default: on. Help text in the editor: "In the “Chapter cover” section, the chapters advance by themselves below 900 px. Off, or with reduced motion, the visitor moves through them." The editor shows it only while **Theme settings > Style** is {{ site.base_style }}.
 
-This applies to the [Cover](../../sections/cover/) section in the {{ site.base_style }} style. On screens narrower than 900 px, the Cover shows its chapters one at a time, each for 3.6 seconds, with a pause button. Off, the visitor moves through them with the progress bars.
+This applies to the [Chapter cover](../../sections/cover/) section in the {{ site.base_style }} style. On screens narrower than 900 px, the section shows its chapters one at a time, each for 3.6 seconds, with a pause button. Off, the visitor moves through them with the progress bars.
 
 ### Seam direction
 
-Options: **Horizontal**, **Vertical**, **Diagonal**, **Straight, leaning**. Default: **Horizontal**. Help text in the editor: "“Straight, leaning” draws the seam with its line as the photo develops; “Horizontal”, “Vertical” and “Diagonal” are plain wipes."
+Options: **Horizontal**, **Vertical**, **Diagonal**, **Straight, leaning**. Default: **Straight, leaning**. Help text in the editor: "“Straight, leaning” draws the seam with its line as the photo develops; “Horizontal”, “Vertical” and “Diagonal” are plain wipes."
 
 The direction in which the color photo crosses the print. In the {{ site.base_style }} style, product cards of products that belong to a chapter use that chapter's own seam shape; the setting applies to everything else.
 

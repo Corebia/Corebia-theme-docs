@@ -1,14 +1,14 @@
 ---
-title: Launch
+title: Launch banner
 layout: default
 parent: Sections
 nav_order: 50
 permalink: /sections/launch/
 ---
 
-# Launch
+# Launch banner
 
-**Launch** opens the home page with a headline, two buttons and a product window: one product with its photo, price and an **Add to bag** button.
+**Launch banner** opens the home page with a headline, two buttons and a product window: one product with its photo, price and an **Add to bag** button.
 
 | | |
 |---|---|
@@ -18,7 +18,7 @@ permalink: /sections/launch/
 
 ## What it shows
 
-- **The headline.** Its words come in one after another, from blurred to sharp. When Launch is the first section of the page, the headline is the page's main heading.
+- **The headline.** Its words come in one after another, from blurred to sharp. When Launch banner is the first section of the page, the headline is the page's main heading.
 - An optional link line, a supporting line and up to two buttons.
 - **The product window**, under them:
   - A title bar with the product's chapter and version and, on the right, the chapter's line, its local time and your **Window note**.
@@ -65,4 +65,4 @@ In the Estampa style, a product from a drop that has not opened yet shows how ma
 
 `custom.specs` takes one spec per line, written `Label: value`. End a line with `| ` and a number from 0 to 100 to draw a bar of that length, for example `Weight: 420 g | 60`.
 
-Estampa drops read `custom.drop_state`, `custom.drop_opens_at` (collection) and `custom.edition_size` (product). See [Drops](../drops/).
+Estampa drops read `custom.drop_state`, `custom.drop_opens_at` (collection) and `custom.edition_size` (product). See [Drop screens](../drops/).

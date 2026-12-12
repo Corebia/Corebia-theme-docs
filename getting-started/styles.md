@@ -29,12 +29,12 @@ When you add the theme from a style's listing on the Shopify Theme Store, your p
 
 | Page | {{ site.base_style }} | Pliego | Estampa |
 |---|---|---|---|
-| Home page | Cover, Manifesto, four Chapter sections, Index, Forecast | Launch, Measured, Systems, Fabric, Conditions, Release, Changelog | Drops |
+| Home page | Chapter cover, Statement, four Chapter sections, Product index, Next drop signup | Launch banner, Figures, Collection tabs, Fabric details, Layers by weather, Release grid, Changelog | Drop screens |
 | Product page | Product, Chapter strip, Complete the look, Related products, Next chapter | Product, Spec sheet, Product changelog, Complete the look, Related products | Product, More of the drop, Complete the look, Related products |
 | Collection page | Collection, Next chapter | Collection | Collection |
-| About page | Page, Weather chart, Workroom, Making steps, Visit and newsletter | Page, Wide image, Measured, Studio, Making steps, Places, Visit and newsletter | Page, Photo strip, Closed edition, Making steps, Measured, Visit and newsletter |
+| About page | Page, Weather chart, Photos with figures, Making steps, Visit and newsletter | Page, Wide image, Figures, Address and hours, Making steps, Places, Visit and newsletter | Page, Photo strip, Closed edition, Making steps, Figures, Visit and newsletter |
 | Blog | Blog | Blog, Visit and newsletter | Blog |
-| Bag page | Bag | Bag, Popular right now | Bag |
+| Bag page | Bag | Bag, Empty bag products | Bag |
 
 Every style's pages carry the same header group (announcement bar, header, bag drawer and search panel) and footer. Each template is described under [Templates](../../templates/).
 
@@ -58,7 +58,7 @@ Some theme settings have an effect in one style only:
 | **Theme settings > Product cards > Struck-through sold-out pieces** | Estampa |
 | **Theme settings > Bag > Show free-shipping bar** | {{ site.base_style }} |
 | **Theme settings > Bag > Kit weight bar** | Pliego |
-| **Theme settings > Motion > Automatic carousel on mobile** | {{ site.base_style }} (the Cover section's carousel) |
+| **Theme settings > Motion > Automatic carousel on mobile** | {{ site.base_style }} (the Chapter cover section's carousel) |
 | **Theme settings > Motion > Card to product transition** | {{ site.base_style }} and Pliego |
 | **Theme settings > Product cards > Quick add** | Pliego everywhere; {{ site.base_style }} in three places; never in Estampa |
 

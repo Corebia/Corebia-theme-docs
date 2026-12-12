@@ -1,14 +1,14 @@
 ---
-title: Workroom
+title: Photos with figures
 layout: default
 parent: Sections
 nav_order: 41
 permalink: /sections/workroom/
 ---
 
-# Workroom
+# Photos with figures
 
-**Workroom** shows a large photo and a small one beside a heading, a line and a list of figures. Use it to show where the work is done.
+**Photos with figures** shows a large photo and a small one beside a heading, a line and a list of figures. Use it to show where the work is done.
 
 | | |
 |---|---|

@@ -1,14 +1,14 @@
 ---
-title: Cover
+title: Chapter cover
 layout: default
 parent: Sections
 nav_order: 10
 permalink: /sections/cover/
 ---
 
-# Cover
+# Chapter cover
 
-**Cover** opens the home page. It shows a large heading and one line, then one strip for each chapter in your Chapters menu. Each strip links to its chapter.
+**Chapter cover** opens the home page. It shows a large heading and one line, then one strip for each chapter in your Chapters menu. Each strip links to its chapter.
 
 | | |
 |---|---|
@@ -18,11 +18,11 @@ permalink: /sections/cover/
 
 ## What it shows
 
-- **The heading.** Each sentence of the heading (text ending in a period and a space) is its own line, and the lines rise in when the page loads. A heading with italics or a link stays one line. When Cover is the first section of the page, its heading is the page's main heading.
+- **The heading.** Each sentence of the heading (text ending in a period and a space) is its own line, and the lines rise in when the page loads. A heading with italics or a link stays one line. When Chapter cover is the first section of the page, its heading is the page's main heading.
 - **One strip per chapter**, in the order of the Chapters menu (**Theme settings > Chapters > Chapters menu**). A strip shows the chapter's roman numeral and name, its line and the local time in the chapter's time zone, on the chapter's colors, over the collection's image. The strips lift in one after another.
 - **On a phone**, in the {{ site.base_style }} style, the strips become a carousel: one chapter at a time, about 3.6 seconds each, with one progress bar per chapter and a pause button. The carousel advances on its own unless **Theme settings > Motion > Automatic carousel on mobile** is off or the visitor's device asks for reduced motion.
 
-Without chapters, Cover shows the heading and the line only.
+Without chapters, Chapter cover shows the heading and the line only.
 
 ## Settings
 

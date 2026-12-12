@@ -16,7 +16,7 @@ Customers can narrow collection pages and search results by availability, price,
 - Active filters show as chips you can remove one by one, or all at once with **Clear all**.
 - Filters and sorting apply without reloading the page. Without JavaScript, the same forms reload the page with the filters applied.
 - **{{ site.base_style }}:** the panel applies each change at once and stays open, and its button reads "Show N pieces".
-- **Pliego:** the size and color filters sit in the collection bar as lists; the other filters are in the **Filter and sort** panel.
+- **Pliego:** the size and color filters also sit in the bar as lists; **Filter** opens the panel with every filter. Under 900 px the button reads **Filter and sort**.
 - **Estampa:** rows of size and product type chips sit under the drop's head.
 
 See [Collection](../../sections/main-collection/#filters) and [Search results](../../sections/main-search/#filters).

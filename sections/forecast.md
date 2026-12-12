@@ -1,14 +1,14 @@
 ---
-title: Forecast
+title: Next drop signup
 layout: default
 parent: Sections
 nav_order: 14
 permalink: /sections/forecast/
 ---
 
-# Forecast
+# Next drop signup
 
-**Forecast** closes the home page with an email sign-up for the next drop. Give it a date and it counts toward that moment: before it, it invites visitors to sign up; from it, it says the drop is here and links to the collection.
+**Next drop signup** closes the home page with an email sign-up for the next drop. Give it a date and it counts toward that moment: before it, it invites visitors to sign up; from it, it says the drop is here and links to the collection.
 
 | | |
 |---|---|
@@ -18,7 +18,7 @@ permalink: /sections/forecast/
 
 ## What it shows
 
-- A heading, one line, the drop's date and time, and an email field with a button. The button reads **Sign up** in the {{ site.base_style }} style and **Notify me** in Pliego and Estampa.
+- A heading, one line, the drop's date and time, and an email field with a button. The button reads **Sign up** in the {{ site.base_style }} style and **Join the list** in Pliego and Estampa.
 - **Before the drop:** **Heading** and **Line**.
 - **From the drop:** **Heading from the drop**, **Line from the drop** and a link to **Collection from the drop**.
 - **Without a drop date**, or with a date not written as `YYYY-MM-DD`: a plain sign-up with **Heading** and **Line**.
@@ -31,7 +31,7 @@ The email is checked before it is sent, and the form sends without leaving the p
 
 Each sign-up creates or updates a customer in your Shopify admin (**Customers**), with a tag:
 
-- `drop-` followed by the collection's ID, when **Collection from the drop** is set. The **Remind me** button in the header uses the same tag, so both lists are one.
+- `drop-` followed by the collection's ID, when **Collection from the drop** is set. The newsletter form in the footer uses the same tag, so both lists are one.
 - `waitlist`, when no collection is set.
 
 Filter your customers by that tag to email them when the drop opens.

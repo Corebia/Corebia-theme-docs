@@ -1,14 +1,14 @@
 ---
-title: Index
+title: Product index
 layout: default
 parent: Sections
 nav_order: 13
 permalink: /sections/index/
 ---
 
-# Index
+# Product index
 
-**Index** lists every piece of the shop, or of one collection, as product cards, with tabs that filter the grid by chapter.
+**Product index** lists every piece of the shop, or of one collection, as product cards, with tabs that filter the grid by chapter.
 
 | | |
 |---|---|

@@ -39,7 +39,7 @@ When the links don't fit in one row, the bar first shows the chapter numerals wi
 
 ### In the Estampa style
 
-- The bar is sticky and always shown on one row: the logo, the top-level links as plain text with each chapter's numeral raised after its name, the **Drops** menu button (only when the links don't fit), **Search** as a word, **Account** and the bag with its count. The bag is outlined when it is empty and filled when it isn't.
+- The bar is sticky and always shown on one row: the logo, the top-level links as plain text with each chapter's numeral raised after its name, the **Drops** menu button (only when the links don't fit), **Search** as a word (under 380 px wide, a magnifier), **Account** and the bag with its count. The bag is outlined when it is empty and filled when it isn't.
 - Each chapter's numeral is its `custom.chapter_numeral` metafield, or the roman numeral when it is empty.
 - **Transparent header.** On the home page, the bar sits over the top of the page, clear over the photo, and turns solid after 100 px of scroll.
 - **Drop clock.** With a drop collection chosen, the bar counts down to the drop's opening (see [Drop collection](#settings)).
@@ -51,8 +51,11 @@ When the links don't fit in one row, the bar first shows the chapter numerals wi
 - **Bag** shows the number of items and opens the [bag drawer](../cart-drawer/). Without JavaScript it is a link to the bag page.
 - **Account.** When customer accounts are on in your Shopify admin (**Settings > Customer accounts**), the header shows Shopify's account button, on phones and on desktop. Signed out, it opens sign-in; signed in, it opens the menu chosen in **Account menu**.
 - **Country and language.** The menu panel holds the country and language selectors. Each one shows only when your store has more than one country or language.
+- On phones (under 560 px) a shop name longer than the room the controls leave is cut with an ellipsis.
 
 ## Settings
+
+A note at the top says the navigation is chosen in **Theme settings > Chapters > Chapters menu**.
 
 - **Logo.** An image shown instead of your shop name, in the bar and as the title of the menu panel. Empty: your shop name as text.
 - **Logo width.** From 60 px to 240 px, in steps of 10 px. Default: 120 px. Help text in the editor: "The logo is never taller than 48 px, so a square or tall logo stays narrower than this."

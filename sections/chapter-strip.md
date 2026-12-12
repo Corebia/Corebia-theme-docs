@@ -23,7 +23,7 @@ permalink: /sections/chapter-strip/
 
 Without scroll-driven motion (an older browser, **Theme settings > Motion > Motion** not **Full**, or reduced motion), the strip shows its final state.
 
-The photo is the chapter collection's image, else the featured image of its first product, else none. A product that belongs to no chapter shows nothing.
+The photo is the chapter collection's image, else the featured image of its first product, else none. A product that belongs to no chapter shows nothing on your store; in the theme editor the section shows a line saying what it needs.
 
 ## Settings
 

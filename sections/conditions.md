@@ -1,14 +1,14 @@
 ---
-title: Conditions
+title: Layers by weather
 layout: default
 parent: Sections
 nav_order: 51
 permalink: /sections/conditions/
 ---
 
-# Conditions
+# Layers by weather
 
-**Conditions** helps visitors dress for the weather. They set a temperature, a wind speed and a rain level, and the section recommends layers from your products, with their total weight and price and one button to add them all to the bag.
+**Layers by weather** helps visitors dress for the weather. They set a temperature, a wind speed and a rain level, and the section recommends layers from your products, with their total weight and price and one button to add them all to the bag.
 
 | | |
 |---|---|

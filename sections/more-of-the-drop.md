@@ -28,7 +28,7 @@ The drop is the product's chapter collection. The heading depends on the drop's 
 
 The drop's number is its `custom.chapter_numeral`, else its place among the chapters of the Chapters menu as two digits, else its name.
 
-A product with no drop, or alone in its drop, shows nothing.
+A product with no drop, or alone in its drop, shows nothing on your store; in the theme editor the section shows a line saying what it needs.
 
 ## Settings
 

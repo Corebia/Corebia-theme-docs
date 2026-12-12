@@ -20,15 +20,13 @@ The **index** template is your home page. Each style ships a different home page
 
 | Style | Sections, top to bottom |
 |---|---|
-| Default | [Cover](../../sections/cover/), [Manifesto](../../sections/manifesto/), four [Chapter](../../sections/chapter/) sections (color schemes 3 to 6), [Index](../../sections/index/), [Forecast](../../sections/forecast/) |
-| {{ site.base_style }} | [Cover](../../sections/cover/), [Manifesto](../../sections/manifesto/), four [Chapter](../../sections/chapter/) sections (each with its own scene, seam and layout), [Index](../../sections/index/), [Forecast](../../sections/forecast/) |
-| Pliego | [Launch](../../sections/launch/), [Measured](../../sections/measured/), [Systems](../../sections/systems/), [Fabric](../../sections/fabric/), [Conditions](../../sections/conditions/), [Release](../../sections/release/), [Changelog](../../sections/changelog/) |
-| Estampa | [Drops](../../sections/drops/) |
+| Default | [Chapter cover](../../sections/cover/), [Statement](../../sections/manifesto/), four [Chapter](../../sections/chapter/) sections (color schemes 3 to 6), [Product index](../../sections/index/), [Next drop signup](../../sections/forecast/) |
+| {{ site.base_style }} | [Chapter cover](../../sections/cover/), [Statement](../../sections/manifesto/), four [Chapter](../../sections/chapter/) sections (each with its own scene, seam and layout), [Product index](../../sections/index/), [Next drop signup](../../sections/forecast/) |
+| Pliego | [Launch banner](../../sections/launch/), [Figures](../../sections/measured/), [Collection tabs](../../sections/systems/), [Fabric details](../../sections/fabric/), [Layers by weather](../../sections/conditions/), [Release grid](../../sections/release/), [Changelog](../../sections/changelog/) |
+| Estampa | [Drop screens](../../sections/drops/) |
 
-The sample texts in these sections, and the figures in Pliego's **Measured**, **Fabric** and **Changelog**, are placeholders for your own: replace them before you open your store.
+The sample texts in these sections, and the figures in Pliego's **Figures**, **Fabric details** and **Changelog**, are placeholders for your own: replace them before you open your store.
 
 ## What it needs
 
 Most of these sections are built from your chapters: the collections linked in **Theme settings > Chapters > Chapters menu** that have the `custom.chapter_ground` and `custom.chapter_ink` metafields. Without chapters, they show their texts only, or nothing. See each section's page, and [Getting started](../../getting-started/).
-
-The Pliego bag page's empty state links to the **Conditions** section of the home page. If you remove it, that link opens the top of the home page.

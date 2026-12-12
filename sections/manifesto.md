@@ -1,14 +1,14 @@
 ---
-title: Manifesto
+title: Statement
 layout: default
 parent: Sections
 nav_order: 11
 permalink: /sections/manifesto/
 ---
 
-# Manifesto
+# Statement
 
-**Manifesto** is one paragraph in large type. As the visitor scrolls, the section holds on screen and the words light up one after another. Words in italics take the colors of your chapters.
+**Statement** is one paragraph in large type. As the visitor scrolls, the section holds on screen and the words light up one after another. Words in italics take the colors of your chapters.
 
 | | |
 |---|---|

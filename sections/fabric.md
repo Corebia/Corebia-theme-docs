@@ -1,14 +1,14 @@
 ---
-title: Fabric
+title: Fabric details
 layout: default
 parent: Sections
 nav_order: 53
 permalink: /sections/fabric/
 ---
 
-# Fabric
+# Fabric details
 
-**Fabric** explains a fabric in a grid of cells: a cross-section of its layers, key figures, a stretch you can try and a packed-size comparison.
+**Fabric details** explains a fabric in a grid of cells: a cross-section of its layers, key figures, a stretch you can try and a packed-size comparison.
 
 | | |
 |---|---|

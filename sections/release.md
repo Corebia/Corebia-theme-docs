@@ -1,14 +1,14 @@
 ---
-title: Release
+title: Release grid
 layout: default
 parent: Sections
 nav_order: 55
 permalink: /sections/release/
 ---
 
-# Release
+# Release grid
 
-**Release** shows a collection's products as a grid of product cards, with a **View all** link and an optional card that invites visitors to build a kit.
+**Release grid** shows a collection's products as a grid of product cards, with a **View all** link and an optional card that invites visitors to build a kit.
 
 | | |
 |---|---|

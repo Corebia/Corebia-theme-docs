@@ -16,7 +16,7 @@ To open them, go to **Theme settings > Product cards**.
 
 ### Quick add
 
-A checkbox. Default: on. Help text in the editor: "{{ site.base_style }} style: only on an article's pieces, a chapter scene and the bag's suggestions." In Estampa the editor shows it only while **Struck-through sold-out pieces** is on, where it adds the disabled button to struck-through cards.
+A checkbox. Default: on. Help text in the editor: "{{ site.base_style }} style: only on an article's pieces, a chapter scene and the bag's suggestions." The editor does not show it in Estampa, which has no quick add.
 
 Lets the visitor add a product to the bag from the card, by choosing a size.
 
@@ -36,7 +36,7 @@ When a product has two or more photos, the second shows over the first while the
 
 A checkbox. Default: on. The editor shows it only while **Theme settings > Style** is Estampa.
 
-**Estampa only.** A sold-out product's card stays in the grid with its photo grayed under black bars, its name struck through and, when **Quick add** is on, a disabled **Add to cart** button. Off, it shows the ordinary sold-out card with the **Sold out** badge. The other styles ignore this setting.
+**Estampa only.** A sold-out product's card stays in the grid with its photo grayed under black bars, its name struck through and a disabled **Add to cart** button. Off, it shows the ordinary sold-out card with the **Sold out** badge. The other styles ignore this setting.
 
 ## What a card shows in each style
 

@@ -55,7 +55,7 @@ The footer holds up to 6 blocks.
 
 ### Newsletter
 
-Limit: 1. An email field and a button (**Subscribe**; in Estampa, **Remind me**). Sign-ups become customers tagged `newsletter`, with email marketing consent, in **Customers** in your Shopify admin. After a sign-up the form shows "Thanks, you are subscribed." In Estampa, with a **Drop collection** chosen in the [header](../header/), sign-ups also get the tag `drop-` followed by that collection's ID.
+Limit: 1. An email field and a button (**Subscribe**; in Estampa, **Join the list**). Sign-ups become customers tagged `newsletter`, with email marketing consent, in **Customers** in your Shopify admin. After a sign-up the form shows "Thanks, you are subscribed." In Estampa, with a **Drop collection** chosen in the [header](../header/), sign-ups also get the tag `drop-` followed by that collection's ID.
 
 - **Heading.** Shown above the field. In Pliego the heading is not shown above the field: it becomes the field's placeholder. Default: empty.
 - **Supporting line.** One line under the heading. Default: empty.
@@ -83,7 +83,7 @@ No limit. A heading and a short text.
 | Pliego | Newsletter ("Email for the changelog"), Link list "Systems" (**Main menu**), Link list "Support" (**Footer** menu) | Payment icons off |
 | Estampa | Newsletter ("Join the list for the next drop"), two Link lists (**Main menu**, **Footer** menu) | Payment icons off, chapter colors strip off |
 
-The {{ site.base_style }} footer has no newsletter block. Its home page collects emails in the **Forecast** section instead. You can add a Newsletter block to the footer at any time.
+The {{ site.base_style }} footer has no newsletter block. Its home page collects emails in the **Next drop signup** section instead. You can add a Newsletter block to the footer at any time.
 
 ## What it needs
 

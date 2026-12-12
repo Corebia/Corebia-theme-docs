@@ -41,7 +41,7 @@ In {{ site.base_style }} and Estampa, a product in a chapter opens the column wi
 
 ### Fixed buy bar
 
-With **Fixed buy bar** on, once the **Add to bag** button scrolls off the top of the screen, a bar slides in at the foot with the product photo, the name, the price and an **Add to bag** button for the same choice. In {{ site.base_style }}, the bar lists the sizes and shows the chosen values ("Size M · Ochre"); in Pliego and Estampa it shows the chosen size. In Estampa it also shows while the button is still below the screen. A Estampa piece whose drop hasn't opened has no bar.
+With **Fixed buy bar** on, once the **Add to bag** button scrolls off the top of the screen, a bar slides in at the foot with the product photo, the name, the price and an **Add to bag** button for the same choice. In {{ site.base_style }}, the bar shows the chosen values ("Size M · Ochre"); in Pliego and Estampa it shows the chosen size. In Estampa it also shows while the button is still below the screen. A Estampa piece whose drop hasn't opened has no bar.
 
 ### After adding to the bag
 
@@ -85,9 +85,8 @@ No settings.
 
 ### Variant picker
 
-One row per option. Swatch options show swatches with the chosen name; a size option shows size buttons, with sold-out sizes crossed out but still selectable; other options show buttons, or a dropdown when they have more than 8 values. An option with one value is chosen already and its row is hidden. In {{ site.base_style }} and Pliego, the first option with exactly two values that is neither the size option nor a swatch option (such as Regular / Relaxed) shows as a two-button switch. In Estampa, only such an option named "Fit" does.
+One row per option. Swatch options show swatches with the chosen name; a size option shows size buttons, with sold-out sizes crossed out but still selectable; other options show buttons, or a dropdown when they have more than 8 values. An option with one value is chosen already and its row is hidden. In {{ site.base_style }} and Pliego, the first option with exactly two values that is neither the size option nor a swatch option (such as Regular / Relaxed) shows as a two-button switch. In Estampa, only such an option named "Fit" does. The page opens with the first available variant chosen in every option.
 
-- **{{ site.base_style }}:** a product with a size option opens with no size chosen. **Add to bag** asks the customer to choose one first.
 - **Estampa:** each size button shows how many are left ("3 left", "gone") when stock is tracked.
 - **Size guide.** A page linked as "Size guide" under the size option. Default: none.
 
@@ -105,7 +104,7 @@ The **Add to bag** button ("Sold out" or "Unavailable" when it can't be bought) 
 - **Send as a gift:** for a gift card, the recipient's email, name, message and send date.
 - **Accelerated checkout buttons,** such as Shop Pay or Apple Pay, when **Show accelerated checkout buttons** is on.
 - **{{ site.base_style }}:** "Free delivery over *amount*" when **Theme settings > Bag > Free shipping from** is set.
-- **Estampa, upcoming drop:** in place of the buttons, a countdown to `custom.drop_opens_at` (or "Opening soon"), "Opens *date*" and a **Notify me** email form.
+- **Estampa, upcoming drop:** in place of the buttons, a countdown to `custom.drop_opens_at` (or "Opening soon"), "Opens *date*" and a **Join the list** email form.
 
 Settings:
 
@@ -121,19 +120,19 @@ The product's vendor, as a small line. No settings. In Estampa, the **Descriptio
 
 ### Description
 
-The product description, in a **Details** disclosure: closed in {{ site.base_style }}, open in Pliego. In Estampa, the disclosure starts with a spec list: the `Material:` line of `custom.specs`, each option and its values, **Edition** (`custom.edition_size`), **Type** and **Brand**. No settings.
+The product description, in a **Details** disclosure: closed in {{ site.base_style }}, open in Pliego. In Estampa, the disclosure starts with a spec list: the `Material:` line of `custom.specs`, each option and its values, **Edition** (`custom.edition_size`), **Type** and **Brand**. Its text is styled like a journal article's. No settings.
 
 ### Accordion
 
 A disclosure with your own content, such as care or shipping. It shows only when it has a heading and either content or a page with content.
 
-- **Heading.** Default: empty.
-- **Content.** Rich text. Default: empty.
+- **Heading.** Default: "Accordion heading".
+- **Content.** Rich text, styled like a journal article's. Default: a line saying what to add ("Add details shoppers look for, such as materials, care or delivery. You can also pick a page to show its content here.").
 - **Page.** A page whose content shows after the text. Default: none.
 
 ### Text
 
-- **Text.** One line of plain text. Default: empty.
+- **Text.** One line of plain text. Default: "Add a short line, such as where the piece is made."
 
 ### Custom Liquid
 
@@ -147,11 +146,11 @@ Blocks from your installed apps, such as product reviews.
 
 | Style | Blocks |
 |---|---|
-| {{ site.base_style }} and default | Title, Price, Variant picker, Quantity, Buy buttons, Pickup, Description |
-| Pliego | Title, Version, Price, Variant picker, Fit diagram, Quantity, Buy buttons, Pickup, Description, Accordion "Condition & care", Accordion "Shipping & returns" |
-| Estampa | Title, Price, Variant picker, Quantity, Buy buttons, Pickup, Description |
+| {{ site.base_style }} and default | Title, Price, Variant picker, Quantity, Buy buttons, Pickup, Description, Accordion "Materials and care", Accordion "Shipping and returns" |
+| Pliego | Title, Version, Price, Variant picker, Fit diagram, Quantity, Buy buttons, Pickup, Description, Accordion "Materials and care", Accordion "Shipping and returns" |
+| Estampa | Title, Price, Variant picker, Quantity, Buy buttons, Pickup, Description, Accordion "Materials and care", Accordion "Shipping and returns" |
 
-The two Pliego accordions ship with a heading and no content, so they show nothing until you fill them. See the [product template](../../templates/product/) for the sections under this one.
+Every style ships two accordions with text that says what to write in them; edit or remove them in the editor. See the [product template](../../templates/product/) for the sections under this one.
 
 ## What it needs
 
