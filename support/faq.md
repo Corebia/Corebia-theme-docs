@@ -16,7 +16,7 @@ In the theme editor, select the **Header** section and upload your logo in **Log
 
 ### Where do I set the main menu?
 
-The header shows the menu chosen in **Theme settings > Chapters > Chapters menu**, which is your main menu by default. Edit its links in **Online Store > Navigation**. See [Chapters](../../theme-settings/chapters/).
+The header shows the menu chosen in **Theme settings > Chapters > Chapters menu**, which is your main menu by default. Edit its links in **Content > Menus**. See [Chapters](../../theme-settings/chapters/).
 
 ### Why doesn't my header show chapter numbers or colors?
 

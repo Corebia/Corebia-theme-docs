@@ -26,7 +26,7 @@ A collection with both colors but not in the menu still colors its own pages and
 1. **Create the definitions.** In your Shopify admin, go to **Settings > Metafields and metaobjects > Collections**, and add two definitions of type **Color**: `custom.chapter_ground` and `custom.chapter_ink`. You do this once for the whole store. The steps are in [Metafields](../metafields/#how-to-add-a-metafield).
 2. **Give the collection its colors.** Open the collection in **Products > Collections**, and in its **Metafields** section set a ground and an ink. Choose an ink that reads well on the ground; when the contrast is below 4.5:1, the theme replaces it with one that reads.
 3. **Give it a photo.** Set the collection's image. Chapters show it in the header's preview, the menu and the home page.
-4. **Add it to the menu.** In **Online Store > Navigation**, open the menu chosen in **Theme settings > Chapters** (by default your main menu) and add a top-level link to the collection. Link to the collection itself: a link with a filter or a sort order is not a chapter.
+4. **Add it to the menu.** In **Content > Menus**, open the menu chosen in **Theme settings > Chapters** (by default your main menu) and add a top-level link to the collection. Link to the collection itself: a link with a filter or a sort order is not a chapter.
 5. **Order the menu.** The first chapter link is chapter I, the second chapter II, and so on. Other links, such as a link to a page, stay in the menu as plain links and do not take a number.
 
 Repeat for each chapter. The {{ site.base_style }} home page is built for four chapters.

@@ -38,7 +38,7 @@ Chapters are collections with their own colors, and they are what the header, th
 
 ## 6. Set up your menus
 
-The theme reads its menus from **Online Store > Navigation**:
+The theme reads its menus from **Content > Menus**:
 
 - **Main menu.** This is the header's navigation and your list of chapters. Its top-level links show in the header, in order; links nested under them open as a submenu. To use another menu, choose it in **Theme settings > Chapters > Chapters menu**. See [Chapters](../../theme-settings/chapters/).
 - **Footer menu.** The **Link list** blocks of the footer show the menu you choose, **footer** by default. See [Footer](../../sections/footer/).

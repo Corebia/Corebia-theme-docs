@@ -22,7 +22,7 @@ To edit it in the theme editor, choose **Password** from the page list at the to
 
 1. **The top:** your shop name and a "Store owner? Log in" link to your Shopify admin.
 2. **The heading.** Your password page message from **Online Store > Preferences**, when you have written one. Else the **Heading** setting. Else the theme's line, "We open *soon*".
-3. **Beside it:** "Opens *date*." from **Opening date**; the waitlist, an email field with a **Notify me** button; and **Enter with password**, which opens the password field. After a wrong password, the field opens with "That password isn't right."
+3. **Beside it:** "Opens *date*." from **Opening date**; the waitlist, an email field with a **Join the list** button; and **Enter with password**, which opens the password field. After a wrong password, the field opens with "That password isn't right."
 4. **The chapters:** one strip per chapter of **Theme settings > Chapters > Chapters menu**, with the collection image (or the chapter's ground color), its name and numeral. The strips develop one after another. No chapters: no strips.
 
 Waitlist sign-ups become customers tagged `newsletter`, as with the footer's newsletter form.

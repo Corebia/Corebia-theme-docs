@@ -18,7 +18,7 @@ The group opens with this text in the editor:
 
 > A chapter is a collection with its own colors. To make one, add two collection metafields of type Color in your Shopify admin, custom.chapter_ground (background) and custom.chapter_ink (text), and fill them in on the collection. Then add the collection to the Chapters menu below. [All chapter metafields](https://docs.corebia.com/getting-started/metafields/)
 
-- **Chapters menu.** A menu from **Online Store > Navigation**. Help text in the editor: "This menu is the header's navigation, in the bar and in the mobile menu." Default: **main-menu**, the store's main menu.
+- **Chapters menu.** A menu from **Content > Menus**. Help text in the editor: "This menu is the header's navigation, in the bar and in the mobile menu." Default: **main-menu**, the store's main menu.
 
 ## What the menu does
 
