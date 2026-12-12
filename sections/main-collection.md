@@ -43,7 +43,7 @@ Active filters show as chips, each removable, with a link to clear them all. Fil
 - **Pliego, System photo:** on the first page, a large photo of the chapter opens the grid, with its name, data line and a link to its product (`custom.chapter_product`, else the first product). It is hidden while a size or color filter is active.
 - **Estampa:** in an upcoming drop, each piece shows "E made · opens dd.mm" (`custom.edition_size`, `custom.drop_opens_at`). In any other drop, "What's left" follows the pieces: each piece with real stock and its edition grid. At the foot, links to the previous and next drop of your Chapters menu.
 
-A **show more** button adds the next page of pieces, with how many are shown out of the total.
+A **Show *N* more** button adds the next page of pieces, with how many are shown out of the total.
 
 ### Empty states
 

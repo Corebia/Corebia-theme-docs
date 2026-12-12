@@ -32,7 +32,7 @@ The command bar is the Pliego style's search: a box in the middle of the screen 
   - **Collections**;
   - **Pages**;
   - **Journal** articles;
-  - then a **See all results** row that opens the search page.
+  - then a **See all results for “*term*”** row that opens the search page.
 - Nothing found: "Nothing found for “*term*”."
 
 The arrow keys move through the results and `Enter` opens one. On a product with a single available variant, `Shift` + `Enter` adds it to the bag.

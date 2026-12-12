@@ -21,7 +21,7 @@ permalink: /sections/main-search/
 ### With a search term
 
 1. **The field**, holding the term, and one line with the number of pieces found.
-2. **The pieces**, as product cards, with the same bar as a collection page: **Filter** with the number of active filters, the piece count and **Sort**. Active filters show as chips you can remove one by one, or all at once. Filters and sorting apply in place, without reloading the page. A **show more** button adds the next page of pieces.
+2. **The pieces**, as product cards, with the same bar as a collection page: **Filter** with the number of active filters, the piece count and **Sort**. Active filters show as chips you can remove one by one, or all at once. Filters and sorting apply in place, without reloading the page. A **Show *N* more** button adds the next page of pieces.
 3. **Chapters** and **Journal & pages**: the matching collections, blog articles and pages (see [Search groups](../search-groups/)).
 
 When a filter combination matches nothing, the page says so and offers a link that clears the filters. When the term matches nothing at all, the page says "Nothing matches “*term*”" and shows your popular searches and your chapters.
