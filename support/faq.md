@@ -58,7 +58,7 @@ Check these, in order:
 
 1. **Theme settings > Bag > Free shipping from** is above 0.
 2. The visitor's bag is in your store's currency. The bar hides in other currencies, because the amount is not converted.
-3. In the {{ site.base_style }} style, **Free-shipping bar per piece** is on. Off, {{ site.base_style }} shows no bar.
+3. In the {{ site.base_style }} style, **Show free-shipping bar** is on. Off, {{ site.base_style }} shows no bar.
 
 See [Bag](../../theme-settings/bag/).
 

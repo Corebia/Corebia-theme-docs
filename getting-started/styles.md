@@ -56,7 +56,7 @@ Some theme settings have an effect in one style only:
 | Setting | Style |
 |---|---|
 | **Theme settings > Product cards > Struck-through sold-out pieces** | Estampa |
-| **Theme settings > Bag > Free-shipping bar per piece** | {{ site.base_style }} |
+| **Theme settings > Bag > Show free-shipping bar** | {{ site.base_style }} |
 | **Theme settings > Bag > Kit weight bar** | Pliego |
 | **Theme settings > Motion > Automatic carousel on mobile** | {{ site.base_style }} (the Cover section's carousel) |
 | **Theme settings > Motion > Card to product transition** | {{ site.base_style }} and Pliego |
