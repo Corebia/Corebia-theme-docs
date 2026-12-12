@@ -20,13 +20,13 @@ permalink: /sections/main-product/
 
 ### The gallery
 
-Every media of the product: photos, videos, YouTube and Vimeo videos, and 3D models. The selected variant's image comes first, and changes when the customer picks another variant. See [Variant images](../../features/variant-images/) and [Rich product media](../../features/rich-product-media/).
+Every media of the product: photos, videos, YouTube and Vimeo videos, and 3D models. Each photo is shown whole, in its own proportions. The selected variant's image comes first, and changes when the customer picks another variant. See [Variant images](../../features/variant-images/) and [Rich product media](../../features/rich-product-media/).
 
 - From 900 px, the information column stays in view beside the gallery as the page scrolls. Under 900 px, the gallery is a row the customer swipes, with a counter ("1 / 5").
 - **{{ site.base_style }}:** a progress track sits under the counter.
 - **Pliego:** a breadcrumb ("*Chapter* *version* / *Product*", or "Home / *Product*") above the page. With **Points on the photo** on, the first photo shows the points of the product's `custom.hotspots` metafield and a **Show details** button.
 - **Estampa:** each photo shows the product's `custom.edition_size` as a large number, and the first photo carries a tag such as "Drop 07 · 50 made". With **Cursor effect on the photo** on, the first photo bends and splits its colors near a mouse pointer.
-- With **Zoom button on photos** on, each photo has a zoom button.
+- With **Zoom button on photos** on, each photo has a zoom button: the photo doubles in place, follows the pointer and can be dragged with a finger.
 
 ### The information column
 
@@ -41,7 +41,7 @@ In {{ site.base_style }} and Estampa, a product in a chapter opens the column wi
 
 ### Fixed buy bar
 
-With **Fixed buy bar** on, once the **Add to bag** button scrolls off the top of the screen, a bar slides in at the foot with the product photo, the name, the price and an **Add to bag** button for the same choice. In {{ site.base_style }}, the bar shows the chosen values ("Size M · Ochre"); in Pliego and Estampa it shows the chosen size. In Estampa it also shows while the button is still below the screen. A Estampa piece whose drop hasn't opened has no bar.
+With **Fixed buy bar** on, once the **Add to bag** button scrolls off the top of the screen, a bar slides in at the foot with the chosen variant's photo (the product's when the variant has none), the name, the price and an **Add to bag** button for the same choice. In {{ site.base_style }}, the bar shows the chosen values ("Size M · Ochre"); in Pliego and Estampa it shows the chosen size. In Estampa it also shows while the button is still below the screen. A Estampa piece whose drop hasn't opened has no bar.
 
 ### After adding to the bag
 
