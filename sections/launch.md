@@ -46,7 +46,7 @@ In the Estampa style, a product from a drop that has not opened yet shows how ma
 - **Second button label.**
 - **Second button link.**
 - **Product.** The product in the window.
-- **Window note.** Shown after the chapter's place and time, such as the weather. Your text, never live data.
+- **Window note.** Shown after the chapter's place and time. Only the time is live, so write something that stays true all day.
 - **Window tilt.** Default: on.
 - **Launch glow.** Default: on.
 

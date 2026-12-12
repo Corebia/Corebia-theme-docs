@@ -36,7 +36,7 @@ When a product has two or more photos, the second shows over the first while the
 
 A checkbox. Default: on. The editor shows it only while **Theme settings > Style** is Estampa.
 
-**Estampa only.** A sold-out product's card stays in the grid with its photo grayed under black bars, its name struck through and a disabled **Add to cart** button. Off, it shows the ordinary sold-out card with the **Sold out** badge. The other styles ignore this setting.
+**Estampa only.** A sold-out product's card stays in the grid with its photo grayed under black bars, its name struck through and a disabled **Add to bag** button. Off, it shows the ordinary sold-out card with the **Sold out** badge. The other styles ignore this setting.
 
 ## What a card shows in each style
 

@@ -146,7 +146,7 @@ Blocks from your installed apps, such as product reviews.
 
 | Style | Blocks |
 |---|---|
-| {{ site.base_style }} and default | Title, Price, Variant picker, Quantity, Buy buttons, Pickup, Description, Accordion "Materials and care", Accordion "Shipping and returns" |
+| {{ site.base_style }} and default | Title, Price, Variant picker, Quantity, Buy buttons, Pickup, Description, Accordion "Materials and care", Accordion "Delivery" |
 | Pliego | Title, Version, Price, Variant picker, Fit diagram, Quantity, Buy buttons, Pickup, Description, Accordion "Materials and care", Accordion "Shipping and returns" |
 | Estampa | Title, Price, Variant picker, Quantity, Buy buttons, Pickup, Description, Accordion "Materials and care", Accordion "Shipping and returns" |
 

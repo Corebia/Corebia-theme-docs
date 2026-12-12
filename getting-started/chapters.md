@@ -36,7 +36,7 @@ Repeat for each chapter. The {{ site.base_style }} home page is built for four c
 All on the collection, all of type **Single line text** unless noted. Details and the style each one shows in are in [Metafields](../metafields/#chapters).
 
 - `custom.chapter_name`: the name the theme shows. Without it, the collection title.
-- `custom.chapter_line`: a short "data line", such as a place and a temperature.
+- `custom.chapter_line`: a short "data line", such as the place. The theme shows the place's live time beside it, so keep readings such as a temperature out of it.
 - `custom.chapter_timezone`: a time zone such as `Europe/Madrid`. The current local time there shows next to the line.
 - `custom.chapter_scene`: how the Chapter section opens the chapter: `still`, `window`, `sand`, `current` or `zoom`.
 - `custom.chapter_product` (**Product**): a product whose photo stands for the chapter when the collection has no image.

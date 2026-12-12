@@ -34,7 +34,7 @@ The field, the popular searches, the customer's recent searches, and the chapter
 
 - **{{ site.base_style }}:** the submit button is a magnifier. Without a term, the field takes the focus. With results, "N pieces" with Shopify's related searches beside it, and the matching chapters above the pieces. When nothing is found: "Try", the popular searches, and four chapter photo tiles.
 - **Pliego:** the magnifier sits before the term, with a **Clear** link in the field. "Try" and the popular searches sit beside the count as chips. Matching chapters show as chips under the field. Under each piece, the first line of its `custom.specs` metafield that holds the term, with the term marked. When nothing is found: a drawn magnifier and "Start here", a row of products.
-- **Estampa:** when nothing is found, "no “*term*” here." in large type, then "The last pieces" (products of closed drops), or "The newest pieces" when no drop is closed. Drops in the chapters group show their state.
+- **Estampa:** when nothing is found, "no “*term*” here." in large type, then "The last pieces" (products of closed drops), or "Start here" when no drop is closed. Drops in the chapters group show their state.
 
 ## Settings
 
