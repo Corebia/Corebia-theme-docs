@@ -21,7 +21,7 @@ permalink: /sections/predictive-search/
 Up to four of each:
 
 - **Suggestions:** search terms Shopify suggests for what was typed. In {{ site.base_style }}, choosing one fills the field and searches for it; in the other styles it opens the search page for it.
-- **Chapters** (Estampa: **Drops**): matching collections. A chapter shows as a band in its colors with its numeral; any other collection as a plain link.
+- **Chapters** (Pliego: **Systems**; Estampa: **Drops**): matching collections. A chapter shows as a band in its colors with its numeral; any other collection as a plain link.
 - **Pieces:** matching products. In {{ site.base_style }}, as four product cards; in Pliego and Estampa, as rows with a photo, the name, the price and, in Estampa, the drop.
 
 Then a **See all results for “*term*”** link to the search page for the term. In {{ site.base_style }} it carries the number of pieces found ("10+" when there are more).

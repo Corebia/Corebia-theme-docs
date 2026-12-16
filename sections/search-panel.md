@@ -22,7 +22,7 @@ The **Search panel** opens from the header's search button. It holds a search fi
 
 - **Recent searches:** the customer's own last searches on this device, each with a button to remove it. Hidden until there is one.
 - **Popular searches:** the links of the menu chosen in **Popular searches menu**. In {{ site.base_style }}, each link's title is a word that fills the field and searches for it. In Pliego and Estampa, each one is a link to its own address.
-- **Chapters** (Estampa: **Drops**): the chapters of **Theme settings > Chapters > Chapters menu**, as bands in their colors. In {{ site.base_style }} each band also shows its data line; in Estampa, each drop's numeral and state ("Opens 12.03", "On now").
+- **Chapters** (Pliego: **Systems**; Estampa: **Drops**): the chapters of **Theme settings > Chapters > Chapters menu**, as bands in their colors. In {{ site.base_style }} each band also shows its data line; in Estampa, each drop's numeral and state ("Opens 12.03", "On now").
 - **{{ site.base_style }} only, "This season":** four product cards from **“This season” collection**, or the newest products of the store.
 - **Estampa only, "Going fast":** the four pieces of open drops with the fewest left. A piece counts only when it has a `custom.edition_size` and its stock is tracked. With none, the group is not shown.
 

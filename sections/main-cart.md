@@ -19,7 +19,7 @@ permalink: /sections/main-cart/
 ## What it shows
 
 - **The heading.** {{ site.base_style }}: "Bag (2)" with the free shipping bar beside it. Pliego: "Bag" with "3 items · 1,240 g packed" under it and a **Continue shopping** link. Estampa: "Your bag" with the number of items.
-- **The lines.** The same lines as the [bag drawer](../cart-drawer-body/#the-lines). On this page, a line with selling plans also shows a select to switch between them (and to a one-time purchase, unless the product requires a plan). A line with more than one item shows the price of one ("€180 each"). The lines are grouped as follows:
+- **The lines.** The same lines as the [bag drawer](../cart-drawer-body/#the-lines). On this page, a line with selling plans also shows a select to switch between them (and to a one-time purchase, unless the product requires a plan). A line with more than one item shows the price of one ("€180 each"), unless the line shows a unit price. The lines are grouped as follows:
   - **{{ site.base_style }}:** grouped by chapter, in the order of your Chapters menu, each group under a head in its chapter's colors. From 900 px, a chapter's data line (`custom.chapter_line`) and local time (`custom.chapter_timezone`) sit under its head. Lines of products without a chapter come last.
   - **Pliego:** one list. Each line shows its weight. The kit weight bar sits under the lines.
   - **Estampa:** one list. Each line shows its size first and its drop.
@@ -27,7 +27,7 @@ permalink: /sections/main-cart/
 - **The summary**, beside the lines from 900 px and under them on smaller screens:
   - the free shipping bar ({{ site.base_style }} shows it in the heading instead);
   - the subtotal, each order discount by title and amount, and the gift wrap row;
-  - **{{ site.base_style }}:** a **Shipping** row ("Free" at or above **Free shipping from**, else "At checkout"); **Pliego:** a **Shipping** row with the same values; **Estampa:** "Shipping: Calculated at checkout";
+  - **{{ site.base_style }}:** a **Shipping** row ("Free" at or above **Free shipping from**, else "At checkout"); **Pliego:** a **Shipping** row with the same values; **Estampa:** "Shipping: Calculated at checkout" (lines that aren't shipped don't count; with nothing to ship there is no Shipping row or line);
   - the total (Estampa shows it on the checkout button instead);
   - the bag note and the gift wrap (see below);
   - the Shop Pay Installments banner, when your store offers Shop Pay Installments and the total qualifies;

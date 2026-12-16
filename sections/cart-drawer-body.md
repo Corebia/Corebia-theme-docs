@@ -35,7 +35,7 @@ Changes apply at once and the totals update. If Shopify refuses a change (for ex
 
 ### Free shipping bar
 
-Shown when **Theme settings > Bag > Free shipping from** is above 0 and the customer shops in your store's currency. It says how much is left, or that shipping is free.
+Shown when **Theme settings > Bag > Free shipping from** is above 0 and the customer shops in your store's currency. It says how much is left, or that shipping is free. Lines that aren't shipped, such as a gift card, don't count toward it; a bag holding only such lines shows no bar.
 
 - **{{ site.base_style }}:** one colored segment per line, in its chapter's ink, each as wide as the line's share. With **Show free-shipping bar** off, there is no bar.
 - **Pliego:** "*amount* from free shipping", then "Free shipping unlocked".

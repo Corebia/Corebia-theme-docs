@@ -103,7 +103,7 @@ The **Add to bag** button ("Sold out" or "Unavailable" when it can't be bought) 
 - **Purchase options:** for a product sold with selling plans, a one-time purchase (unless the product requires a plan) and each plan, under its group's name.
 - **Send as a gift:** for a gift card, the recipient's email, name, message and send date.
 - **Accelerated checkout buttons,** such as Shop Pay or Apple Pay, when **Show accelerated checkout buttons** is on.
-- **{{ site.base_style }}:** "Free delivery over *amount*" when **Theme settings > Bag > Free shipping from** is set and the product is shipped. A gift card, or any product that needs no shipping, doesn't show it.
+- **{{ site.base_style }}:** "Free delivery from *amount*" when **Theme settings > Bag > Free shipping from** is set and the product is shipped. A gift card, or any product that needs no shipping, doesn't show it.
 - **Estampa, upcoming drop:** in place of the buttons, a countdown to `custom.drop_opens_at` (or "Opening soon"), "Opens *date*" and a **Join the list** email form.
 
 Settings:
