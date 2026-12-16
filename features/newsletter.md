@@ -16,7 +16,7 @@ Sign-up forms are in:
 
 - the [footer](../../sections/footer/#newsletter), with a **Newsletter** block (shipped in the default, Pliego and Estampa footers);
 - the [Next drop signup](../../sections/forecast/) section (on the {{ site.base_style }} home page);
-- the [Visit and newsletter](../../sections/visit/) section (on the default, {{ site.base_style }} and Pliego about pages, and on the Pliego blog);
+- the [Visit and newsletter](../../sections/visit/) section (on the default, {{ site.base_style }} and Pliego about pages);
 - the [password page](../../sections/main-password/), as a waitlist;
 - Estampa's upcoming drops, as **Join the list** forms, which also tag the customer with the drop.
 

@@ -18,7 +18,7 @@ permalink: /sections/chapter-strip/
 
 ## What it shows
 
-- **{{ site.base_style }} style.** The chapter's ground wipes in along the chapter's own seam shape, with a line in the chapter's ink. The strip then holds on screen while its photo zooms out and its lines rise one after another. It is labeled **From the chapter**, and its line carries the chapter's local time when the chapter has a time zone.
+- **{{ site.base_style }} style.** The chapter's ground wipes in along the chapter's own seam shape, with a line in the chapter's ink. The strip then scrolls like any section, its photo and lines shown as they are. It is labeled **From the chapter**, and its line carries the chapter's local time when the chapter has a time zone.
 - **Pliego and Estampa styles.** Under the heading **The chapter keeps going**, a sheet in the chapter's ink rises over its ground with the chapter's numeral, name, line, photo and link.
 
 Without scroll-driven motion (an older browser, **Theme settings > Motion > Motion** not **Full**, or reduced motion), the strip shows its final state.

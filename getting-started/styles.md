@@ -19,7 +19,7 @@ You choose the style in **Theme settings > Style**. See [Style](../../theme-sett
 | Chapters are | Chapters, each with its own colors | Systems, with versions and release dates | Drops, limited releases that open on a date |
 | Chapter pages | Painted in the chapter's ground and ink | Keep their color scheme | Keep the first color scheme, with the chapter's ground as accent |
 | Header | Numbered chapter links; takes the colors of the chapter on screen, with its data line and local time; full-screen menu of chapter bands | Plain links with a mega menu per chapter; a command bar for search (Ctrl K or ⌘K) | Links with each drop's number; a drop clock counting down to the drop you choose; clear over the top of the home page |
-| Product cards | Photo develops on the chapter's seam; quick add only in a few places | Weight line; an **Add** button on the photo | Stock per size, "N of E left", sold-out cards struck through |
+| Product cards | Photo develops on the chapter's seam when **Image reveal** isn't **None**; quick add only in a few places | Weight line; an **Add** button on the photo | Stock per size, "N of E left", sold-out cards struck through |
 | Bag | Free shipping bar in the colors of each line's chapter; gift wrap in the panel | Free shipping bar; total weight of the bag | One summary with the total on the checkout button |
 | Preset fonts | Syne and Instrument Serif | Geist and Geist Mono | Unbounded and Schibsted Grotesk |
 
@@ -33,7 +33,7 @@ When you add the theme from a style's listing on the Shopify Theme Store, your p
 | Product page | Product, Chapter strip, Complete the look, Related products, Next chapter | Product, Spec sheet, Product changelog, Complete the look, Related products | Product, More of the drop, Complete the look, Related products |
 | Collection page | Collection, Next chapter | Collection | Collection |
 | About page | Page, Weather chart, Photos with figures, Making steps, Visit and newsletter | Page, Wide image, Figures, Address and hours, Making steps, Places, Visit and newsletter | Page, Photo strip, Closed edition, Making steps, Figures, Visit and newsletter |
-| Blog | Blog | Blog, Visit and newsletter | Blog |
+| Blog | Blog | Blog | Blog |
 | Bag page | Bag | Bag, Empty bag products | Bag |
 
 Every style's pages carry the same header group (announcement bar, header, bag drawer and search panel) and footer. Each template is described under [Templates](../../templates/).

@@ -25,7 +25,7 @@ permalink: /sections/main-blog/
 
 Per style:
 
-- **{{ site.base_style }}:** a line of the chapters' colors in the head. Each article is a full-width band in its chapter's colors that wipes in as it comes into view. The newest article on the first page leads, larger.
+- **{{ site.base_style }}:** a line of the chapters' colors in the head. Each article is a full-width band in its chapter's colors. The newest article on the first page leads, larger.
 - **Pliego:** a photo grid. The tags become tabs: "All" and one per tag that is not a chapter's, each with its number of articles (counts show when the blog has at most 50 articles), and the number of stories at the end of the bar. Tabs switch in place. With **Featured story large** on, the lead story opens the first page at two by two, with its text over the photo.
 - **Estampa:** an index of drop notes. The title is set very large, its last word in outline when it has two words or more. One row per article, newest first.
 

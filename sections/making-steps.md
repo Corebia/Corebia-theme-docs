@@ -22,8 +22,8 @@ permalink: /sections/making-steps/
 
 The heading over the steps, side by side. Each step shows its photo, its numeral (i, ii, iii, iv), its title and its line.
 
-- **{{ site.base_style }} style.** A dashed line joins the steps and draws in once when a quarter of the steps is on screen. Each step's photo prints in the colors of the chapter in the same place of your Chapters menu (step 1 takes the first chapter, and so on), and the line takes the ink of the last step's chapter. A step with no photo shows a placeholder image.
-- **Pliego style.** The dashed line joins the steps. A step with no photo shows no photo.
+- **{{ site.base_style }} style.** A dashed line joins the steps, already drawn. The line takes the ink of the last step's chapter, and with **Theme settings > Motion > Image reveal** set to **Two inks to color** each step's photo prints in the colors of the chapter in the same place of your Chapters menu (step 1 takes the first chapter, and so on). A step with no photo shows a placeholder image.
+- **Pliego style.** The dashed line joins the steps and draws in once when a quarter of the steps is on screen. A step with no photo shows no photo.
 - **Estampa style.** Photo cards side by side, each step's number outlined in the accent color before its title. No line. A step with no photo shows a placeholder image.
 
 The photos reveal as they come on screen, following **Theme settings > Motion > Image reveal**. With reduced motion, with **Theme settings > Motion > Motion** set to **Off**, or without JavaScript, the line shows already drawn.

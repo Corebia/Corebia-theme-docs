@@ -44,7 +44,7 @@ A checkbox. Default: on. The editor shows it only while **Theme settings > Style
 |---|---|---|---|
 | Chapter label | No | Yes, when the card is outside its chapter's own page | Under the price, as the drop's name and color |
 | Color swatches | Only with two colors or more | Yes; hovering one previews that color | Yes |
-| Extra information | None | The product's weight, when it is above 0 | A **Sizes** list with the stock of each size, and "N of E left" for an edition |
+| Extra information | None | The product's weight, when it is above 0, on one line with the swatches under the name and price | A **Sizes** list with the stock of each size, and "N of E left" for an edition |
 
 A card shows up to five swatches, then a "+" count that links to the product. Swatches come from Shopify's own option swatches, described in [Metafields](../../getting-started/metafields/#color-swatches). Badges are set in [Badges](../badges/).
 

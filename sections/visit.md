@@ -14,7 +14,7 @@ permalink: /sections/visit/
 |---|---|
 | **Where you can add it** | Any page |
 | **Made for** | Every style. Each style lays it out differently. |
-| **Ships in** | The About page of every style, and the Pliego blog page |
+| **Ships in** | The About page of every style |
 
 ## What it shows
 

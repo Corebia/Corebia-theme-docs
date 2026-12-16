@@ -40,6 +40,8 @@ The scene is the whole section. Above the chapter name, a line shows the chapter
 - **Seam** sets the shape along which the chapter's ground wipes in as the scene comes up the screen.
 - **Composition** lays out the photo and text from 900 px wide. On smaller screens the scene is one column.
 
+A **Still** scene in this style doesn't hold on screen: it shows its final frame as it scrolls in.
+
 **Panel photo**, **Heading** and **Point** blocks are not shown in this style.
 
 ### Pliego and Estampa styles

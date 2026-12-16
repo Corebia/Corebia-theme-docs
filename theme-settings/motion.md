@@ -25,6 +25,8 @@ Options: **Full**, **Soft**, **Off**. Default: **Full**.
 - **Soft.** Animations are shorter. A chapter's opening scene, which plays as the visitor scrolls, shows its final frame instead, and the screens of the Drop screens section follow one another instead of stacking.
 - **Off.** No animations, no page transitions, and photos show as they are, without the reveal below.
 
+The {{ site.base_style }} style moves only in a few places: hover and press, panels and the bag drawer, the **Add** button filling, the product flying to the bag, the page fade, the card photo growing into the product photo, the article's reading line, and each chapter's ground arriving on its seam in the home page's chapters and the product's Chapter strip. Everything else shows in its final state, and photos show as they are unless you choose an **Image reveal** below.
+
 ### Card to product transition
 
 A checkbox. Default: on. The editor hides it while **Theme settings > Style** is Estampa.
@@ -33,7 +35,7 @@ When a visitor clicks a product card, the card's photo grows into the product pa
 
 ### Image reveal
 
-Options: **Two inks to color**, **Black and white to color**, **Blur to sharp**, **None**. Default: **Two inks to color**.
+Options: **Two inks to color**, **Black and white to color**, **Blur to sharp**, **None**. Default: **None**.
 
 How a photo appears when it scrolls into view. It first shows as a print, then the color photo arrives across a seam:
 
@@ -60,7 +62,7 @@ The direction in which the color photo crosses the print. In the {{ site.base_st
 
 | Preset | Motion | Image reveal | Seam direction |
 |---|---|---|---|
-| {{ site.base_style }} | Full | Two inks to color | Straight, leaning |
+| {{ site.base_style }} | Full | None | Straight, leaning |
 | Pliego | Full | Black and white to color | Vertical |
 | Estampa | Full | Two inks to color | Horizontal |
 

@@ -20,7 +20,7 @@ permalink: /sections/main-collection/
 
 ### The opening
 
-- **{{ site.base_style }}:** a chapter opens as a sheet in its colors: its place and data line (`custom.chapter_line`) with the local time (`custom.chapter_timezone`), its numeral and large name, the collection's description, and a photo with the number of pieces on it. The photo is the collection image, else the image of the product in `custom.chapter_product`, else the first product's. The sheet wipes in as the page opens. Any other collection opens with its title, its description and its image, then one photo tile per chapter of your Chapters menu.
+- **{{ site.base_style }}:** a chapter opens as a sheet in its colors: its place and data line (`custom.chapter_line`) with the local time (`custom.chapter_timezone`), its numeral and large name, the collection's description, and a photo with the number of pieces on it. The photo is the collection image, else the image of the product in `custom.chapter_product`, else the first product's. Any other collection opens with its title, its description and its image, then one photo tile per chapter of your Chapters menu.
 - **Pliego:** the collection's title (when the system photo isn't showing, as it carries the name) and its description, over a bar with one tab per collection linked in your Chapters menu, each with its number of pieces.
 - **Estampa:** the drop's head: its number (`custom.chapter_numeral`, or its numeral in the menu) over its name, its state, its edition line and its data line. The state depends on `custom.drop_state`:
   - `upcoming`: "Opening soon", the opening date from `custom.drop_opens_at` with a countdown, and a **Join the list** email form. Sign-ups become customers tagged `drop-` followed by the collection's ID.

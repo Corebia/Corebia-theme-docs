@@ -21,7 +21,7 @@ permalink: /sections/conditions/
 - **Controls:** a temperature slider (−15 to 25 °C, starting at 9 °C), a wind slider (0 to 60 km/h, starting at 18 km/h) and a rain choice (**None**, **Light**, **Heavy**). Above them, one button per **Preset** block sets all three at once.
 - **Feels like:** an estimate worked out from temperature and wind. It is a calculation, not a forecast. The section never reads live weather.
 - **The layers:** the products of every **Rule** block that matches the controls, each product once, with each rule's **Role** before its layers. The number of layers, their total weight in grams and their total price update as the controls move.
-- **Add all to bag.** Adds every shown layer. A layer with several variants has a size choice; if a size is missing, the button names the layers that need one and adds nothing.
+- **Add all to bag.** Adds every shown layer. A layer with several variants has a size choice (in Pliego, a product with two or more options shows one row per color with its sizes); if a size is missing, the button names the layers that need one and adds nothing.
 
 The weight is each product's first available variant's weight, so fill in variant weights in your Shopify admin for the total to be right.
 

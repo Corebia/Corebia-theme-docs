@@ -22,7 +22,7 @@ The page title, or the **Heading** setting, then the page content. A page with n
 
 With **Layout** set to **Title beside the text**, the title is large on the left and the content sits on the right in plain body text, over a soft glow in the button color. Per style:
 
-- **{{ site.base_style }}:** the title's lines rise into place one after another, and the content reads as one line beside them.
+- **{{ site.base_style }}:** the title shows one line per row, and the content reads as one line beside it.
 - **Pliego:** the title's words come up one after another, and the glow is a slowly moving mesh with a pause button. Without JavaScript, the glow is still.
 - **Estampa:** a title of two words or more shows its last word in outline, in both layouts.
 

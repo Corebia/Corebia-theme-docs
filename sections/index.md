@@ -52,7 +52,7 @@ The **Where** column says where you can add the section:
 | [Product](main-product/) | The product page: media, price, options and buy buttons | Every style | Product template |
 | [Search results](main-search/) | The search page | Every style | Search template |
 | [Chapter cover](cover/) | The home page's opening: a heading and one strip per chapter | {{ site.base_style }} | Any page |
-| [Statement](manifesto/) | One paragraph whose words light up as the visitor scrolls | {{ site.base_style }} | Any page |
+| [Statement](manifesto/) | One paragraph in large type, italics in the chapters' colors | {{ site.base_style }} | Any page |
 | [Chapter](chapter/) | One chapter's scene, with pieces to add to the bag | Every style | Any page |
 | [Product index](index/) | Every piece as product cards, filtered by chapter | {{ site.base_style }} | Any page |
 | [Next drop signup](forecast/) | An email sign-up for the next drop, with its date | {{ site.base_style }} | Any page |
@@ -102,5 +102,5 @@ Each style's preset starts the theme's pages with these sections. You can add, r
 | Product | Product, Chapter strip, Complete the look, Related products, Next chapter | Product, Spec sheet, Product changelog, Complete the look, Related products | Product, More of the drop, Complete the look, Related products |
 | Collection | Collection, Next chapter | Collection | Collection |
 | About page | Page, Weather chart, Photos with figures, Making steps, Visit and newsletter | Page, Wide image, Figures, Address and hours, Making steps, Places, Visit and newsletter | Page, Photo strip, Closed edition, Making steps, Figures, Visit and newsletter |
-| Blog | Blog | Blog, Visit and newsletter | Blog |
+| Blog | Blog | Blog | Blog |
 | Cart | Bag | Bag, Empty bag products | Bag |

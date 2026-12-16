@@ -24,9 +24,9 @@ An article belongs to a chapter through its tags: its chapter is the one whose c
 
 ### {{ site.base_style }}
 
-- **The head**, in the chapter's colors: a breadcrumb (the journal, then the chapter), the title across the full width, a meta line (date, the chapter's data line, reading time), the excerpt as a lead, and the featured image. With a chapter and an image, the head's color wipes in over the page as it opens.
+- **The head**, in the chapter's colors: a breadcrumb (the journal, then the chapter), the title across the full width, a meta line (date, the chapter's data line, reading time), the excerpt as a lead, and the featured image.
 - **A reading line** under the header that follows the reading, with **Reading progress line** on.
-- **The content**, with a large first letter. Photos in the content are laid out from how you place them in the editor: a photo alone in its paragraph runs the full width; two photos in one paragraph sit side by side, the second lower; a photo aligned right takes the right half. Photos develop as they come into view (**Theme settings > Motion > Image reveal**).
+- **The content**, with a large first letter. Photos in the content are laid out from how you place them in the editor: a photo alone in its paragraph runs the full width; two photos in one paragraph sit side by side, the second lower; a photo aligned right takes the right half. With **Theme settings > Motion > Image reveal** set to anything but **None**, photos develop as they come into view.
 - **Figure** and **Condition** blocks (see [Blocks](#blocks)).
 - **In this story:** the products in the article's `custom.products` metafield, as product cards with quick add.
 - A line back to all stories, and **the next story** (the older article; after the oldest, the newest) as a band in its chapter's colors.

@@ -22,7 +22,7 @@ The **blog** template is the page of a blog, which the theme calls the journal: 
 |---|---|
 | Default | [Blog](../../sections/main-blog/) |
 | {{ site.base_style }} | [Blog](../../sections/main-blog/) (an intro line, tag links off, a closing line) |
-| Pliego | [Blog](../../sections/main-blog/) (an intro line), [Visit and newsletter](../../sections/visit/) (a newsletter signup) |
+| Pliego | [Blog](../../sections/main-blog/) (an intro line) |
 | Estampa | [Blog](../../sections/main-blog/) (an intro line, tag links off, a closing line and button to all products) |
 
 See [Blog](../../sections/main-blog/#what-each-style-ships) for what these settings do.

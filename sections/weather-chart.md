@@ -20,7 +20,7 @@ permalink: /sections/weather-chart/
 
 One cell per **Place** block, each on its own color scheme:
 
-- A line drawn in the block's **Line shape**. The lines draw in one after another when a quarter of the chart is on screen. With reduced motion, with **Theme settings > Motion > Motion** set to **Off**, or without JavaScript, they show already drawn.
+- A line drawn in the block's **Line shape**. In Pliego and Estampa the lines draw in one after another when a quarter of the chart is on screen. In {{ site.base_style }}, with reduced motion, with **Theme settings > Motion > Motion** set to **Off**, or without JavaScript, they show already drawn.
 - The **Label**, preceded by the numeral of the chapter in the same place of your Chapters menu (the first place takes the first chapter's numeral, and so on) when there is one.
 - The temperature, the place name, the coordinates and the wind. These are your own text. The section never reads live weather.
 - The photo, which reveals along the same shape as the line, following **Theme settings > Motion > Image reveal**. A place with no photo shows a placeholder image.
