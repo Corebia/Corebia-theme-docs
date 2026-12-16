@@ -19,7 +19,7 @@ permalink: /sections/index/
 ## What it shows
 
 - **The heading**, then a grid of product cards: 2 columns on a phone, 4 from 900 px wide. Up to 50 products.
-- **Chapter tabs.** **All**, then one tab for each chapter that has a product in the grid, with the chapter's numeral and name. The tabs appear only when there is more than one chapter to choose from. A bar under the selected tab takes the chapter's color. In the {{ site.base_style }} style the tabs follow the order of the Chapters menu.
+- **Chapter tabs.** **All**, then one tab for each chapter that has a product in the grid, with the chapter's numeral and name. The tabs appear only when there is more than one chapter to choose from. A bar under the selected tab takes the chapter's color. The tabs follow the order of the Chapters menu.
 - **Show all.** With JavaScript, **All** shows the first 8 cards and a **Show all** button with the number of products. Without JavaScript every card shows.
 
 A product belongs to a chapter through its `custom.chapter` metafield, or else through the first of its collections that is a chapter. With no products, the section shows nothing.

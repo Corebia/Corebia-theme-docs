@@ -32,7 +32,7 @@ Every media of the product: photos, videos, YouTube and Vimeo videos, and 3D mod
 
 In {{ site.base_style }} and Estampa, a product in a chapter opens the column with a link to its chapter: the numeral, the name and, in {{ site.base_style }}, the data line. Then the blocks, in the order you set. A block with nothing to show takes no room.
 
-**{{ site.base_style }} only:** after the blocks, a **Shipping and returns** disclosure links to your shipping and refund policies, when you have written them in **Settings > Policies**.
+**{{ site.base_style }} only:** after the blocks, a **Shipping and returns** disclosure links to your shipping and refund policies, when you have written them in **Settings > Policies**. Turn it off with **Show shipping and returns**.
 
 ### Colors
 
@@ -53,6 +53,7 @@ With **Fixed buy bar** on, once the **Add to bag** button scrolls off the top of
 
 - **Color scheme.** When the product is in no chapter. Default: **Scheme 1**. Only {{ site.base_style }} paints a chapter's colors; in Pliego and Estampa this scheme applies to every product.
 - **Bag flight.** On add, a print of the photo flies to the bag. {{ site.base_style }} style only. Help text in the editor: "On add, a print of the photo flies to the bag. Needs a Variant picker block." Default: on.
+- **Show shipping and returns.** {{ site.base_style }} style only. Default: on.
 - **Screen on add.** Estampa style only. Default: on.
 - **Fixed buy bar.** Default: on.
 - **Cursor effect on the photo.** Estampa style only, with a mouse or pen. It is not shown with reduced motion. Default: on.
@@ -90,7 +91,7 @@ One row per option. Swatch options show swatches with the chosen name; a size op
 - **Estampa:** each size button shows how many are left ("3 left", "gone") when stock is tracked.
 - **Size guide.** A page linked as "Size guide" under the size option. A gift card never shows it: its amounts are not sizes. Default: none.
 
-The size option is the option named "Size" (or "Talla", "Taille", "Größe", "Taglia", "Maat", "Rozmiar", "Tamanho", "Storlek"); else the only option without swatches; else the last option.
+The size option is the option whose name holds the word "Size" (or "Talla", "Taille", "Größe", "Taglia", "Maat", "Rozmiar", "Tamanho", "Storlek"), such as "Size" or "Shoe size"; else the only option without swatches; else the last option.
 
 ### Quantity
 

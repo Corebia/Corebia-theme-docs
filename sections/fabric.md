@@ -42,12 +42,12 @@ Up to 8 blocks in all. New sections start with a **Cut**, two **Figure** blocks,
 
 - **Heading.** Default: `A cross-section`.
 - **Line.** Default: `One line on how the layers work together.`
-- **Face name.** Default: `Outer layer`.
-- **Face detail.** Default: `Its material`.
-- **Membrane name.** Default: `Middle layer`.
-- **Membrane detail.** Default: `Its material`.
-- **Backer name.** Default: `Inner layer`.
-- **Backer detail.** Default: `Its material`.
+- **Outer layer name.** Default: `Outer layer`.
+- **Outer layer detail.** Default: `Its material`.
+- **Middle layer name.** Default: `Middle layer`.
+- **Middle layer detail.** Default: `Its material`.
+- **Inner layer name.** Default: `Inner layer`.
+- **Inner layer detail.** Default: `Its material`.
 
 ### Figure
 

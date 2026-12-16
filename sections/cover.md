@@ -22,7 +22,7 @@ permalink: /sections/cover/
 - **One strip per chapter**, in the order of the Chapters menu (**Theme settings > Chapters > Chapters menu**). A strip shows the chapter's roman numeral and name, its line and the local time in the chapter's time zone, on the chapter's colors, over the collection's image. In Pliego and Estampa the strips lift in one after another; in {{ site.base_style }} they show at once.
 - **On a phone**, in the {{ site.base_style }} style, the strips become a carousel: one chapter at a time, about 3.6 seconds each, with one progress bar per chapter and a pause button. The carousel advances on its own unless **Theme settings > Motion > Automatic carousel on mobile** is off or the visitor's device asks for reduced motion.
 
-Without chapters, Chapter cover shows the heading and the line only.
+Without chapters, Chapter cover shows the heading and the line only; in the theme editor, a line says it needs chapters in the Chapters menu.
 
 ## Settings
 

@@ -82,7 +82,7 @@ Every collection template ships with one empty Note after piece 6. An empty Note
 
 The filters are Shopify's storefront filters, set up in the **Search & Discovery** app: availability, price, product type, vendor, tags, variant options and metafields. Each value shows its count; values with no pieces are disabled. Price is a **From** and **To** range in your store's currency. A color or image filter shows swatches. Shopify offers no filters on collections with more than 5,000 products.
 
-In Pliego, the lists in the bar are the list filters whose names contain "size" and "color" (or "colour"); every filter, these included, is in the panel that **Filter** opens. In Estampa, the chip rows are the "size" filter and the product type filter.
+In Pliego, the lists in the bar are the list filters whose option is a size or a color, by its name in any of the theme's languages ("Size", "Taille", "Größe", "Talla"…; "Color", "Colour", "Couleur", "Farbe"…); every filter, these included, is in the panel that **Filter** opens. In Estampa, the chip rows are the size filter (named the same way) and the product type filter.
 
 ## What it needs
 

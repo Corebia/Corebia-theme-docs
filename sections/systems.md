@@ -18,10 +18,10 @@ permalink: /sections/systems/
 
 ## What it shows
 
-- The **Heading** and **Line**, then one tab per **System** block. Each tab shows the block's **Label** (else the collection title) and the collection's version after it.
-- **The selected panel:** the collection's image; the name and version; **Released** with the release date; the block's **Line**; the **Fabric list**; the first four products as compact rows with photo, title and price; and **View the release**, a link to the collection.
+- The **Heading** and **Line**, then one tab per **Tab** block. Each tab shows the block's **Label** (else the collection title) and the collection's version after it.
+- **The selected panel:** the collection's image; the name and version; **Released** with the release date; the block's **Line**; the **Detail list**; the first four products as compact rows with photo, title and price; and **View the release**, a link to the collection.
 - The panel takes the chapter's ground color when the collection is a chapter.
-- **Advance systems automatically.** An indicator under the selected tab fills over 7 seconds, then the next tab opens. It pauses while the pointer is over the tabs or the panel, while the keyboard focus is inside, and while the section is off screen. A pause button stops and restarts it.
+- **Advance tabs automatically.** An indicator under the selected tab fills over 7 seconds, then the next tab opens. It pauses while the pointer is over the tabs or the panel, while the keyboard focus is inside, and while the section is off screen. A pause button stops and restarts it.
 
 Without JavaScript every panel shows, one under the other.
 
@@ -31,18 +31,18 @@ A block with no collection still gets a tab (its **Label**, else a placeholder n
 
 - **Heading.** Default: `Collections, side by side`.
 - **Line.** Default: `One line on what sets each collection apart.`
-- **Advance systems automatically.** Default: on.
+- **Advance tabs automatically.** Default: on.
 
 ## Blocks
 
-### System
+### Tab
 
 Up to 6 per section.
 
 - **Collection.**
 - **Label.** The tab's name. Empty: the collection title.
 - **Line.** Default: `A line or two on what this collection is for.`
-- **Fabric list.** One entry per line, written `Label: value`, for example `Face: 3-layer nylon`. Default: two sample lines, `A detail: its value` and `Another detail: its value`.
+- **Detail list.** One entry per line, written `Label: value`, for example `Face: 3-layer nylon`. Default: two sample lines, `A detail: its value` and `Another detail: its value`.
 
 ## What it needs
 

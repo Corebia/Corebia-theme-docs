@@ -39,7 +39,7 @@ When the links don't fit in one row, the bar first shows the chapter numerals wi
 
 ### In the Estampa style
 
-- The bar is sticky and always shown on one row: the logo, the top-level links as plain text with each chapter's numeral raised after its name, the **Drops** menu button (only when the links don't fit), **Search** as a word (under 380 px wide, a magnifier), **Account** and the bag with its count. The bag is outlined when it is empty and filled when it isn't.
+- The bar is sticky and always shown on one row: the logo, the top-level links as plain text with each chapter's numeral raised after its name, the **Drops** menu button (only when the links don't fit), **Search** as a word (on phones, under 560 px wide, a magnifier), **Account** and the bag with its count. The bag is outlined when it is empty and filled when it isn't.
 - Each chapter's numeral is its `custom.chapter_numeral` metafield, or the roman numeral when it is empty.
 - **Transparent header.** On the home page, the bar sits over the top of the page, clear over the photo, and turns solid after 100 px of scroll.
 - **Drop clock.** With a drop collection chosen, the bar counts down to the drop's opening (see [Drop collection](#settings)).

@@ -22,7 +22,7 @@ The current chapter is the product's chapter on a product page, or the collectio
 
 - **{{ site.base_style }} style.** The next chapter's numeral, name, line and local time, with no arrow. Below a collection, the band after the last chapter is **Every piece**, which links to all products and shows the numerals of every chapter (for example `I–IV`) and the **“Every piece” line**. Below a collection that is not a chapter, the band leads to the first chapter.
 - **Pliego style.** The words **Next chapter** with the next chapter's numeral, its name, its line and an arrow. Below a collection that is not a chapter, the band links to the list of all collections (**All chapters**).
-- **Estampa style.** As Pliego, but below a chapter's collection the section shows nothing: the Estampa collection page already ends with links to the newer and older drop.
+- **Estampa style.** As Pliego, but below a chapter's collection the section shows nothing: the Estampa collection page already ends with links to the newer and older drop. In the theme editor, a line says so.
 
 On your store, the section shows nothing when (in the theme editor it shows a line saying what it needs):
 

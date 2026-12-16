@@ -56,7 +56,7 @@ This applies to the [Chapter cover](../../sections/cover/) section in the {{ sit
 
 Options: **Horizontal**, **Vertical**, **Diagonal**, **Straight, leaning**. Default: **Straight, leaning**. Help text in the editor: "“Straight, leaning” draws the seam with its line as the photo develops; “Horizontal”, “Vertical” and “Diagonal” are plain wipes."
 
-The direction in which the color photo crosses the print. In the {{ site.base_style }} style, product cards of products that belong to a chapter use that chapter's own seam shape; the setting applies to everything else.
+Shown only when **Image reveal** is not **None**. The direction in which the color photo crosses the print. In the {{ site.base_style }} style, product cards of products that belong to a chapter use that chapter's own seam shape; the setting applies to everything else.
 
 ## Motion in each style's preset
 
