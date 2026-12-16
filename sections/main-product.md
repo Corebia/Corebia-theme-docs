@@ -24,7 +24,7 @@ Every media of the product: photos, videos, YouTube and Vimeo videos, and 3D mod
 
 - From 900 px, the information column stays in view beside the gallery as the page scrolls. Under 900 px, the gallery is a row the customer swipes, with a counter ("1 / 5").
 - **{{ site.base_style }}:** a progress track sits under the counter.
-- **Pliego:** a breadcrumb ("*Chapter* *version* / *Product*", or "Home / *Product*") above the page. With **Points on the photo** on, the first photo shows the points of the product's `custom.hotspots` metafield and a **Show details** button.
+- **Pliego:** a breadcrumb ("*Chapter* *version* / *Product*", or "Home / *Product*") above the page. With **Points on the photo** on, the first photo shows the points of the product's `custom.hotspots` metafield and a **Show details** button, which reads **Hide details** while they show.
 - **Estampa:** each photo shows the product's `custom.edition_size` as a large number, and the first photo carries a tag such as "Drop 07 · 50 made". With **Cursor effect on the photo** on, the first photo bends and splits its colors near a mouse pointer.
 - With **Zoom button on photos** on, each photo has a zoom button: the photo doubles in place, follows the pointer and can be dragged with a finger.
 
@@ -69,11 +69,11 @@ The product title. No settings.
 
 ### Version
 
-Made for Pliego. The product's `custom.version` metafield and, when the product's chapter has a `custom.chapter_released` date, "· Released *date*" ("v3.2 · Released 14 Oct 2026"). Nothing without `custom.version`. No settings. The block is styled in Pliego only.
+Made for Pliego. The product's `custom.version` metafield and, when the product's `custom.changelog` has a line for that version (`date · version: text`), "· Released *date*" ("v3.2 · Released 14 Oct 2026"). Nothing without `custom.version`. No settings. The block is styled in Pliego only.
 
 ### Fit diagram
 
-Made for Pliego. A drawn garment with up to three lettered measurements (A, B, C) and a list of them. The measurements are the first three lines of the product's `custom.specs` metafield whose value is a length in cm or mm, such as `Chest: 56 cm`. Nothing when no line qualifies. No settings. The block is styled in Pliego only.
+Made for Pliego. A drawn garment with up to three lettered measurements (A, B, C) and a list of them. The measurements are the first three lines of the product's `custom.specs` metafield whose value is a length in cm, such as `Chest: 56 cm`. Lines in mm are fabric figures and are not drawn. Nothing when no line qualifies. No settings. The block is styled in Pliego only.
 
 ### Price
 
@@ -94,7 +94,7 @@ The size option is the option named "Size" (or "Talla", "Taille", "Größe", "Ta
 
 ### Quantity
 
-A quantity field. Under it, any quantity rule ("Minimum of 2 · Increments of 2"), how many of the variant are already in the bag, and a **Volume pricing** table when the variant has price breaks (B2B). No settings.
+A quantity field. It goes no higher than the stock of a variant whose inventory Shopify tracks with **Continue selling when out of stock** off. Under it, any quantity rule ("Minimum of 2 · Increments of 2"), how many of the variant are already in the bag, and a **Volume pricing** table when the variant has price breaks (B2B). No settings.
 
 ### Buy buttons
 
@@ -157,7 +157,7 @@ Every style ships two accordions with text that says what to write in them; edit
 | Content | Where you set it | Without it |
 |---|---|---|
 | Chapter link and colors | The product in a chapter: the product metafield `custom.chapter` (collection reference), or a collection with `custom.chapter_ground` and `custom.chapter_ink` | No chapter link; the color scheme applies |
-| Version (Pliego) | Product metafield `custom.version` (single line text); chapter's `custom.chapter_released` (date) | No version line |
+| Version (Pliego) | Product metafield `custom.version` (single line text); a `custom.changelog` line for that version gives the date | No version line; no line for the version, no date |
 | Fit diagram, Estampa material | Product metafield `custom.specs` (multi-line text, one `Label: value` per line) | No diagram, no material line |
 | Points on the photo (Pliego) | Product metafield `custom.hotspots` (JSON), see below | No points |
 | Estampa editions | Product metafield `custom.edition_size` (integer), inventory tracked, **Continue selling when out of stock** off | No edition count |

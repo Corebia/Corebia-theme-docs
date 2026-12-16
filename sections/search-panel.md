@@ -24,7 +24,7 @@ The **Search panel** opens from the header's search button. It holds a search fi
 - **Popular searches:** the links of the menu chosen in **Popular searches menu**. In {{ site.base_style }}, each link's title is a word that fills the field and searches for it. In Pliego and Estampa, each one is a link to its own address.
 - **Chapters** (Pliego: **Systems**; Estampa: **Drops**): the chapters of **Theme settings > Chapters > Chapters menu**, as bands in their colors. In {{ site.base_style }} each band also shows its data line; in Estampa, each drop's numeral and state ("Opens 12.03", "On now").
 - **{{ site.base_style }} only, "This season":** four product cards from **“This season” collection**, or the newest products of the store.
-- **Estampa only, "Going fast":** the four pieces of open drops with the fewest left. A piece counts only when it has a `custom.edition_size` and its stock is tracked. With none, the group is not shown.
+- **Estampa only, "Fewest left":** the four pieces of open drops with the fewest left. A piece counts only when it has a `custom.edition_size` and its stock is tracked. With none, the group is not shown.
 
 ### While typing
 
@@ -48,4 +48,4 @@ Results appear under the field as the customer types. Pressing Enter opens the s
 | Popular searches | A menu, chosen in **Popular searches menu** | No popular searches |
 | Chapters group | Chapters in **Theme settings > Chapters > Chapters menu** | No chapters group |
 | Estampa drop states | Collection metafields `custom.drop_state` and `custom.drop_opens_at` | No state line |
-| Estampa "Going fast" | Open drops (`custom.drop_state` set to `open`) with products that have `custom.edition_size` and tracked stock | No "Going fast" group |
+| Estampa "Fewest left" | Open drops (`custom.drop_state` set to `open`) with products that have `custom.edition_size` and tracked stock | No "Fewest left" group |

@@ -26,7 +26,7 @@ permalink: /sections/main-collection/
   - `upcoming`: "Opening soon", the opening date from `custom.drop_opens_at` with a countdown, and a **Join the list** email form. Sign-ups become customers tagged `drop-` followed by the collection's ID.
   - `open`: how many pieces are left in the edition, or "On now".
   - `closed`: "Closed".
-  - A collection that isn't a chapter shows how many pieces are still open across drops.
+  - A collection that isn't a chapter shows how many pieces can be bought now across drops. Pieces of an upcoming drop are not counted.
 
 ### The bar
 
@@ -41,7 +41,7 @@ Active filters show as chips, each removable, with a link to clear them all. Fil
 - **Grid:** product cards.
 - **Index** ({{ site.base_style }} only): one row per piece with its thumbnail, name, material (the first `Material:` line of `custom.specs`), chapter and price. A row takes its chapter's color on hover. The customer's choice between Grid and Index is remembered on their device.
 - **Pliego, System photo:** on the first page, a large photo of the chapter opens the grid, with its name, data line and a link to its product (`custom.chapter_product`, else the first product). It is hidden while a size or color filter is active.
-- **Estampa:** in an upcoming drop, each piece shows "E made · opens dd.mm" (`custom.edition_size`, `custom.drop_opens_at`). In any other drop, "What's left" follows the pieces: each piece with real stock and its edition grid. At the foot, links to the previous and next drop of your Chapters menu.
+- **Estampa:** in an upcoming drop, each piece shows "E made · opens dd.mm" (`custom.edition_size`, `custom.drop_opens_at`). In any other drop, "What's left" follows the pieces: each piece with real stock and its edition grid. At the foot, links to the newer and older drop of your Chapters menu.
 
 A **Show *N* more** button adds the next page of pieces, with how many are shown out of the total.
 

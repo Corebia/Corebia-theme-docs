@@ -24,7 +24,7 @@ permalink: /sections/launch/
   - A title bar with the product's chapter and version and, on the right, the chapter's line, its local time and your **Window note**.
   - The product's photo, title and price, and **Add to bag**, which adds the selected variant and opens the bag.
   - The product's color swatches. Pressing one shows that color's photo, when the variant has one, and sets the variant **Add to bag** adds.
-  - The chapter's version and release date, when the chapter has both.
+  - The chapter's name, version and release date, when the chapter has a version and a date.
   - Spec rows, read from the product's `custom.specs` metafield.
 - **Window tilt.** The window tilts gently with the cursor.
 - **Launch glow.** A soft glow behind the window, in the product's chapter color, else the page's button color. With JavaScript it moves slowly and has a pause button.

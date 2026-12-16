@@ -83,10 +83,10 @@ On **products**. Used mostly by the Pliego style.
 
 | Key | Type | What it does | Without it |
 |---|---|---|---|
-| `custom.specs` | Multi-line text | The product's specifications, one per line, written `Label: value`. To draw a bar, end the line with a vertical bar (&#124;) and a whole number from 0 to 100, for example: Water resistance: 10,000 mm &#124; 80. Shown in the Spec sheet section, the Launch banner section's product window, the Fit diagram block (lines whose value is a length in cm or mm) and Pliego's search results. A line starting `Material:` also shows in Estampa's product details and in the collection's index view. | Those parts are left out. |
+| `custom.specs` | Multi-line text | The product's specifications, one per line, written `Label: value`. To draw a bar, end the line with a vertical bar (&#124;) and a whole number from 0 to 100, for example: Water resistance: 10,000 mm &#124; 80. Shown in the Spec sheet section, the Launch banner section's product window, the Fit diagram block (lines whose value is a length in cm, such as Chest: 56 cm; lines in mm are fabric figures and are not drawn) and Pliego's search results. A line starting `Material:` also shows in Estampa's product details and in the collection's index view. | Those parts are left out. |
 | `custom.version` | Single line text | The product's version, such as `v3.2`. Shown by the product page's **Version** block, Pliego's bag lines and the Pliego journal's "Shipped in". | No version line. |
 | `custom.previous_version` | Product | The product this one replaces. The Spec sheet section then offers a comparison with it. | No comparison. |
-| `custom.changelog` | Multi-line text | One change per line, written `date · text`. Shown by the Product changelog section as a timeline. | The section shows nothing. |
+| `custom.changelog` | Multi-line text | One change per line, written `date · text`. Shown by the Product changelog section as a timeline. In Pliego, a line written `date · version: text` for the product's `custom.version` also gives the date after the version on the product page. | The section shows nothing. |
 | `custom.hotspots` | JSON | Points on the product's main photo, in Pliego, when the Product section's **Points on the photo** is on. Format: `[{"x": 40, "y": 30, "label": "Hood", "text": "Fits over a helmet"}]`, where `x` and `y` are percentages across and down the photo and `text` is optional. | No points. |
 
 On **collections**, for Pliego:
@@ -94,7 +94,7 @@ On **collections**, for Pliego:
 | Key | Type | What it does | Without it |
 |---|---|---|---|
 | `custom.chapter_version` | Single line text | The chapter's version, such as `3.0`. Shown in Pliego's mega menu, menu, product breadcrumb and the Collection tabs and Launch banner sections. | No version. |
-| `custom.chapter_released` | Date | When the chapter's version was released. Shown after the version. In the Launch banner section's product window, the version and date show only when both are set. | No date. |
+| `custom.chapter_released` | Date | When the chapter's version was released. Shown in the Archivo menu sheet and the Collection tabs section. In the Launch banner section's product window, the version and date show only when both are set. | No date. |
 
 ## Articles
 
