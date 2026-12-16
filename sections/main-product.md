@@ -88,7 +88,7 @@ No settings.
 One row per option. Swatch options show swatches with the chosen name; a size option shows size buttons, with sold-out sizes crossed out but still selectable; other options show buttons, or a dropdown when they have more than 8 values. An option with one value is chosen already and its row is hidden. In {{ site.base_style }} and Pliego, the first option with exactly two values that is neither the size option nor a swatch option (such as Regular / Relaxed) shows as a two-button switch. In Estampa, only such an option named "Fit" does. The page opens with the first available variant chosen in every option.
 
 - **Estampa:** each size button shows how many are left ("3 left", "gone") when stock is tracked.
-- **Size guide.** A page linked as "Size guide" under the size option. Default: none.
+- **Size guide.** A page linked as "Size guide" under the size option. A gift card never shows it: its amounts are not sizes. Default: none.
 
 The size option is the option named "Size" (or "Talla", "Taille", "Größe", "Taglia", "Maat", "Rozmiar", "Tamanho", "Storlek"); else the only option without swatches; else the last option.
 
@@ -103,7 +103,7 @@ The **Add to bag** button ("Sold out" or "Unavailable" when it can't be bought) 
 - **Purchase options:** for a product sold with selling plans, a one-time purchase (unless the product requires a plan) and each plan, under its group's name.
 - **Send as a gift:** for a gift card, the recipient's email, name, message and send date.
 - **Accelerated checkout buttons,** such as Shop Pay or Apple Pay, when **Show accelerated checkout buttons** is on.
-- **{{ site.base_style }}:** "Free delivery over *amount*" when **Theme settings > Bag > Free shipping from** is set.
+- **{{ site.base_style }}:** "Free delivery over *amount*" when **Theme settings > Bag > Free shipping from** is set and the product is shipped. A gift card, or any product that needs no shipping, doesn't show it.
 - **Estampa, upcoming drop:** in place of the buttons, a countdown to `custom.drop_opens_at` (or "Opening soon"), "Opens *date*" and a **Join the list** email form.
 
 Settings:
