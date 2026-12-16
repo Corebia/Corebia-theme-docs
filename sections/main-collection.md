@@ -31,7 +31,7 @@ permalink: /sections/main-collection/
 ### The bar
 
 - **{{ site.base_style }} and Estampa:** **Filter** with the number of active filters, the piece count, **Sort** and, in {{ site.base_style }}, a **Grid** / **Index** switch. In {{ site.base_style }} the active filters sit inside the bar.
-- **Pliego:** the chapter tabs, then your size and color filters as lists, **Filter** with the number of active filters, the piece count and the sort order. Under 900 px the lists and the sort order give way to one **Filter and sort** button.
+- **Pliego:** the chapter tabs, then your size and color filters as lists, **Filter** with the number of active filters, the piece count and the sort order, which offers every sort Shopify provides (relevance on search results). Under 900 px the lists and the sort order give way to one **Filter and sort** button.
 - **Estampa:** rows of chips for the size and product type filters, under the head.
 
 Active filters show as chips, each removable, with a link to clear them all. Filters and sorting apply in place without reloading the page. Without filters set up, there is no **Filter** button.

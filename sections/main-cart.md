@@ -19,8 +19,8 @@ permalink: /sections/main-cart/
 ## What it shows
 
 - **The heading.** {{ site.base_style }}: "Bag (2)" with the free shipping bar beside it. Pliego: "Bag" with "3 items · 1,240 g packed" under it and a **Continue shopping** link. Estampa: "Your bag" with the number of items.
-- **The lines.** The same lines as the [bag drawer](../cart-drawer-body/#the-lines). On this page, a line with selling plans also shows a select to switch between them (and to a one-time purchase, unless the product requires a plan). The lines are grouped as follows:
-  - **{{ site.base_style }}:** grouped by chapter, in the order of your Chapters menu, each group under a head in its chapter's colors. From 900 px, a chapter's data line (`custom.chapter_line`) and local time (`custom.chapter_timezone`) sit under its head. Lines of products without a chapter come last. A line with more than one item shows the price of one ("€180 each").
+- **The lines.** The same lines as the [bag drawer](../cart-drawer-body/#the-lines). On this page, a line with selling plans also shows a select to switch between them (and to a one-time purchase, unless the product requires a plan). A line with more than one item shows the price of one ("€180 each"). The lines are grouped as follows:
+  - **{{ site.base_style }}:** grouped by chapter, in the order of your Chapters menu, each group under a head in its chapter's colors. From 900 px, a chapter's data line (`custom.chapter_line`) and local time (`custom.chapter_timezone`) sit under its head. Lines of products without a chapter come last.
   - **Pliego:** one list. Each line shows its weight. The kit weight bar sits under the lines.
   - **Estampa:** one list. Each line shows its size first and its drop.
 - **The one suggestion** (when **Theme settings > Bag > Bag suggestion** is on): in {{ site.base_style }} and Pliego between the lines and the summary, in Estampa under checkout.

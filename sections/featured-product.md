@@ -18,7 +18,7 @@ permalink: /sections/featured-product/
 
 ## What it shows
 
-- The selected variant's media, else the product's first: an image, a video, a YouTube or Vimeo video, or a 3D model.
+- Every media of the product in a row that scrolls sideways: images, videos, YouTube or Vimeo videos and 3D models. Choosing a variant brings its media into view.
 - The name, the price, the option pickers, a quantity field and **Add to bag**, which adds the product and opens the bag.
 - The express checkout buttons that your store offers (for example Shop Pay). A sold-out product with no options shows none.
 - Your blocks (apps and Custom Liquid), then a **Details** link to the product page.

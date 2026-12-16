@@ -19,7 +19,7 @@ The command bar is the Pliego style's search: a box in the middle of the screen 
 ## How it opens
 
 - The search button in the header (it shows a `Ctrl K` hint).
-- `Ctrl K` on Windows, `⌘K` on a Mac, or `/` when the customer isn't typing in a field.
+- `Ctrl K` on Windows, `⌘K` on a Mac.
 - The search entry at the top of the menu panel.
 
 `Esc` closes it.

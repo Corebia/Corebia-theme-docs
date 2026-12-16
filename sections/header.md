@@ -33,8 +33,8 @@ When the links don't fit in one row, the bar first shows the chapter numerals wi
 ### In the Pliego style
 
 - The bar is sticky and always shown. It shows the logo (without one, a small drawn mark and your shop name), the top-level links as plain text (a link with sublinks has an arrow that opens them in a dropdown), the search button with its `Ctrl K` hint, the account and the bag. Chapter colors and the data line are not used.
-- **Mega menu.** From 900 px, pointing at or focusing a chapter link opens a panel under the bar with the chapter's name, data line, `custom.chapter_version` (when set), a **View all** link and the chapter's first four products with photo and price.
-- **Command bar.** The search button opens the command bar (see [Command bar results](../command-search/)). `Ctrl K`, `⌘K` and `/` open it too.
+- **Mega menu.** From 900 px, pointing at a chapter link, or pressing the down arrow on it, opens a panel under the bar with the chapter's name, data line, `custom.chapter_version` (when set), a **View all** link and the chapter's first four products with photo and price.
+- **Command bar.** The search button opens the command bar (see [Command bar results](../command-search/)). `Ctrl K` and `⌘K` open it too.
 - **Menu panel.** A sheet with your logo as its title, a search entry, every link of the menu with its sublinks, the account and the country and language selectors. Chapters show their collection image and version.
 
 ### In the Estampa style

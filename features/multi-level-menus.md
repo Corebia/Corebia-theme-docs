@@ -15,7 +15,7 @@ Menus can have up to three levels: top-level links, sublinks, and sublinks of th
 The header's links come from the menu chosen in **Theme settings > Chapters > Chapters menu**.
 
 - **{{ site.base_style }} and Estampa:** a top-level link with sublinks shows a small arrow in the header bar. The arrow opens a dropdown with the sublinks and their own sublinks. In the menu panel (on phones and tablets, and on desktop when the links don't fit), the same links expand under their parent.
-- **Pliego:** a top-level link with sublinks shows a small arrow in the header bar, which opens a dropdown with the sublinks and their own sublinks. A chapter link also opens its mega menu. The menu panel lists every link with its sublinks and their sublinks under it.
+- **Pliego:** a top-level link with sublinks shows a small arrow in the header bar, which opens a dropdown with the sublinks and their own sublinks. A chapter link also opens its mega menu (pointer or down arrow). The menu panel lists every link with its sublinks and their sublinks under it.
 - **Footer:** a **Link list** block lists the top-level links of its menu. In Pliego, a block without a heading shows a nested menu as one column per top-level link, with its sublinks.
 
 ## Where to configure it
