@@ -22,7 +22,7 @@ The **product** template is the page of each product: the gallery and the buy co
 |---|---|
 | Default and {{ site.base_style }} | [Product](../../sections/main-product/), [Chapter strip](../../sections/chapter-strip/), [Complete the look](../../sections/complete-the-look/), [Related products](../../sections/related-products/), [Next chapter](../../sections/next-chapter/) |
 | Pliego | [Product](../../sections/main-product/), [Spec sheet](../../sections/spec-sheet/), [Product changelog](../../sections/product-changelog/), [Complete the look](../../sections/complete-the-look/) (heading "Wear it with", with the weight bar), [Related products](../../sections/related-products/) |
-| Estampa | [Product](../../sections/main-product/), [More of the drop](../../sections/more-of-the-drop/), [Complete the look](../../sections/complete-the-look/) (heading "The fit"), [Related products](../../sections/related-products/) |
+| Estampa | [Product](../../sections/main-product/), [Complete the look](../../sections/complete-the-look/) (heading "The fit"), [Related products](../../sections/related-products/). [More of the drop](../../sections/more-of-the-drop/) is not in the template: add it if you want the drop's other pieces instead of, or above, Related products |
 
 The blocks of the **Product** section differ per style too: see [Product](../../sections/main-product/#what-each-style-ships). The default template ships the Product section with **Zoom button on photos** off.
 

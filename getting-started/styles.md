@@ -30,7 +30,7 @@ When you add the theme from a style's listing on the Shopify Theme Store, your p
 | Page | {{ site.base_style }} | Pliego | Estampa |
 |---|---|---|---|
 | Home page | Chapter cover, Statement, four Chapter sections, Product index, Next drop signup | Launch banner, Figures, Collection tabs, Fabric details, Layers by weather, Release grid, Changelog | Drop screens |
-| Product page | Product, Chapter strip, Complete the look, Related products, Next chapter | Product, Spec sheet, Product changelog, Complete the look, Related products | Product, More of the drop, Complete the look |
+| Product page | Product, Chapter strip, Complete the look, Related products, Next chapter | Product, Spec sheet, Product changelog, Complete the look, Related products | Product, Complete the look, Related products |
 | Collection page | Collection, Next chapter | Collection | Collection |
 | About page | Page, Weather chart, Photos with figures, Making steps, Visit and newsletter | Page, Wide image, Figures, Address and hours, Making steps, Places, Visit and newsletter | Page, Photo strip, Closed edition, Making steps, Figures, Visit and newsletter |
 | Blog | Blog | Blog | Blog |

@@ -14,7 +14,7 @@ permalink: /sections/more-of-the-drop/
 |---|---|
 | **Where you can add it** | Product pages only |
 | **Made for** | Estampa. It works in every style. |
-| **Ships in** | The Estampa product page |
+| **Ships in** | No template. Add it to the Estampa product page with **Add section** (on a store with few orders it repeats what Related products shows: keep one of the two) |
 
 ## What it shows
 

@@ -99,7 +99,7 @@ Each style's preset starts the theme's pages with these sections. You can add, r
 | Page | {{ site.base_style }} | Pliego | Estampa |
 |---|---|---|---|
 | Home | Chapter cover, Statement, Chapter (four times), Product index, Next drop signup | Launch banner, Figures, Collection tabs, Fabric details, Layers by weather, Release grid, Changelog | Drop screens |
-| Product | Product, Chapter strip, Complete the look, Related products, Next chapter | Product, Spec sheet, Product changelog, Complete the look, Related products | Product, More of the drop, Complete the look, Related products |
+| Product | Product, Chapter strip, Complete the look, Related products, Next chapter | Product, Spec sheet, Product changelog, Complete the look, Related products | Product, Complete the look, Related products |
 | Collection | Collection, Next chapter | Collection | Collection |
 | About page | Page, Weather chart, Photos with figures, Making steps, Visit and newsletter | Page, Wide image, Figures, Address and hours, Making steps, Places, Visit and newsletter | Page, Photo strip, Closed edition, Making steps, Figures, Visit and newsletter |
 | Blog | Blog | Blog | Blog |
